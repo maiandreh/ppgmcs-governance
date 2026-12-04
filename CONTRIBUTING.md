@@ -35,7 +35,7 @@ Antes de editar o front, consulte [Arquitetura do portal](docs/arquitetura-porta
 1. Preserve IDs já usados; registre o motivo da mudança, a fonte e a classificação (processo, subprocesso, conteúdo ou contato).
 2. Identifique o menu/subárea de destino dentre os seis temas definidos para a POC.
 3. Atualize **`data/portal/catalogo.json` e `script#seed` de `prototypes/portal/index.html`**; por enquanto não há geração automática entre os dois.
-4. Confira contagem, títulos, filtros, FAQ, links e comportamento em dispositivos móveis e por teclado.
+4. Rode `node scripts/validate-portal.mjs` na raiz do repositório e confira títulos, filtros, FAQ, links e comportamento em dispositivos móveis e por teclado.
 5. Não invente norma, prazo, elegibilidade ou canal de atendimento. Considere tudo pendente até validação documental e da unidade competente.
 6. Faça a mudança em branch/PR vinculada à demanda; registre revisão técnica e validação institucional, quando aplicáveis, antes de divulgar como oficial.
 
