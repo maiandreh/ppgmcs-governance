@@ -29,5 +29,6 @@ for (const item of seed.items) {
 const reqIds = seed.requirements.map(r => r.id);
 assert.equal(new Set(reqIds).size, reqIds.length, 'IDs de requisitos duplicados');
 assert.ok(!html.includes('docs.google.com/forms/d/e/'), 'Formulário interno não deve integrar a POC');
-assert.ok(!html.includes('RASCUNHO EM ELABORAÇÃO'), 'Esta POC não deve usar marca d\'água');
+assert.ok(html.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A POC deve sinalizar RASCUNHO EM ELABORAÇÃO em todas as telas');
+assert.ok(!html.includes('id="requisitos"'), 'A seção interna de requisitos não deve aparecer no portal público');
 console.log('POC consistente: ' + seed.themes.length + ' menus, ' + seed.items.length + ' itens, ' + seed.requirements.length + ' requisitos.');
