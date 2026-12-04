@@ -17,7 +17,7 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -30,7 +30,9 @@ jobs:
       - name: Obter código
         uses: actions/checkout@v4
       - name: Validar consistência entre POC e catálogo
-        run: node scripts/validate-portal.mjs
+        run: |
+          node --version
+          node scripts/validate-portal.mjs
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Preparar conteúdo público
