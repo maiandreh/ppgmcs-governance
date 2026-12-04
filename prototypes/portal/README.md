@@ -43,6 +43,10 @@ O HTML incorpora JSON em `script#seed` para funcionar sem servidor. O espelho [`
 
 Consulte [mapa dos menus](../../docs/arquitetura-portal.md), [matriz de processos](../../docs/catalogo-processos.md), [requisitos do MVP](../../docs/requisitos-portal-mvp.md), [FAQ](../../docs/requisitos-portal-faq.md) e [agenda](../../docs/requisitos-portal-agenda.md).
 
+## Verificação técnica
+
+Na raiz do repositório, execute `node scripts/validate-portal.mjs` para verificar que a POC, o catálogo JSON e os IDs dos menus/requisitos continuam consistentes. O workflow de publicação executa essa checagem antes do deploy e bloqueia divergências.
+
 ## Implantação
 
 1. Em **Settings → Pages**, definir **Source: GitHub Actions**.
