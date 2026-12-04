@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "status": "proposta_para_validacao",
   "updatedAt": "2026-12-03",
-  "description": "Espelho estruturado dos 51 registros e 32 requisitos embutidos na POC; atualizar ambos os arquivos.",
+  "description": "Espelho do catálogo embutido no HTML fornecido pelo usuário, com sete complementos solicitados e 32 requisitos.",
   "items": [
     {
       "id": "P01",
@@ -15,9 +15,7 @@
       "validation": "nao-iniciada",
       "notes": "",
       "checks": [],
-      "sub": "Processo seletivo do mestrado",
-      "sourceUrl": "https://ppgmcs.com.br/selecao",
-      "sourceLabel": "Editais e seleção"
+      "sub": "Processo seletivo do mestrado"
     },
     {
       "id": "P02",
@@ -30,9 +28,7 @@
       "validation": "nao-iniciada",
       "notes": "",
       "checks": [],
-      "sub": "Recursos e resultados da seleção",
-      "sourceUrl": "https://ppgmcs.com.br/selecao",
-      "sourceLabel": "Recursos e resultados"
+      "sub": "Recursos e resultados da seleção"
     },
     {
       "id": "P03",
@@ -435,10 +431,7 @@
       "checks": [],
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
-      "sub": "Restaurante Universitário (RU)",
-      "sourceUrl": "https://unimontes.br/restaurante-universitario/",
-      "sourceLabel": "Restaurante Universitário",
-      "kind": "informacao"
+      "sub": "Restaurante Universitário (RU)"
     },
     {
       "id": "P40",
@@ -451,10 +444,7 @@
       "checks": [],
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
-      "sub": "Biblioteca",
-      "sourceUrl": "https://unimontes.br/unidades/biblioteca/",
-      "sourceLabel": "Biblioteca Universitária",
-      "kind": "informacao"
+      "sub": "Biblioteca"
     },
     {
       "id": "P42",
@@ -588,122 +578,108 @@
     },
     {
       "id": "P45",
-      "title": "Resoluções, regimento e regras de ingresso",
+      "title": "Resoluções e regras de ingresso",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "1",
       "groupTitle": "Ingresso",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Resoluções e regras",
-      "kind": "informacao",
-      "sourceUrl": "https://ppgmcs.com.br/documentos",
-      "sourceLabel": "Consultar normas e procedimentos",
-      "description": "Confira o edital vigente e as normas aplicáveis ao ingresso, incluindo requisitos, recursos, alterações e vigência."
+      "kind": "conteudo",
+      "description": "Normas e editais aplicáveis ao processo seletivo e à disciplina isolada."
     },
     {
       "id": "P46",
-      "title": "Assistência estudantil e orientação sobre auxílios",
+      "title": "Assistência estudantil e auxílios",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Assistência estudantil e auxílios",
-      "kind": "informacao",
-      "sourceUrl": "https://unimontes.br/pro-reitoria-de-extensao/nae/",
-      "sourceLabel": "Núcleo de Assuntos Estudantis",
-      "description": "Orientações sobre assistência estudantil, critérios de acesso, editais e programas; confirmar elegibilidade de pós-graduandos."
+      "kind": "conteudo",
+      "description": "Orientação sobre programas e editais de assistência; condições de acesso para pós-graduandos precisam ser confirmadas."
     },
     {
       "id": "P47",
-      "title": "Permanência estudantil: moradia, alimentação, transporte e outros",
+      "title": "Permanência estudantil: alimentação, transporte e moradia",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Assistência estudantil e auxílios",
-      "kind": "informacao",
-      "sourceUrl": "https://unimontes.br/comunicado/comunicado-inscricoes-para-os-auxilios-do-programa-estadual-de-assistencia-estudantil-peaes/",
-      "sourceLabel": "Consultar divulgação do PEAES",
-      "description": "Consulte modalidades de auxílio e editais vigentes; benefícios não são automáticos, e a elegibilidade do mestrando deve ser confirmada."
+      "kind": "conteudo",
+      "description": "Consultar auxílios disponíveis e critérios individuais de elegibilidade, conforme regulamentos e editais vigentes."
     },
     {
       "id": "P48",
-      "title": "Acessibilidade, inclusão e apoio pedagógico",
+      "title": "Acessibilidade e inclusão",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Acessibilidade e inclusão",
-      "kind": "informacao",
-      "sourceUrl": "https://unimontes.br/pro-reitoria-de-extensao/nae/",
-      "sourceLabel": "Apoio institucional",
-      "description": "Consulte canais e serviços institucionais para acessibilidade, inclusão e orientação pedagógica."
+      "kind": "conteudo",
+      "description": "Informações sobre recursos de acessibilidade, adaptações e canais institucionais competentes."
     },
     {
       "id": "P49",
-      "title": "Acolhimento psicossocial e saúde estudantil",
+      "title": "Acolhimento e apoio psicossocial",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Apoio psicossocial e bem-estar",
-      "kind": "informacao",
-      "sourceUrl": "https://unimontes.br/pro-reitoria-de-extensao/nae/",
-      "sourceLabel": "Apoio estudantil",
-      "description": "Identifique serviços de acolhimento; consulte disponibilidade, público atendido e forma de acesso."
+      "kind": "conteudo",
+      "description": "Informações sobre serviços de acolhimento e bem-estar disponíveis, sujeitos a confirmação institucional."
     },
     {
       "id": "P51",
-      "title": "Direitos, deveres e canais de orientação do estudante",
+      "title": "Direitos, deveres e serviços universitários",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "4",
       "groupTitle": "Apoio ao Estudante",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Direitos e orientações do estudante",
-      "kind": "informacao",
-      "sourceUrl": "https://unimontes.br/pro-reitoria-de-extensao/nae/",
-      "sourceLabel": "Orientações da Unimontes",
-      "description": "Consulte direitos e deveres conforme normas institucionais, representação estudantil e canais responsáveis."
+      "kind": "conteudo",
+      "description": "Orientações sobre participação acadêmica, serviços de apoio e direitos previstos nas normas aplicáveis."
     },
     {
       "id": "P50",
-      "title": "Fale conosco — pesquisa, oportunidades e parcerias",
+      "title": "Fale conosco",
       "suggestion": "Incluir",
-      "evidence": "Ampliação solicitada (dez/2026); consultar fonte institucional",
+      "evidence": "Complemento solicitado pelo grupo em 03/12/2026; regras e responsável a confirmar",
       "group": "5",
       "groupTitle": "Pesquisa e Oportunidades",
       "decision": "pendente",
       "validation": "nao-iniciada",
-      "notes": "Aplicabilidade e regras ainda dependem de validação.",
+      "notes": "Orientação preliminar: verificar fonte oficial, vigência e aplicabilidade ao PPGMCS.",
       "checks": [],
       "sub": "Fale conosco",
       "kind": "contato",
-      "sourceUrl": "https://novoportal.ppgmcs.com.br/contato/",
-      "sourceLabel": "Página oficial de contato",
-      "description": "Canal de contato institucional para dúvidas e propostas de pesquisa e colaboração; a POC não recebe solicitações."
+      "description": "Canais de contato sobre pesquisa, oportunidades, parcerias e dúvidas, sem criar protocolo acadêmico nem formulário de governança."
     }
   ],
   "requirements": [
@@ -887,7 +863,7 @@
       "code": "1",
       "title": "Ingresso",
       "emoji": "🚪",
-      "desc": "Seleção, disciplina isolada, recursos, regras e resoluções.",
+      "desc": "Seleção, disciplina isolada, recursos, resultados e normas aplicáveis.",
       "subs": [
         "Processo seletivo do mestrado",
         "Recursos e resultados da seleção",
@@ -928,7 +904,7 @@
       "code": "4",
       "title": "Apoio ao Estudante",
       "emoji": "🤝",
-      "desc": "Bolsas, RU, biblioteca, permanência, acessibilidade, acolhimento e direitos; confirmar elegibilidade.",
+      "desc": "Bolsas, RU, biblioteca e outras orientações de apoio e permanência.",
       "subs": [
         "Bolsas",
         "Restaurante Universitário (RU)",
@@ -943,7 +919,7 @@
       "code": "5",
       "title": "Pesquisa e Oportunidades",
       "emoji": "🔬",
-      "desc": "Laboratórios, parcerias, oportunidades, eventos e canal de contato.",
+      "desc": "Laboratórios, vagas, publicações, eventos, auxílios e contato.",
       "subs": [
         "Parcerias e laboratórios",
         "Oportunidades de vaga/pesquisa",
