@@ -25,3 +25,13 @@
 | Autoavaliação | Questionários | Instrumentos e resultados aprovados |
 
 **Nota de terminologia:** na conversa, “processos” foi usado para funcionalidades/serviços/fluxos vinculados a perfis, inclusive serviços restritos. A exigência de login deve ser analisada caso a caso no refinamento.
+
+## Direção atual da POC do portal — 03/12/2026
+
+A Frente 1 adotou, **para demonstração**, o mapa de seis menus: Ingresso; Vida Acadêmica; Qualificação e Defesa; Apoio ao Estudante; Pesquisa e Oportunidades; Institucional. As áreas FAQ, Agenda e Documentos permanecem transversais. A Frente 2 de Autoavaliação permanece institucional, ligada ao menu Institucional, sem ser confundida com requerimento discente.
+
+- [Arquitetura atual](arquitetura-portal.md)
+- [Inventário de processos e conteúdos](catalogo-processos.md)
+- [Requisitos do MVP](requisitos-portal-mvp.md)
+
+**Nota:** entrada de demandas do projeto, serviços acadêmicos e canal de contato do programa são fluxos distintos.
