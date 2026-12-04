@@ -46,6 +46,8 @@ O canal de entrada da equipe é o [Formulário de demandas PPGMCS](https://docs.
 - [Fluxo de demandas](docs/fluxos/demandas.md)
 - [Fluxo de aprovação](docs/fluxos/aprovacao.md)
 - [Registro de decisões](docs/decisoes/README.md)
+- [Decisão de trabalho: arquitetura da POC em seis menus](docs/decisoes/2026-12-03-arquitetura-poc.md)
+- [Validador de consistência HTML / JSON](scripts/validate-portal.mjs) — executado no workflow de publicação
 - [Integração Google Forms / GitHub Issues](integrations/google-forms/README.md)
 
 ```mermaid
