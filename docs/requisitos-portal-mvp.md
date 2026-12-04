@@ -33,7 +33,7 @@ Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de
 | RF-21 | P0 | Separação entre conteúdo institucional e componentes |
 | RF-22 | P1 | Links cruzados entre FAQ, processos, documentos e calendário |
 
-## Complementos decorrentes da organização temática
+## Complementos incorporados ao checklist da POC em 03/12/2026
 
 | ID proposto | Prioridade | Requisito | Critério de aceite |
 | --- | --- | --- | --- |
