@@ -26,7 +26,7 @@ FAQ, agenda e normas/documentos são experiências transversais. O catálogo re�
 - Jornada do estudante, seções de documentos, pesquisa e apoio;
 - FAQ expansível com vínculos ao catálogo;
 - Agenda fictícia com calendário;
-- Checklist de **22 requisitos exibidos**; a especificação completa já propõe **RF-01–RF-32**;
+- Checklist de **32 requisitos RF-01–RF-32**, ainda sujeitos a validação;
 - HTML estático, sem Google Forms, login ou persistência de solicitações;
 - **Sem marca d'água**, conforme decisão para esta versão de POC.
 
