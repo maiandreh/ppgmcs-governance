@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "status": "proposta_para_validacao",
   "updatedAt": "2026-12-03",
-  "description": "Espelho estruturado do catálogo e requisitos embutidos na POC. Alterações exigem sincronização explícita do seed no index.html.",
+  "description": "Espelho estruturado dos 51 registros e 32 requisitos embutidos na POC; atualizar ambos os arquivos.",
   "items": [
     {
       "id": "P01",
@@ -815,6 +815,56 @@
     {
       "id": "RF-22",
       "title": "Links cruzados entre FAQ, processos, documentos e calendário",
+      "priority": "P1"
+    },
+    {
+      "id": "RF-23",
+      "title": "Seis menus temáticos consistentes",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-24",
+      "title": "Ingresso com resoluções e regras aplicáveis",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-25",
+      "title": "Apoio estudantil ampliado e categorizado",
+      "priority": "P1"
+    },
+    {
+      "id": "RF-26",
+      "title": "Sem promessa de elegibilidade automática em benefícios",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-27",
+      "title": "Fale conosco diferenciado do canal de demandas do projeto",
+      "priority": "P1"
+    },
+    {
+      "id": "RF-28",
+      "title": "Distinção entre processo, conteúdo informativo e contato",
+      "priority": "P1"
+    },
+    {
+      "id": "RF-29",
+      "title": "Inventário auditável com IDs estáveis e origem",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-30",
+      "title": "Sincronização entre catálogo JSON e HTML",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-31",
+      "title": "Fontes e contatos verificados antes de uso institucional",
+      "priority": "P0"
+    },
+    {
+      "id": "RF-32",
+      "title": "Dashboard de oportunidades baseado em fontes verificadas",
       "priority": "P1"
     }
   ],
