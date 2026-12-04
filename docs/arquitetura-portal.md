@@ -85,7 +85,7 @@ flowchart TD
 | Arquivo | Papel |
 | --- | --- |
 | [POC HTML](../prototypes/portal/index.html) | Front navegável, com catálogo e requisitos embutidos para funcionar isoladamente |
-| [Catálogo JSON](../data/portal/catalogo.json) | Espelho versionado dos 51 itens, seis menus e 22 requisitos existentes |
+| [Catálogo JSON](../data/portal/catalogo.json) | Espelho versionado dos 51 itens, seis menus e 32 requisitos da POC |
 | [Matriz de processos](catalogo-processos.md) | Indexação, status, referências e decisão esperada |
 | [Requisitos do MVP](requisitos-portal-mvp.md) | Escopo, regras de aceite, dependências |
 | [FAQ](requisitos-portal-faq.md) | Perguntas vinculadas aos processos e links contextuais |
