@@ -1,46 +1,52 @@
-# Protótipo navegável do portal PPGMCS
+# POC do portal PPGMCS — navegação em seis menus
 
-**Situação:** conceito demonstrativo para avaliação dos estudantes, docentes e demais envolvidos. **Não é um portal institucional aprovado ou uma aplicação pronta para produção.**
+**Status:** demonstração funcional para discussão. **Não** representa portal institucional homologado, não autentica usuários, não registra requerimentos e não possui agenda real.
 
-## Acesso
+## Abrir
 
-- [Abrir o HTML do protótipo](index.html)
-- [Visualizar o protótipo pelo GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) **após habilitar o Pages com fonte GitHub Actions**.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): envia exclusivamente o arquivo HTML para o Pages.
-- Para testar localmente, baixe `index.html` e abra no navegador, sem servidor ou dependências externas.
+- [HTML autocontido](index.html) — pode ser aberto localmente em navegador.
+- [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **apenas** este `index.html` (e `.nojekyll`).
 
-## Como ativar o site
+## Organização adotada
 
-1. Abra **Settings → Pages** no repositório.
-2. Em **Build and deployment → Source**, selecione **GitHub Actions**, não **Deploy from a branch**.
-3. Acesse **Actions → Publicar protótipo HTML no GitHub Pages** e use **Run workflow** (branch `main`) se não houver execução recente.
-4. Verifique se a execução terminou com sucesso e clique no link publicado em **Settings → Pages**.
-5. O endereço esperado é `https://maiandreh.github.io/ppgmcs-governance/`.
+1. **Ingresso:** mestrado, disciplina isolada, resultados/recursos, regras e resoluções.
+2. **Vida Acadêmica:** matrícula, plano de estudos, estudo dirigido, orientação, créditos, proficiência e estágio em docência.
+3. **Qualificação e Defesa:** bancas, acompanhamento, agendamento, apresentações, resultados e documentação pós-defesa.
+4. **Apoio ao Estudante:** bolsas, RU, biblioteca, assistência/permanência, acessibilidade/inclusão, acolhimento psicossocial, direitos e orientações.
+5. **Pesquisa e Oportunidades:** laboratórios/parcerias, dashboard conceitual, eventos, auxílios e "Fale conosco".
+6. **Institucional:** docentes, credenciamento, autoavaliação, colegiado e agenda interna.
 
-O workflow publica somente `prototypes/portal/index.html` como a raiz do site (mais um arquivo técnico vazio `.nojekyll`). As pastas `docs/`, `integrations/` e arquivos de governança **não fazem parte do artifact do site**. O repositório em si continua público.
+FAQ, agenda e normas/documentos são experiências transversais. O catálogo reúne **51 itens candidatos**, não 51 processos reconhecidos como oficiais. As normas e a elegibilidade para benefícios são pendências editoriais.
 
-## Funcionalidades demonstradas
+## Funcionalidades da demonstração
 
-- Página inicial e navegação por seções;
-- Central "Como podemos ajudar?" com FAQ expansível, busca, filtros por público e links diretos opcionais;
-- Calendário acadêmico mensal com **eventos fictícios**, filtros e exportação `.ics`;
-- Informações sobre pesquisa, processos seletivos e documentos;
-- Layout adaptável e controles básicos de acessibilidade;
-- **Sem integração ou link para o Google Forms nesta demonstração pública**. O canal de demandas permanece independente na documentação de governança.
+- Navegação por seis menus e filtros por subárea;
+- Busca e cartões com ficha conceitual dos registros;
+- Jornada do estudante, seções de documentos, pesquisa e apoio;
+- FAQ expansível com vínculos ao catálogo;
+- Agenda fictícia com calendário;
+- Checklist de **22 requisitos exibidos**; a especificação completa já propõe **RF-01–RF-32**;
+- HTML estático, sem Google Forms, login ou persistência de solicitações;
+- **Sem marca d'água**, conforme decisão para esta versão de POC.
 
-## Cuidados antes de uma versão oficial
+## Limites e fontes
 
-1. Validar nome do programa, requisitos acadêmicos, estrutura editorial e informações publicadas.
-2. Confirmar endereços e atualidade dos links externos e quaisquer dados de destaque.
-3. Substituir os eventos e bancas de demonstração por dados autorizados e homologados.
-4. Definir responsáveis pela atualização da agenda, FAQ, editais e documentos.
-5. Realizar avaliação de acessibilidade, usabilidade, segurança e proteção de dados.
-6. Homologar com a coordenação e instâncias competentes antes de qualquer implantação institucional.
+- Dados de eventos são fictícios e não confirmam bancas ou prazos.
+- Links e contatos externos inseridos como candidatos precisam de verificação antes do uso institucional.
+- A existência de RU, biblioteca ou edital de auxílio **não** comprova elegibilidade individual de pós-graduandos.
+- O "Fale conosco" é um encaminhamento informativo; não é o formulário da governança e não cria protocolos.
 
-**Importante:** o código HTML está versionado neste diretório. Não há backend, autenticação ou cadastro real de eventos. A implantação no GitHub Pages depende da configuração indicada acima; o funcionamento público deve ser verificado após o deploy.
+## Manutenção dos dados
 
-## Requisitos relacionados
+O HTML incorpora JSON em `script#seed` para funcionar sem servidor. O espelho [`data/portal/catalogo.json`](../../data/portal/catalogo.json) mantém o inventário no repositório. **Alterações exigem atualização dos dois arquivos** enquanto não houver um processo de build automatizado.
 
-- [FAQ e central de ajuda](../../docs/requisitos-portal-faq.md)
-- [Agenda, eventos e bancas](../../docs/requisitos-portal-agenda.md)
-- [Governança do projeto](../../docs/governanca.md)
+Consulte [mapa dos menus](../../docs/arquitetura-portal.md), [matriz de processos](../../docs/catalogo-processos.md), [requisitos do MVP](../../docs/requisitos-portal-mvp.md), [FAQ](../../docs/requisitos-portal-faq.md) e [agenda](../../docs/requisitos-portal-agenda.md).
+
+## Implantação
+
+1. Em **Settings → Pages**, definir **Source: GitHub Actions**.
+2. Em **Actions → Publicar protótipo HTML no GitHub Pages**, executar manualmente se o push não iniciar um deploy.
+3. Verificar sucesso do job e o endereço no Pages.
+
+Publicação de POC no Pages não é publicação oficial do PPGMCS. Não enviar informações pessoais ou documentos internos à demonstração.
