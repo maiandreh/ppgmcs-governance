@@ -19,7 +19,7 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 | **5. Pesquisa e Oportunidades** | Parcerias/laboratórios, oportunidades, eventos, auxílios, **fale conosco** |
 | **6. Institucional** | Docentes, credenciamento, autoavaliação, colegiado e gestão de agenda |
 
-**FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **22 requisitos aparecem no checklist interativo da POC; 10 novos requisitos propostos constam da especificação (RF-23–RF-32), ainda não implementados no checklist.**
+**FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **32 requisitos (RF-01–RF-32) estão disponíveis no checklist interativo e na especificação; sua presença não significa homologação.**
 
 ## Onde estão as definições atuais
 
