@@ -1,66 +1,63 @@
 # Governança colaborativa do PPGMCS
 
-Espaço de documentação e discussão da iniciativa voluntária de reorganização dos portais, conteúdos, documentos, processos e instrumentos de autoavaliação do PPGMCS/Unimontes.
+Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadêmicos, processos e instrumentos de autoavaliação do PPGMCS/Unimontes.
 
-> **Status: proposta em construção.** Nada neste repositório deve ser interpretado como ato, política ou decisão oficial do programa sem validação explícita da instância competente.
+> **Escopo de POC e documentação em evolução.** A arquitetura em seis menus é a direção escolhida para o protótipo; regras acadêmicas, serviços, benefícios e publicação institucional dependem de validação pelas instâncias competentes.
 
-## Registrar uma demanda
+## Protótipo atual — seis menus temáticos
 
-**Canal de entrada adotado para a operação:** [Formulário de demandas do PPGMCS](https://docs.google.com/forms/d/e/1FAIpQLScMfcz1FtOyBGHIW5whgcdp14P3vui7PoHPUHSfkJieHMIk-g/viewform).
+**[Abrir a POC HTML](prototypes/portal/index.html)** · [Orientações de execução e limites](prototypes/portal/README.md)
 
-Respostas são registradas no Google Sheets e processadas pelo Google Apps Script, que cria uma Issue pública no GitHub para triagem. **Não informe dados pessoais, credenciais ou informações sigilosas nos campos de descrição**, pois poderão ser publicados. [Veja o fluxo de entrada e as regras de privacidade](docs/fluxos/entrada-formulario.md).
+[GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente o HTML do protótipo; não significa homologação institucional.
 
-A criação manual de Issues deixa de ser o procedimento padrão para novas demandas. Ela fica reservada à manutenção técnica do projeto, correções internas e contingências administradas pelos responsáveis.
+| Menu | Núcleo dos assuntos |
+| --- | --- |
+| **1. Ingresso** | Mestrado, disciplina isolada, recursos/resultados, **resoluções e regras** |
+| **2. Vida Acadêmica** | Matrícula, plano de estudos, orientação, créditos, proficiência, estágio em docência; outros processos em triagem |
+| **3. Qualificação e Defesa** | Bancas, pesquisa, agendamento, apresentações, resultados e documentos pós-defesa |
+| **4. Apoio ao Estudante** | Bolsas, RU, biblioteca, **assistência, permanência, acessibilidade, acolhimento, direitos e deveres** |
+| **5. Pesquisa e Oportunidades** | Parcerias/laboratórios, oportunidades, eventos, auxílios, **fale conosco** |
+| **6. Institucional** | Docentes, credenciamento, autoavaliação, colegiado e gestão de agenda |
 
-## Protótipo do novo portal
+**FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **22 requisitos aparecem no checklist interativo da POC; 10 novos requisitos propostos constam da especificação (RF-23–RF-32), ainda não implementados no checklist.**
 
-- [Protótipo navegável (HTML)](prototypes/portal/index.html)
-- [Instruções e limitações do protótipo](prototypes/portal/README.md)
+## Onde estão as definições atuais
 
-O protótipo demonstra a central de ajuda/FAQ e a agenda acadêmica com eventos fictícios, **sem formulário de demandas**. **Ainda não é uma versão homologada do portal.**
+- [Arquitetura de informação e menus](docs/arquitetura-portal.md) — **ponto de partida**
+- [Catálogo mestre — 51 itens](docs/catalogo-processos.md)
+- [Catálogo estruturado JSON](data/portal/catalogo.json) — espelho do conteúdo embutido no HTML
+- [Requisitos do MVP, RF-01 a RF-32](docs/requisitos-portal-mvp.md)
+- [FAQ e central de ajuda](docs/requisitos-portal-faq.md)
+- [Agenda, bancas e eventos](docs/requisitos-portal-agenda.md)
+- [Levantamento original — histórico](docs/levantamento.md)
 
-**Publicação isolada:** [workflow de GitHub Pages](.github/workflows/deploy-portal.yml). Após ativar **Settings → Pages → GitHub Actions**, o site deverá ser acessível em [maiandreh.github.io/ppgmcs-governance](https://maiandreh.github.io/ppgmcs-governance/).
+O `index.html` é um protótipo autocontido e mantém uma cópia do catálogo no elemento `script#seed`. **A edição do JSON isoladamente não modifica o HTML**: atualizar ambos até existir build de geração automatizada.
 
-## Documentação
+## Registrar demandas de melhoria no projeto
 
-- [Governança e responsabilidades](docs/governanca.md)
-- [Frentes de trabalho](docs/frentes-de-trabalho.md)
-- [Entrada de demandas pelo formulário](docs/fluxos/entrada-formulario.md)
-- [Fluxo de demandas](docs/fluxos/demandas.md)
-- [Fluxo de homologação](docs/fluxos/aprovacao.md)
-- [Levantamento inicial](docs/levantamento.md)
-- [Requisitos: agenda acadêmica, eventos e bancas](docs/requisitos-portal-agenda.md)
-- [Requisitos: central de ajuda e FAQ](docs/requisitos-portal-faq.md)
-- [Registro de decisões](docs/decisoes/README.md)
+O canal de entrada da equipe é o [Formulário de demandas PPGMCS](https://docs.google.com/forms/d/e/1FAIpQLScMfcz1FtOyBGHIW5whgcdp14P3vui7PoHPUHSfkJieHMIk-g/viewform), integrado a Google Sheets → Apps Script → GitHub Issues para triagem. **Não inclua dados pessoais, credenciais ou informações sigilosas em descrições**; as Issues são públicas. Isso é **governança do projeto**, e não protocolo de requerimentos acadêmicos nem o "Fale conosco" do programa.
+
+## Governança e colaboração
+
 - [Como contribuir](CONTRIBUTING.md)
-- [Integração Google Forms → GitHub Issues](integrations/google-forms/README.md)
-
-## Visão do processo
+- [Papéis e aprovações](docs/governanca.md)
+- [Frentes de trabalho](docs/frentes-de-trabalho.md)
+- [Entrada do formulário](docs/fluxos/entrada-formulario.md)
+- [Fluxo de demandas](docs/fluxos/demandas.md)
+- [Fluxo de aprovação](docs/fluxos/aprovacao.md)
+- [Registro de decisões](docs/decisoes/README.md)
+- [Integração Google Forms / GitHub Issues](integrations/google-forms/README.md)
 
 ```mermaid
 flowchart LR
-    A["Google Forms: nova demanda"] --> S["Google Sheets e Apps Script"]
-    S --> I["Issue pública criada automaticamente"]
-    I --> B["Triagem"]
-    B --> C["Refinamento"]
-    C --> D{"Escopo validado?"}
-    D -- "Revisar" --> C
-    D -- "Sim" --> E["Execução"]
-    E --> F["Revisão técnica"]
-    F --> G{"Homologação necessária?"}
-    G -- "Sim" --> H["Homologação institucional"]
-    G -- "Não" --> I["Entrega documentada"]
-    H -- "Ajustes" --> E
-    H -- "Aprovado" --> I
+  A["Demanda de melhoria"] --> B["Triagem e refinamento"]
+  B --> C["Fonte e processo validáveis"]
+  C --> D["POC / implementação"]
+  D --> E["Revisão técnica"]
+  E --> F["Homologação institucional quando necessária"]
+  F --> G["Publicação autorizada"]
 ```
 
-## Princípios propostos
+**Governança:** estudantes elaboram e testam; secretaria, docentes e instâncias competentes conferem regras e aprovam conteúdo conforme atribuições. Revisão de Pull Request não equivale a homologação acadêmica.
 
-- Descrever problemas antes de selecionar tecnologias.
-- Estudantes lideram levantamento, refinamento, documentação, implementação e revisão técnica.
-- Docentes e órgãos competentes validam conteúdo, prioridades e decisões institucionais.
-- Distinguir revisão técnica de homologação e autorização de publicação.
-- Registrar decisões e justificativas para manter continuidade mesmo com rotatividade de voluntários.
-- Considerar acessibilidade, proteção de dados e manutenção desde o planejamento.
-
-**Origem:** levantamento inicial a partir de conversa do grupo em 18–21/11/2026. Sugestões complementares estão identificadas como propostas.
+**Referência de organização:** [PPGCC/UFMG](https://ppgcc.dcc.ufmg.br/), sem transposição automática de suas normas ou benefícios.
