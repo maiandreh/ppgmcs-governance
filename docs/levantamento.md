@@ -55,3 +55,7 @@ Especificação funcional e fluxo Mermaid: [Requisitos da agenda e bancas](requi
 ## Central de ajuda / FAQ — requisito acrescentado
 
 A seção **Como podemos ajudar?** deve ser independente, com perguntas e respostas expansíveis, pesquisa e filtros por público. Algumas respostas terão atalhos diretos para serviços ou fontes oficiais verificadas; outras trarão apenas instruções, quando não houver serviço digital aprovado. A origem e a vigência das orientações devem ser validadas. Ver [especificação da central de ajuda e FAQ](requisitos-portal-faq.md).
+
+## Atualização de escopo — 03/12/2026
+
+**Este documento é o registro histórico do levantamento inicial**; não deve ser usado como mapa de navegação atual. O direcionamento da POC passou a ter **seis menus temáticos** e **51 registros candidatos**, detalhados em [Arquitetura do portal](arquitetura-portal.md) e [Catálogo mestre](catalogo-processos.md). Os complementos incluem regras de ingresso, RU, biblioteca, assistência e direitos estudantis e "Fale conosco" em Pesquisa e Oportunidades. O checklist original de 22 requisitos ganhou propostas RF-23 a RF-32 em [Requisitos do MVP](requisitos-portal-mvp.md). Os registros não estão homologados.
