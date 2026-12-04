@@ -27,3 +27,16 @@ Integrantes com acesso ao GitHub podem criar Issues diretamente para tarefas **i
 A proposta é coletar nome, e-mail e vínculo institucional **somente no ambiente Google com acesso restrito**. A configuração atual desses campos deve ser verificada pelos administradores antes de divulgar essa funcionalidade como implantada. Mesmo quando coletados, nome e e-mail **não devem ser copiados para a Issue pública**.
 
 Consulte [fluxo de entrada, publicação e privacidade](docs/fluxos/entrada-formulario.md) e [guia técnico da integração](integrations/google-forms/README.md).
+
+## Alterações na arquitetura, catálogo e POC
+
+Antes de editar o front, consulte [Arquitetura do portal](docs/arquitetura-portal.md), [Catálogo](docs/catalogo-processos.md) e [Requisitos do MVP](docs/requisitos-portal-mvp.md). Para incluir, fundir ou retirar um item:
+
+1. Preserve IDs já usados; registre o motivo da mudança, a fonte e a classificação (processo, subprocesso, conteúdo ou contato).
+2. Identifique o menu/subárea de destino dentre os seis temas definidos para a POC.
+3. Atualize **`data/portal/catalogo.json` e `script#seed` de `prototypes/portal/index.html`**; por enquanto não há geração automática entre os dois.
+4. Confira contagem, títulos, filtros, FAQ, links e comportamento em dispositivos móveis e por teclado.
+5. Não invente norma, prazo, elegibilidade ou canal de atendimento. Considere tudo pendente até validação documental e da unidade competente.
+6. Faça a mudança em branch/PR vinculada à demanda; registre revisão técnica e validação institucional, quando aplicáveis, antes de divulgar como oficial.
+
+A POC não contém formulário de governança. O canal "Fale conosco" não substitui o fluxo Google Forms → GitHub Issues.
