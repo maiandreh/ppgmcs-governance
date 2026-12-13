@@ -6,12 +6,20 @@
 
 - [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
 - [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
+- [Apresentação do sistema editorial](sistema-editorial.html) — arquitetura, papéis, fluxo, distribuição e catálogo de templates.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os dois HTMLs demonstrativos (`index.html` e `publicacoes.html`) e `.nojekyll`.
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os três HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`) e `.nojekyll`.
 
 ## Fluxo editorial demonstrativo
 
 A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456` já carregado, seis templates com campos preenchidos automaticamente e dados fictícios, indicação opcional de acompanhante, envio para análise, decisão, recuperação por e-mail fictício, reenvio de ajustes e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
+
+## Documentação do sistema editorial
+
+- [Regras, papéis, estados e arquitetura](../../docs/sistema-editorial-publicacoes.md)
+- [Catálogo proposto de 25 templates](../../docs/catalogo-templates-publicacao.md)
+
+A apresentação expõe o fluxo e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
 
 ## Organização adotada
 
