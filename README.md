@@ -25,6 +25,7 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 
 - [Arquitetura de informação e menus](docs/arquitetura-portal.md) — **ponto de partida**
 - [Sistema editorial: templates, acesso, aprovação e geração estática](docs/sistema-editorial-publicacoes.md)
+- [Gerações acadêmicas, vigência e guias normativos](docs/geracoes-vigencia-normativa.md) — proposta para discussão e conferência institucional
 - [Catálogo de 25 templates de publicação](docs/catalogo-templates-publicacao.md)
 - [Catálogo mestre — 51 itens](docs/catalogo-processos.md)
 - [Catálogo estruturado JSON](data/portal/catalogo.json) — espelho do conteúdo embutido no HTML
