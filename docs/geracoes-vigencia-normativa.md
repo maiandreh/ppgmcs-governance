@@ -110,3 +110,13 @@ Antes de publicar regras reais, secretaria/coordenação e demais órgãos compe
 É necessária revisão de todas as gerações potencialmente afetadas por cada ato novo, preservação do histórico e indicação explícita de itens ainda não verificados. Esta fase limita-se ao **registro do requisito**; não se está criando esquema definitivo do template, motor de precedência normativa, cálculo de prazos ou implantação. Detalhamento e competências deverão ser discutidos com os colegas e confirmados pelas instâncias competentes.
 
 Veja [levantamento da demanda DA-01](levantamento.md#demanda-acadêmica-essencial--quadro-de-obrigações-por-geração-13122026).
+
+## 12. Protótipo de página dedicada e referências externas
+
+A [POC de consulta por geração](../prototypes/portal/geracoes.html) é uma subpágina independente na seção Documentos. O estudante seleciona período/edital, filtra obrigações por assunto e vê exemplos de documentos de fundamentação e histórico. Nenhum prazo do demonstrativo representa requisito real e nenhuma geração foi homologada.
+
+O desenho considera referências de navegação: **University of Kansas — Catalog Year** (requisitos vinculados ao ano de catálogo e versões arquivadas); **Instituto de Psicologia da USP — Regimentos e Regulamentos** (versões por período de ingresso e alteração parcial); e **University of Missouri — Catalog Editions** (regras sobre edição aplicável). Esses exemplos inspiram a experiência, mas não podem ser transplantados como normas do PPGMCS.
+
+- https://registrar.ku.edu/catalog-year
+- https://www.ip.usp.br/site/pos_graduacao/regimentos-da-comissao-de-pos-graduacao-e-regulamentos-dos-programas/
+- https://catalog.missouri.edu/academicpolicies/catalogyear/
