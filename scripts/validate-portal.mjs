@@ -123,3 +123,9 @@ for (const type of ['edital','qualificacao','noticia','evento','oportunidade','d
 assert.ok(editorial.includes('id="pub-image"') && editorial.includes('id="live-cover"'), 'O editor precisa de entrada de imagem e prévia');
 assert.ok(editorial.includes('function renderLivePreview()') && editorial.includes("addEventListener('input',renderLivePreview)"), 'Prévia deve atualizar durante edição');
 assert.ok(editorial.includes("id:'edital'") && editorial.includes("image:'./assets/edital.svg'"), 'Edital precisa de template ilustrado');
+
+const contactPage=readFileSync('prototypes/portal/fale-conosco.html','utf8');
+assert.ok(html.includes('href="./fale-conosco.html"'),'Portal precisa acessar Fale Conosco');
+assert.ok(contactPage.includes('id="contact-form"') && contactPage.includes('id="lookup-form"'),'Contato precisa de envio e consulta');
+assert.ok(contactPage.includes("localRecords.set(code") && contactPage.includes("localRecords.get(code"),'Protocolo de demonstração precisa ser consultável');
+assert.ok(contactPage.includes('não envia mensagens à secretaria') && contactPage.includes('https://ppgmcs.com.br/contato'),'Contato não pode simular envio real');
