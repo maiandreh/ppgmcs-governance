@@ -77,7 +77,7 @@ assert.ok(generations.includes('data-topic="qualificacao"') && generations.inclu
 
 const generationEditor = readFileSync('prototypes/portal/editor-geracao.html','utf8');
 assert.ok(editorial.includes('href="./editor-geracao.html"'), 'Subpágina editorial deve acessar o template T26');
-assert.ok(generations.includes('href="./editor-geracao.html"'), 'Guia de gerações deve acessar o template editorial ilustrativo');
+assert.ok(!generations.includes('href="./editor-geracao.html"'), 'Consulta pública por geração não deve expor o editor');
 assert.ok(generationEditor.includes('id="categories"') && generationEditor.includes('id="add-category"'), 'Template T26 deve permitir categorias dinâmicas');
 assert.ok(generationEditor.includes('data-field="deadline"') && generationEditor.includes('data-field="avoid"'), 'Cada item deve informar prazo e alerta');
 assert.ok(generationEditor.includes('edital_id') && generationEditor.includes('generation_id'), 'O modelo deve registrar chaves de edital e geração');
