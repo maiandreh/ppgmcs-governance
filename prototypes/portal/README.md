@@ -77,3 +77,7 @@ Os três HTMLs anteriores estão preservados em [`backups/portal/v2026-12-13-pre
 ## Encadeamento editorial de ingresso (proposta)
 
 O [contrato de referência](../../docs/template-quadro-geracao-vinculos-editais.md) especifica carimbo `generation_id` no edital, `edital_id` em retificações e resultados e a proposta T26 para quadro de obrigações. A aprovação fictícia em `editor-geracao.html` **não** publica nem atualiza `geracoes.html`. A obrigatoriedade do portão entre resultado final e guia é tema da sabatina; a divulgação do resultado oficial não deve ser atrasada por regra puramente editorial não homologada.
+
+## POC não publicada da área da coordenação
+
+A proposta de [Processo seletivo por compartimentos](coord-processo-seletivo.html) existe como **arquivo HTML no repositório**, sem link no portal principal ou cópia para o GitHub Pages. A página apresenta solicitações e aprovações isoladas de edital, retificações, notícias, resultados e T26, com bloqueio ilustrativo do encerramento até a aprovação do quadro da mesma geração. **Arquivo não publicado não é privado**: o repositório é público e a POC não possui controle de acesso. Consulte [o fluxo e decisões pendentes](../../docs/coord-processo-seletivo.md).
