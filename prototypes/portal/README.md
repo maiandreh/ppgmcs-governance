@@ -89,3 +89,11 @@ A proposta de [Processo seletivo com aprovação por pares](coord-processo-selet
 ## Versão visual v1.0-RC — 13/12/2026
 
 A página inicial apresenta linguagem de portal acadêmico, preservando sinalização de conteúdos de exemplo e fontes oficiais para regras e prazos. A vitrine tem três casos (edital, notícia, evento futuro de 2027). Os sete modelos de publicações exibem imagens vetoriais locais e pré-visualização de título, descrição, data e capa em tempo real. É possível selecionar imagem do dispositivo durante a edição, sem upload; a imagem existe apenas na sessão. As imagens locais estão em [assets/](assets/) e fazem parte do deploy. A versão não significa funcionamento dos serviços nem homologação institucional. Ver [registro da versão](../../docs/versoes/portal-v1.0-rc.md).
+
+## Arquitetura institucional de navegação — revisão de 13/12/2026
+
+O [portal](index.html) foi reorganizado segundo a referência do PPGCC/UFMG: a navegação pública agora apresenta páginas autônomas [O Programa](institucional.html), [Ensino](ensino.html), [Pesquisa](pesquisa.html), [Ingresso](ingresso.html), [Vida Acadêmica](vida-academica.html), [Documentos](documentos.html) e [Comunicação](comunicacao.html). A homepage é uma entrada institucional com publicações, consultas rápidas, documentos, serviços e agenda — não uma apresentação de arquitetura de informação ou jornada de produto.
+
+Os itens de catálogo interno continuam no HTML e no JSON sem perda de dados, mas são consultáveis em Serviços e requerimentos. As ferramentas editoriais permanecem acessíveis somente por URLs próprias e pela central de navegação para testes; a página pública e a consulta por geração não oferecem botões de autoria. As páginas informativas dirigem o visitante às fontes existentes em `ppgmcs.com.br` quando ainda não há dados confiáveis para replicação. **A separação de menu não protege as páginas editoriais publicadas no GitHub Pages**; um backend privado é condição de implantação real.
+
+Antes da reorganização, o HTML da homepage foi preservado em [backup pré-institucional](../../backups/portal/v2026-12-13-pre-institucional/index.html).
