@@ -8,7 +8,7 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 
 **[Abrir a POC HTML](prototypes/portal/index.html)** · [Simular publicações](prototypes/portal/publicacoes.html) · [Apresentação do sistema editorial](prototypes/portal/sistema-editorial.html) · [Instruções e limites](prototypes/portal/README.md)
 
-[GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente os três HTMLs demonstrativos; não significa homologação institucional.
+[GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente os HTMLs demonstrativos do portal; não significa homologação institucional.
 
 | Menu | Núcleo dos assuntos |
 | --- | --- |
@@ -25,6 +25,8 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 
 - [Arquitetura de informação e menus](docs/arquitetura-portal.md) — **ponto de partida**
 - [Sistema editorial: templates, acesso, aprovação e geração estática](docs/sistema-editorial-publicacoes.md)
+- [Template T26 e vínculo edital → geração → resultado → obrigações](docs/template-quadro-geracao-vinculos-editais.md) — proposta para sabatina
+- [Editor HTML de quadro por geração](prototypes/portal/editor-geracao.html) — simulação sem publicação real
 - [Gerações acadêmicas, vigência e guias normativos](docs/geracoes-vigencia-normativa.md) — proposta para discussão e conferência institucional
 - [Catálogo de 25 templates de publicação](docs/catalogo-templates-publicacao.md)
 - [Catálogo mestre — 51 itens](docs/catalogo-processos.md)
