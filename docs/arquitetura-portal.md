@@ -93,6 +93,12 @@ flowchart TD
 
 **Sincronização:** nesta fase o `index.html` possui uma cópia do catálogo em `<script id="seed" type="application/json">`. Alterar o JSON **não** altera automaticamente o HTML. Qualquer mudança de item/menu/requisito exige atualizar ambos e verificar a correspondência. Em etapa posterior, gerar o HTML a partir do JSON no build seria preferível.
 
+## Evolução editorial proposta — 13/12/2026
+
+A publicação de todo conteúdo público passará por templates versionados, inclusive páginas permanentes, FAQ, normas e agenda. Isso é uma camada de autoria **separada** dos seis menus e dos 51 registros de processos e conteúdos. [Sistema editorial](sistema-editorial-publicacoes.md) · [Catálogo T01–T25](catalogo-templates-publicacao.md) · [Apresentação visual](../prototypes/portal/sistema-editorial.html).
+
+O site definitivo deverá ser **gerado estaticamente** a partir de conteúdo aprovado. O Pages é só demonstrativo. Verificação por e-mail e aprovação dependem de backend privado; não são implementadas pelo HTML atual.
+
 ## Critérios de aceitação estrutural
 
 1. Os seis menus e respectivos subassuntos devem ser localizáveis por teclado e em dispositivos móveis.
