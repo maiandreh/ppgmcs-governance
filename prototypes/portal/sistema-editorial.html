@@ -20,10 +20,10 @@
 <body>
 <main class="deck" aria-label="Apresentação do projeto editorial PPGMCS">
 <section class="slide active" data-title="Abertura" aria-roledescription="slide">
-  <div class="topline"><span class="eyebrow">PPGMCS · Proposta de arquitetura e governança</span><span class="pill note">Apresentação para discussão · 16/12/2026</span></div>
-  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Uma proposta de sistema editorial: formulários estruturados, participação da comunidade, aprovação responsável e geração automática do portal.</p></div>
-  <div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
-  <p class="aside">Esta apresentação explica uma proposta e uma demonstração. Não descreve um sistema institucional já implantado.</p>
+  <div class="topline"><span class="eyebrow">PPGMCS · Proposta de arquitetura e governança</span><span class="pill note">Hipóteses para sabatina · 16/12/2026 · NÃO APROVADAS</span></div>
+  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Hipóteses de sistema editorial para debate coletivo: formulários estruturados, participação da comunidade, revisão responsável e geração automática do portal.</p></div>
+  <div class="callout"><strong>Status da proposta:</strong> conteúdo integralmente pendente de avaliação dos colegas. As opções exibidas são hipóteses técnicas e não decisões aprovadas.</div><div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
+  <p class="aside">Todas as definições apresentadas estão em avaliação pelos colegas. Não há aprovação de grupo, homologação institucional ou sistema implantado.</p>
   <aside class="speaker"><strong>Argumento de abertura:</strong> o objetivo não é trocar a autoridade da secretaria por automação. É retirar o trabalho repetitivo de publicar e atualizar conteúdo sem perder a responsabilidade acadêmica.</aside>
 </section>
 
@@ -35,7 +35,7 @@
 </section>
 
 <section class="slide" data-title="Princípio central" aria-roledescription="slide">
-  <span class="eyebrow">02 · Decisão central</span><h2>Todo conteúdo público nasce de um template.</h2>
+  <span class="eyebrow">02 · Hipótese para discussão</span><h2>Devemos organizar todo conteúdo público por templates?</h2>
   <p class="lead">Em vez de editar páginas, o autor seleciona a finalidade da publicação e preenche somente os campos pertinentes.</p>
   <div class="grid2"><div class="tile teal"><h3>O template define</h3><div class="list"><div class="list-item"><b>Campos e validações</b><span>Ex.: título, data, orientador, fonte e vigência.</span></div><div class="list-item"><b>Destinos automáticos</b><span>Ex.: agenda, Qualificação e Defesa, notícias.</span></div><div class="list-item"><b>Política editorial</b><span>Quem pode enviar e quem precisa aprovar.</span></div></div></div><div class="tile purple"><h3>O autor informa</h3><div class="list"><div class="list-item"><b>Conteúdo específico</b><span>Dados da banca, evento, oportunidade ou página.</span></div><div class="list-item"><b>Fonte ou evidência</b><span>Link/documento de origem quando necessário.</span></div><div class="list-item"><b>Acompanhante opcional</b><span>Docente ou colaborador com ciência do assunto.</span></div></div></div></div>
   <div class="principle">Uma publicação estruturada pode aparecer em várias áreas do site, sem duplicação.</div>
@@ -43,7 +43,7 @@
 </section>
 
 <section class="slide" data-title="Arquitetura" aria-roledescription="slide">
-  <span class="eyebrow">03 · Arquitetura</span><h2>Separamos a edição do conteúdo da consulta pública.</h2>
+  <span class="eyebrow">03 · Arquitetura proposta</span><h2>Faz sentido separar edição de conteúdo e consulta pública?</h2>
   <div class="sequence">
     <div class="tile blue"><span class="number blue">1</span><h3>Sistema editorial</h3><p>Identificação, templates, rascunhos, revisões e notificações.</p><span class="pill">Privado · backend</span></div>
     <span class="arrow">→</span><div class="tile teal"><span class="number teal">2</span><h3>Gerador estático</h3><p>Converte apenas conteúdo aprovado em arquivos HTML e índices.</p><span class="pill">Build controlado</span></div>
@@ -54,7 +54,7 @@
 </section>
 
 <section class="slide" data-title="Modelos de publicação" aria-roledescription="slide">
-  <span class="eyebrow">04 · Inventário editorial</span><h2>25 templates propostos; seis já demonstrados.</h2>
+  <span class="eyebrow">04 · Catálogo candidato</span><h2>25 templates para avaliação; seis exemplos demonstrativos.</h2>
   <div class="grid3">
     <div class="tile blue"><span class="number blue">T01–T06</span><h3>Ingresso e vida acadêmica</h3><p>Editais, resultados, disciplinas, prazos, procedimentos, normas.</p></div>
     <div class="tile teal"><span class="number teal">T07–T11</span><h3>Qualificação e defesa</h3><p>Bancas, resultados publicáveis, documentos e dissertações.</p></div>
@@ -68,21 +68,21 @@
 </section>
 
 <section class="slide" data-title="Identidade" aria-roledescription="slide">
-  <span class="eyebrow">05 · Acesso</span><h2>O colaborador não precisa criar senha ou cadastro tradicional.</h2>
+  <span class="eyebrow">05 · Autenticação em avaliação</span><h2>Verificação por e-mail é suficiente para o autor?</h2>
   <div class="grid2"><div class="tile blue"><h3>Autor: e-mail verificado</h3><div class="step"><span class="n">1</span><div><b>Informa e-mail</b><small>Domínio permitido, ainda a definir institucionalmente.</small></div></div><div class="step"><span class="n">2</span><div><b>Recebe código temporário</b><small>Prova controle da caixa postal.</small></div></div><div class="step"><span class="n">3</span><div><b>Submete e recupera</b><small>Usa novo desafio para acompanhar os próprios protocolos.</small></div></div></div><div class="tile amber"><h3>Aprovador: identidade reforçada</h3><div class="step"><span class="n">1</span><div><b>Identidade explicitamente autorizada</b><small>Por template e área de competência.</small></div></div><div class="step"><span class="n">2</span><div><b>Autenticação multifator real</b><small>Ex.: passkey/WebAuthn ou provedor institucional.</small></div></div><div class="step"><span class="n">3</span><div><b>Decisão registrada</b><small>Sem aprovação por pertencer apenas a um domínio.</small></div></div></div></div>
   <div class="callout">Código recebido por e-mail é <b>autenticação sem senha de um fator</b>; não é, sozinho, 2FA. A aplicação real exige limites de tentativas, expiração, uso único e autorização no servidor.</div>
   <aside class="speaker"><strong>Argumento:</strong> menos fricção para colaborar, sem diminuir o rigor da aprovação. A ausência de cadastro visual não significa ausência de registro interno: identidade, protocolos e permissões continuam necessários.</aside>
 </section>
 
 <section class="slide" data-title="Papéis" aria-roledescription="slide">
-  <span class="eyebrow">06 · Governança</span><h2>Estar informado não significa ter poder de aprovar.</h2>
+  <span class="eyebrow">06 · Papéis para avaliação</span><h2>Como separar ciência, revisão e aprovação?</h2>
   <div class="grid3"><div class="tile blue"><h3>Autor</h3><p>Cria, corrige e acompanha as próprias publicações, após verificação de e-mail.</p></div><div class="tile purple"><h3>Acompanhante</h3><p>Docente/colaborador opcional recebe ciência e pode entrar em contato com a equipe editorial.</p><span class="pill">Não aprova</span></div><div class="tile amber"><h3>Revisor</h3><p>Confere informações, fontes, completude e pode solicitar correções.</p></div><div class="tile green"><h3>Aprovador</h3><p>Autoriza ou rejeita conforme a competência institucional e o tipo de conteúdo.</p></div><div class="tile teal"><h3>Administrador</h3><p>Configura templates, domínios, permissões e infraestrutura.</p></div><div class="tile"><h3>Visitante</h3><p>Consulta exclusivamente conteúdos públicos aprovados, sem identificação.</p></div></div>
   <div class="principle">O acompanhante é um canal de ciência, não um aprovador informal.</div>
   <aside class="speaker"><strong>Pergunta provável:</strong> “O orientador recebe e-mail, então ele pode aprovar?” Não automaticamente. A indicação só gera notificação; autorização vem de regra institucional independente. É preciso definir minimização dos dados e opção de parar notificações.</aside>
 </section>
 
 <section class="slide" data-title="Fluxograma" aria-roledescription="slide">
-  <span class="eyebrow">07 · Desenho do fluxo</span><h2>Uma decisão, três caminhos.</h2>
+  <span class="eyebrow">07 · Fluxo proposto — não homologado</span><h2>Este fluxo atende às responsabilidades do programa?</h2>
   <p class="sub">Acompanhante recebe ciência opcional. Ajustes retornam ao autor, rejeição encerra a submissão, aprovação libera geração estática.</p>
   <div class="flow-diagram" role="img" aria-label="Fluxograma: verificar e-mail, escolher template, revisar e decidir. Aprovar leva à geração do site estático e publicação; solicitar ajustes devolve ao autor; rejeitar encerra; acompanhante recebe ciência.">
   <svg viewBox="0 0 1100 545" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -111,15 +111,15 @@
 </section>
 
 <section class="slide" data-title="Distribuição" aria-roledescription="slide">
-  <span class="eyebrow">08 · Destinos automáticos</span><h2>Exemplo: uma banca, uma publicação, várias exibições.</h2>
+  <span class="eyebrow">08 · Regra proposta</span><h2>Uma banca pode alimentar várias áreas automaticamente?</h2>
   <div class="grid2"><div class="tile teal"><span class="pill">T07 · Qualificação</span><h3 style="margin-top:15px">Modelo multimodal para análise da evasão acadêmica</h3><p>Discente Exemplo · Orientação Exemplo</p><p>18/03/2027 · data e informações fictícias</p><div class="list-item"><b>Fonte única aprovada</b><span>Identificador estável, revisão, vigência, metadados e autorizações.</span></div></div><div class="tile green"><h3>Gerado automaticamente em:</h3><div class="step"><span class="n">✓</span><div><b>Qualificação e Defesa</b><small>Ficha e histórico público autorizado.</small></div></div><div class="step"><span class="n">✓</span><div><b>Agenda acadêmica</b><small>Data, modalidade e acesso público permitido.</small></div></div><div class="step"><span class="n">?</span><div><b>Página inicial</b><small>Destaque opcional, sujeito à revisão.</small></div></div></div></div>
   <div class="principle">O autor não decide arbitrariamente onde publicar: o template define destinos e o aprovador valida exceções.</div>
   <aside class="speaker"><strong>Defesa:</strong> evita criar três versões distintas da mesma banca e esquecer de corrigir alguma. Remarcação ou cancelamento deve atualizar todas as áreas a partir da fonte da verdade.</aside>
 </section>
 
 <section class="slide" data-title="Alternativas e riscos" aria-roledescription="slide">
-  <span class="eyebrow">09 · Justificativas e limites</span><h2>Por que esse desenho — e o que ele não resolve sozinho?</h2>
-  <div class="grid2"><div class="tile green"><h3>Decisões e benefícios esperados</h3><div class="list"><div class="list-item"><b>Templates vs. texto livre</b><span>Validação e consistência editorial.</span></div><div class="list-item"><b>E-mail sem senha vs. contas tradicionais</b><span>Menor fricção para autores ocasionais.</span></div><div class="list-item"><b>Site estático vs. portal dinâmico integral</b><span>Separa superfície pública de processos protegidos.</span></div><div class="list-item"><b>Acompanhante vs. aprovação informal</b><span>Colaboração sem confundir competências.</span></div></div></div><div class="tile amber"><h3>Riscos que precisam de controles</h3><div class="list"><div class="list-item"><b>E-mail não é MFA</b><span>Regras diferentes para autor e aprovador.</span></div><div class="list-item"><b>Dados acadêmicos e pessoais</b><span>LGPD, consentimentos quando pertinentes, minimização e revisão.</span></div><div class="list-item"><b>Conteúdo desatualizado</b><span>Expiração, versões, fontes e arquivamento.</span></div><div class="list-item"><b>Permissões e disponibilidade</b><span>Delegação formal, auditoria, recuperação e plano operacional.</span></div></div></div></div>
+  <span class="eyebrow">09 · Argumentos para debate</span><h2>Quais escolhas fazem sentido? Quais riscos faltam?</h2>
+  <div class="grid2"><div class="tile green"><h3>Hipóteses e benefícios esperados</h3><div class="list"><div class="list-item"><b>Templates vs. texto livre</b><span>Validação e consistência editorial.</span></div><div class="list-item"><b>E-mail sem senha vs. contas tradicionais</b><span>Menor fricção para autores ocasionais.</span></div><div class="list-item"><b>Site estático vs. portal dinâmico integral</b><span>Separa superfície pública de processos protegidos.</span></div><div class="list-item"><b>Acompanhante vs. aprovação informal</b><span>Colaboração sem confundir competências.</span></div></div></div><div class="tile amber"><h3>Riscos que precisam de controles</h3><div class="list"><div class="list-item"><b>E-mail não é MFA</b><span>Regras diferentes para autor e aprovador.</span></div><div class="list-item"><b>Dados acadêmicos e pessoais</b><span>LGPD, consentimentos quando pertinentes, minimização e revisão.</span></div><div class="list-item"><b>Conteúdo desatualizado</b><span>Expiração, versões, fontes e arquivamento.</span></div><div class="list-item"><b>Permissões e disponibilidade</b><span>Delegação formal, auditoria, recuperação e plano operacional.</span></div></div></div></div>
   <aside class="speaker"><strong>Pergunta provável:</strong> “Por que não usar apenas Google Forms?” Forms pode coletar respostas, mas o modelo proposto exige campos por template, verificação de e-mail, controle de versões, autorização de servidor, destino automático e publicação consistente. A tecnologia final ainda não está definida.</aside>
 </section>
 
@@ -132,21 +132,21 @@
 </section>
 
 <section class="slide" data-title="Próximos passos" aria-roledescription="slide">
-  <span class="eyebrow">11 · Recorte de implementação</span><h2>Começar pequeno, sem perder o modelo de governança.</h2>
+  <span class="eyebrow">11 · MVP candidato</span><h2>Um piloto pequeno seria uma boa forma de validar a ideia?</h2>
   <div class="grid3"><div class="tile blue"><span class="number blue">1</span><h3>Validar o processo</h3><p>Confirmar domínios aceitos, quem revisa e aprova cada template, fontes e regras de divulgação.</p></div><div class="tile amber"><span class="number amber">2</span><h3>Entregar um MVP editorial</h3><p>Cinco templates reais: T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia.</p></div><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Gerar o portal</h3><p>Publicar conteúdos aprovados, com histórico, indicadores de revisão, expiração e atualização automática.</p></div></div>
   <div class="principle">Primeiro validamos responsabilidades e informação; depois automatizamos o processo.</div>
   <aside class="speaker"><strong>Por que esse MVP?</strong> Abrange os cenários de maior variedade editorial na POC: agenda, prazo, notícia, informação institucional, acompanhamento e múltiplos destinos. Não pressupõe que todas as regras acadêmicas já estejam homologadas.</aside>
 </section>
 
 <section class="slide" data-title="Deliberação" aria-roledescription="slide">
-  <span class="eyebrow">12 · Decisões solicitadas ao grupo</span><h2>O que precisamos decidir para avançar?</h2>
-  <div class="grid2"><div class="tile teal"><h3>Validar a direção</h3><div class="list"><div class="list-item"><b>Conteúdo estruturado por templates</b><span>Inclusive páginas permanentes, FAQ e documentos.</span></div><div class="list-item"><b>Revisão e aprovação separadas</b><span>Autor, acompanhante, revisor e autoridade competente.</span></div><div class="list-item"><b>Portal público gerado estaticamente</b><span>Sem vincular a produção definitiva ao GitHub Pages.</span></div></div></div><div class="tile amber"><h3>Definir antes de implementar</h3><div class="list"><div class="list-item"><b>Domínios e responsáveis</b><span>Quem submete, acompanha, revisa e aprova.</span></div><div class="list-item"><b>Critérios acadêmicos e LGPD</b><span>Quais dados podem ser divulgados e por quem.</span></div><div class="list-item"><b>Operação técnica</b><span>Backend, e-mail, MFA, infraestrutura e manutenção.</span></div></div></div></div>
-  <div class="principle">A proposta preserva a participação dos estudantes e a autoridade de aprovação das instâncias competentes.</div>
-  <aside class="speaker"><strong>Encerramento:</strong> peça aprovação da direção de arquitetura e autorização para detalhar o MVP, não para publicar como sistema oficial agora. As decisões institucionais pendentes ficam registradas como itens de validação.</aside>
+  <span class="eyebrow">12 · Sabatina e encaminhamentos</span><h2>O que o grupo aceita, altera ou rejeita?</h2><p class="sub">Não há deliberação prévia. Para cada hipótese: confirmar o problema, discutir alternativas, identificar riscos e registrar a posição dos colegas.</p>
+  <div class="grid2"><div class="tile teal"><h3>Questões para apreciação</h3><div class="list"><div class="list-item"><b>Conteúdo estruturado por templates</b><span>Inclusive páginas permanentes, FAQ e documentos.</span></div><div class="list-item"><b>Revisão e aprovação separadas</b><span>Autor, acompanhante, revisor e autoridade competente.</span></div><div class="list-item"><b>Portal público gerado estaticamente</b><span>Sem vincular a produção definitiva ao GitHub Pages.</span></div></div></div><div class="tile amber"><h3>Questões ainda sem consenso</h3><div class="list"><div class="list-item"><b>Domínios e responsáveis</b><span>Quem submete, acompanha, revisa e aprova.</span></div><div class="list-item"><b>Critérios acadêmicos e LGPD</b><span>Quais dados podem ser divulgados e por quem.</span></div><div class="list-item"><b>Operação técnica</b><span>Backend, e-mail, MFA, infraestrutura e manutenção.</span></div></div></div></div>
+  <div class="principle">A proposta busca conciliar colaboração e autoridade institucional, mas a distribuição real de competências precisa ser confirmada coletivamente.</div>
+  <aside class="speaker"><strong>Encerramento:</strong> peça críticas, alternativas e encaminhamento para análise; não solicite que o grupo trate as hipóteses como aprovadas por ausência de objeções. As decisões institucionais pendentes ficam registradas como itens de validação.</aside>
 </section>
 
 <section class="slide" data-title="Demonstração" aria-roledescription="slide">
-  <span class="eyebrow">13 · Demonstração guiada</span><h2>Vamos percorrer uma publicação de ponta a ponta.</h2>
+  <span class="eyebrow">13 · Exemplo de interação, não sistema aprovado</span><h2>Vamos percorrer uma publicação de ponta a ponta.</h2>
   <div class="grid2"><div class="tile teal"><h3>Na demonstração, mostrar</h3><p>1. Confirmar código fictício <b>123456</b>.</p><p>2. Escolher template com exemplo preenchido.</p><p>3. Indicar acompanhante para ciência.</p><p>4. Submeter e simular decisão do aprovador.</p><p>5. Visualizar destinos e recuperação por e-mail.</p></div><div class="tile blue"><h3>Reforçar ao público</h3><p>É uma simulação de fluxo, não uma publicação real.</p><p>Os nomes, contatos, bancas e datas são fictícios.</p><p>Os dados do demonstrativo não são persistidos em servidor.</p></div></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador de publicação ↗</a><a class="link-btn secondary" href="./index.html" target="_blank" rel="noopener">Ver portal demonstrativo ↗</a></div>
   <p class="footer-hint">Setas ← → para navegar · tecla N para notas de defesa · F para tela cheia · P para imprimir/exportar</p>
