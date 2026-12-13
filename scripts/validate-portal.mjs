@@ -55,3 +55,10 @@ for (const color of ['blue', 'teal', 'amber', 'green', 'red', 'violet']) {
   assert.ok(presentation.includes('class="node ' + color + '"'), 'Fluxograma sem uma categoria visual: ' + color);
 }
 assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxograma deve apresentar os caminhos de retorno e rejeição');
+
+assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 14, 'A apresentação para reunião deve ter 14 telas');
+assert.equal((presentation.match(/class="speaker"/g) || []).length, 14, 'Cada tela precisa de notas de defesa');
+for (const id of ['prev','next','notes','full','print']) {
+ assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
+}
+assert.ok(presentation.includes('requestFullscreen') && presentation.includes("window.print()"), 'A apresentação precisa de modo tela cheia e impressão');
