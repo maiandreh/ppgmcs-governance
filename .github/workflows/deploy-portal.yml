@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Publicar protótipo e subpágina editorial
+    name: Publicar portal e demonstrações editoriais
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -39,9 +39,11 @@ jobs:
         run: |
           test -f prototypes/portal/index.html
           test -f prototypes/portal/publicacoes.html
+          test -f prototypes/portal/sistema-editorial.html
           mkdir -p _site
           cp prototypes/portal/index.html _site/index.html
           cp prototypes/portal/publicacoes.html _site/publicacoes.html
+          cp prototypes/portal/sistema-editorial.html _site/sistema-editorial.html
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
