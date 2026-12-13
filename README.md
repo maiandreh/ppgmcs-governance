@@ -6,9 +6,9 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 
 ## Protótipo atual — seis menus temáticos
 
-**[Abrir a POC HTML](prototypes/portal/index.html)** · [Orientações de execução e limites](prototypes/portal/README.md)
+**[Abrir a POC HTML](prototypes/portal/index.html)** · [Simular publicações](prototypes/portal/publicacoes.html) · [Apresentação do sistema editorial](prototypes/portal/sistema-editorial.html) · [Instruções e limites](prototypes/portal/README.md)
 
-[GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente o HTML do protótipo; não significa homologação institucional.
+[GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente os três HTMLs demonstrativos; não significa homologação institucional.
 
 | Menu | Núcleo dos assuntos |
 | --- | --- |
@@ -19,11 +19,13 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 | **5. Pesquisa e Oportunidades** | Parcerias/laboratórios, oportunidades, eventos, auxílios, **fale conosco** |
 | **6. Institucional** | Docentes, credenciamento, autoavaliação, colegiado e gestão de agenda |
 
-**FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **32 requisitos (RF-01–RF-32) estão disponíveis no checklist interativo e na especificação; sua presença não significa homologação.**
+**FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **32 requisitos (RF-01–RF-32) estão documentados, mas o checklist não aparece no portal público.**
 
 ## Onde estão as definições atuais
 
 - [Arquitetura de informação e menus](docs/arquitetura-portal.md) — **ponto de partida**
+- [Sistema editorial: templates, acesso, aprovação e geração estática](docs/sistema-editorial-publicacoes.md)
+- [Catálogo de 25 templates de publicação](docs/catalogo-templates-publicacao.md)
 - [Catálogo mestre — 51 itens](docs/catalogo-processos.md)
 - [Catálogo estruturado JSON](data/portal/catalogo.json) — espelho do conteúdo embutido no HTML
 - [Requisitos do MVP, RF-01 a RF-32](docs/requisitos-portal-mvp.md)
@@ -32,6 +34,10 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 - [Levantamento original — histórico](docs/levantamento.md)
 
 O `index.html` é um protótipo autocontido e mantém uma cópia do catálogo no elemento `script#seed`. **A edição do JSON isoladamente não modifica o HTML**: atualizar ambos até existir build de geração automatizada.
+
+## Publicações acadêmicas (sistema proposto)
+
+Todo conteúdo público deverá derivar de um template versionado, com destinos automáticos e publicação após aprovação. Autor entra sem senha por verificação de e-mail (um fator, não MFA), escolhe modelo e pode indicar um acompanhante para ciência. Acompanhante **não aprova**; revisores e aprovadores têm identidade e permissões específicas, com MFA real para aprovação. O portal definitivo será **gerado estaticamente** por conteúdo autorizado. **GitHub Pages permanece apenas uma POC.** Não existe backend de submissão ou envio de e-mails implementado.
 
 ## Registrar demandas de melhoria no projeto
 
