@@ -1,8 +1,8 @@
 # Decisão de trabalho — sistema editorial e geração estática
 
-**Data:** 13/12/2026. **Status:** direção funcional adotada para demonstração; pendente de validação institucional e técnica antes de produção.
+**Data:** 13/12/2026. **Status:** PROPOSTA PARA DEBATE — não deliberada nem aprovada pelos colegas, equipe, coordenação ou instâncias institucionais. Este documento registra hipóteses de trabalho a serem submetidas à crítica e validação coletiva.
 
-## Direção definida
+## Hipóteses de arquitetura e funcionamento submetidas à avaliação
 
 1. Site público será gerado de dados estruturados e publicações aprovadas; GitHub Pages permanece **somente demonstrativo**.
 2. Todo conteúdo público possuirá um template, inclusive páginas permanentes, FAQ, normas e contato.
@@ -23,6 +23,10 @@
 - [Simulador](../../prototypes/portal/publicacoes.html)
 - [Portal público demonstrativo](../../prototypes/portal/index.html)
 
-## Questões em aberto
+## Questões para a sabatina e deliberação coletiva
 
 Confirmação dos domínios institucionais aceitos; lista e competência de aprovadores; infraestrutura de autenticação e e-mail; hospedagem definitiva; política de dados/arquivos; integração com sistemas existentes; critérios de homologação e publicação de conteúdos normativos. Não divulgar a proposta como sistema operacional.
+
+## Critério para mudança de status
+
+Até a reunião de avaliação, **nenhuma das dez hipóteses acima deve ser apresentada como decisão de grupo**. Ao final, registrar separadamente: pontos aceitos como orientação técnica; pontos que exigem alteração; pontos rejeitados; responsáveis por validação acadêmica e de segurança; data e participantes da deliberação; evidências e próximos passos. Aceite em reunião não equivale à homologação institucional ou autorização de produção.
