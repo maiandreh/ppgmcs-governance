@@ -136,7 +136,7 @@ assert.ok(html.includes('id="highlight-toggle"') && html.includes('window.setInt
 assert.ok(html.includes('prefers-reduced-motion') && html.includes('visibilitychange'), 'Rotação deve respeitar preferências de movimento e visibilidade');
 const academicEvents = html.match(/"day":"2027-[0-9]{2}-[0-9]{2}"/g)||[];
 assert.ok(academicEvents.length >= 20, 'Calendário precisa de variedade de atividades ao longo de 2027');
-assert.ok(html.includes('Nenhum destes eventos está confirmado'), 'Calendário ilustrativo não pode parecer oficial');
+assert.ok(html.includes('Ambiente de visualização. Conteúdos e datas ilustrativos, sem validade oficial.'), 'O portal deve identificar discretamente o ambiente de visualização');
 assert.ok(contactPage.includes('id="faq-search"') && (contactPage.match(/class="faq-item"/g)||[]).length >= 8, 'Fale Conosco precisa de pelo menos oito perguntas frequentes pesquisáveis');
 
 const publicRecordPage=readFileSync('prototypes/portal/publicacao.html','utf8');
@@ -154,3 +154,11 @@ for (const area of ['institucional','ensino','pesquisa','ingresso','vida-academi
  assert.ok(page.includes('publicacoes-vitrine.js'), 'Área sem motor de projeção editorial: '+area);
 }
 assert.ok((publicationEngine.match(/"id":"exemplo-/g)||[]).length >= 19, 'A vitrine deve conter no mínimo 19 exemplos de publicação');
+
+// A interface pública não deve exibir métricas de desenvolvimento em cartões ou textos editoriais.
+assert.ok(!publicationEngine.includes('publicações de exemplo ou de aprovação simulada nesta página'), 'Remover contador explicativo da vitrine');
+assert.ok(!html.includes('Conteúdo ilustrativo</span>') && !html.includes('Exemplos de como editais'), 'Remover linguagem de desenvolvimento dos destaques');
+for (const area of ['institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao']) {
+ const page=readFileSync('prototypes/portal/'+area+'.html','utf8');
+ assert.ok(!page.includes('Ambiente demonstrativo: nomes') && !page.includes('Os registros abaixo são exemplos'), 'Área institucional ainda mostra linguagem de protótipo: '+area);
+}
