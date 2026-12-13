@@ -53,6 +53,7 @@ jobs:
           cp prototypes/portal/editor-geracao.html _site/editor-geracao.html
           cp prototypes/portal/coord-processo-seletivo.html _site/coord-processo-seletivo.html
           cp prototypes/portal/atalhos.html _site/atalhos.html
+          cp prototypes/portal/fale-conosco.html _site/fale-conosco.html
           for page in institucional ensino pesquisa ingresso vida-academica documentos comunicacao; do
             test -f "prototypes/portal/$page.html"
             cp "prototypes/portal/$page.html" "_site/$page.html"
