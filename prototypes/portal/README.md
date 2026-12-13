@@ -6,9 +6,10 @@
 
 - [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
 - [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
+- [Consulta documental por geração](geracoes.html) — página dedicada, acionada na seção Documentos, com obrigações ilustrativas por assunto, fontes e histórico.
 - [Apresentação do sistema editorial](sistema-editorial.html) — apresentação em 15 telas para reuniões, com fluxograma colorido, justificativas, decisões, notas de defesa, tela cheia e impressão.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os três HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`) e `.nojekyll`.
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os quatro HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`, `geracoes.html`) e `.nojekyll`.
 
 ## Fluxo editorial demonstrativo
 
@@ -67,3 +68,7 @@ Na raiz do repositório, execute `node scripts/validate-portal.mjs` para verific
 3. Verificar sucesso do job e o endereço no Pages.
 
 Publicação de POC no Pages não é publicação oficial do PPGMCS. Não enviar informações pessoais ou documentos internos à demonstração.
+
+## Versão de segurança antes da página de gerações
+
+Os três HTMLs anteriores estão preservados em [`backups/portal/v2026-12-13-pre-geracoes/`](../../backups/portal/v2026-12-13-pre-geracoes/) com manifesto, SHA de arquivo e cópias verificadas. Essa pasta não integra a publicação no Pages.
