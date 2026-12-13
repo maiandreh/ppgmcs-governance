@@ -50,3 +50,8 @@ assert.ok(presentation.includes('href="./index.html"'), 'A apresentação deve r
 assert.ok(presentation.includes('T01–T06') && presentation.includes('T22–T25'), 'A apresentação deve cobrir os grupos do catálogo de templates');
 assert.ok(presentation.includes('GitHub Pages apenas para demonstração.'), 'A apresentação deve distinguir Pages da hospedagem real');
 assert.ok(!presentation.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A apresentação não deve ter marca d’água');
+assert.ok(presentation.includes('class="flow-diagram"'), 'A apresentação deve conter o fluxograma visual');
+for (const color of ['blue', 'teal', 'amber', 'green', 'red', 'violet']) {
+  assert.ok(presentation.includes('class="node ' + color + '"'), 'Fluxograma sem uma categoria visual: ' + color);
+}
+assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxograma deve apresentar os caminhos de retorno e rejeição');
