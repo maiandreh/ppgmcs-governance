@@ -174,3 +174,7 @@ Domínios que podem submeter e acompanhar; e-mails aprovadores por área; delega
 ## 14. Vínculos entre publicações de ingresso e quadro de geração
 
 Proposta de vinculação por chaves estáveis: edital T01 com `edital_id` e `generation_id`; retificações T01-R e resultados T02 com `edital_id`; quadro T26 versionado por `generation_id` com categorias e itens de pré-requisito, prazo, impedimentos, risco e atos oficiais. A sequência resultado final → preparação/conferência do quadro → aprovação de guia é uma **hipótese de portão editorial**, sem impedir automaticamente a divulgação oficial do resultado enquanto o grupo não decidir. Especificação: [template por geração e encadeamento](template-quadro-geracao-vinculos-editais.md); [editor HTML da POC](../prototypes/portal/editor-geracao.html).
+
+## Área reservada de coordenação para processos seletivos (proposta)
+
+Para agrupar publicações com estados de revisão separados, propõe-se o **processo seletivo como contêiner com compartimentos** (edital, retificação, notícia, resultados e T26). Cada publicação solicita aprovação própria. Um bloqueio de encerramento confere o resultado final e o quadro normativo aprovado para a mesma geração, sem atrasar automaticamente a divulgação oficial dos resultados. [Especificação](coord-processo-seletivo.md). [POC de coordenação (não publicada no Pages)](../prototypes/portal/coord-processo-seletivo.html). Esta solução depende de sabatina e autenticação real para ser implementada.
