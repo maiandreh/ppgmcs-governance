@@ -74,6 +74,11 @@ assert.ok(generations.includes('href="./index.html#documentos"'), 'A página de 
 assert.ok(generations.includes('Protótipo sem valor normativo.'), 'A página deve sinalizar dados ilustrativos sem valor normativo');
 assert.ok(generations.includes('https://ppgmcs.com.br/documentos'), 'A página deve referenciar a fonte oficial de normas');
 assert.ok(generations.includes('data-topic="qualificacao"') && generations.includes('data-topic="defesa"'), 'O guia deve permitir filtragem por assunto');
+assert.ok(['2024_1','2024_2','2025_1','2026_1','2027_1'].every(id=>generations.includes("'"+id+"'")), 'Guia deve conter cinco gerações fictícias completas');
+assert.ok(generations.includes('credits:24') && generations.includes('credits:28') && generations.includes('credits:30'), 'Guia precisa mostrar regras distintas de créditos');
+assert.ok(generations.includes('SIM-RES-2026-04') && generations.includes('SIM-DEL-2026-07'), 'Guia precisa ilustrar alteração parcial e exceção por geração');
+assert.ok(generations.includes('addMonths(') && generations.includes('addDays('), 'Prazos do guia devem ser calculados a partir das datas fictícias');
+assert.ok(generations.includes('id="rules-list"') && generations.includes('id="history"'), 'Guia precisa de acervo de atos e histórico por geração');
 
 const generationEditor = readFileSync('prototypes/portal/editor-geracao.html','utf8');
 assert.ok(editorial.includes('href="./editor-geracao.html"'), 'Subpágina editorial deve acessar o template T26');
