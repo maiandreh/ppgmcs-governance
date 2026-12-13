@@ -4,6 +4,8 @@
 
 ## Abrir
 
+**[Central de navegação dos seis HTMLs](atalhos.html)** — acesso rápido aos protótipos, inclusive ao painel demonstrativo da coordenação.
+
 - [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
 - [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
 - [Editor demonstrativo do quadro da geração](editor-geracao.html) — proposta T26, categorias, requisitos, prazos, riscos, códigos de edital e geração, revisão e aprovação fictícias.
@@ -80,4 +82,6 @@ O [contrato de referência](../../docs/template-quadro-geracao-vinculos-editais.
 
 ## POC não publicada da área da coordenação
 
-A proposta de [Processo seletivo por compartimentos](coord-processo-seletivo.html) existe como **arquivo HTML no repositório**, sem link no portal principal ou cópia para o GitHub Pages. A página apresenta solicitações e aprovações isoladas de edital, retificações, notícias, resultados e T26, com **duas pessoas distintas** na solicitação e aprovação (regra de não autoaprovação), além do bloqueio ilustrativo do encerramento até a aprovação do quadro da mesma geração. **Arquivo não publicado não é privado**: o repositório é público e a POC não possui controle de acesso. Consulte [o fluxo e decisões pendentes](../../docs/coord-processo-seletivo.md).
+A proposta de [Processo seletivo com aprovação por pares](coord-processo-seletivo.html) possui **simulação publicada via GitHub Pages** e aparece na central de navegação, mas não no menu do portal principal. A página apresenta solicitações e aprovações independentes de edital, retificações, notícias, resultados e T26, com **duas pessoas distintas** na solicitação e aprovação (regra de não autoaprovação), além do bloqueio ilustrativo do encerramento até a aprovação do quadro da mesma geração. **Arquivo não publicado não é privado**: o repositório é público e a POC não possui controle de acesso. Consulte [o fluxo e decisões pendentes](../../docs/coord-processo-seletivo.md).
+
+**Atenção à exposição:** a central e a tela de coordenação são acessíveis publicamente no Pages, apesar do aviso `noindex`. Nenhum dado real deve ser digitado; uma implantação privada exige autenticação e autorização no servidor.
