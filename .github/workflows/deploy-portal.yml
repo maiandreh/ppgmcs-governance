@@ -41,6 +41,8 @@ jobs:
           test -f prototypes/portal/publicacoes.html
           test -f prototypes/portal/geracoes.html
           test -f prototypes/portal/editor-geracao.html
+          # A tela de coordenação não entra no artifact: arquivo público no Git, mas não no Pages.
+          test -f prototypes/portal/coord-processo-seletivo.html
           test -f prototypes/portal/sistema-editorial.html
           mkdir -p _site
           cp prototypes/portal/index.html _site/index.html
