@@ -32,3 +32,10 @@ assert.ok(!html.includes('docs.google.com/forms/d/e/'), 'Formulário interno nã
 assert.ok(html.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A POC deve sinalizar RASCUNHO EM ELABORAÇÃO em todas as telas');
 assert.ok(!html.includes('id="requisitos"'), 'A seção interna de requisitos não deve aparecer no portal público');
 console.log('POC consistente: ' + seed.themes.length + ' menus, ' + seed.items.length + ' itens, ' + seed.requirements.length + ' requisitos.');
+
+const editorial = readFileSync('prototypes/portal/publicacoes.html','utf8');
+assert.ok(html.includes('href="./publicacoes.html"'), 'O portal principal deve acessar a POC editorial');
+assert.ok(editorial.includes('href="./index.html"'), 'A POC editorial deve permitir voltar ao portal');
+assert.ok(editorial.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A POC editorial deve identificar-se como rascunho');
+assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação deve ser explicitamente fictícia');
+assert.ok(editorial.includes('Nenhum conteúdo aprovado nesta sessão.'), 'A subpágina não deve afirmar publicação real');
