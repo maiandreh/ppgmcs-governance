@@ -6,6 +6,14 @@ A versão vigente da POC contém **51 registros candidatos** em **6 menus temát
 
 Use como fonte estruturada [`data/portal/catalogo.json`](../data/portal/catalogo.json) e a [arquitetura do portal](arquitetura-portal.md). IDs `P01`–`P51` são estáveis; a ordem de exibição pode variar. Não reutilizar IDs de itens removidos.
 
+## Demanda transversal essencial em avaliação — DA-01
+
+O inventário atual possui orientações de ingresso, vida acadêmica, qualificação/defesa e documentos, mas falta uma **consulta integrada de obrigações, prazos, datas e marcos por geração acadêmica**. Propõe-se vinculá-la a esses itens, sem criar um novo serviço individual nem alterar os 51 IDs existentes nesta etapa.
+
+A consulta deverá considerar edital/turma/período de ingresso, regras anteriores que **ainda permaneçam aplicáveis**, novas resoluções e deliberações com seus efeitos e exceções. Cada obrigação terá fundamentação normativa, situação de conferência, responsável e revisão; dúvidas serão explicitadas.
+
+**Status:** demanda acadêmica essencial candidata (P0 proposto), pendente de análise coletiva e validação institucional. **Não implementar o template nem o cálculo normativo nesta fase.** Consulte [levantamento DA-01](levantamento.md#demanda-acadêmica-essencial--quadro-de-obrigações-por-geração-13122026) e [gerações normativas](geracoes-vigencia-normativa.md).
+
 ## Inventário por menu
 
 ### 1. Ingresso — 4 itens
