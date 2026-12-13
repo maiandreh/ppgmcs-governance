@@ -6,7 +6,7 @@
 
 - [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
 - [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
-- [Apresentação do sistema editorial](sistema-editorial.html) — apresentação em 14 telas para reuniões, com fluxograma colorido, justificativas, decisões, notas de defesa, tela cheia e impressão.
+- [Apresentação do sistema editorial](sistema-editorial.html) — apresentação em 15 telas para reuniões, com fluxograma colorido, justificativas, decisões, notas de defesa, tela cheia e impressão.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
 - [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os três HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`) e `.nojekyll`.
 
@@ -19,7 +19,7 @@ A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do
 - [Regras, papéis, estados e arquitetura](../../docs/sistema-editorial-publicacoes.md)
 - [Catálogo proposto de 25 templates](../../docs/catalogo-templates-publicacao.md)
 
-A apresentação é um deck de hipóteses para a sabatina dos colegas, **sem decisões de grupo aprovadas**: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
+A apresentação inclui uma proposta de identificação de gerações acadêmicas e guias normativos com fontes rastreáveis. É um deck de hipóteses para a sabatina dos colegas, **sem decisões de grupo aprovadas**: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
 
 ## Organização adotada
 
