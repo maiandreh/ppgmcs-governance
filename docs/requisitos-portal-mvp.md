@@ -4,7 +4,7 @@
 
 ## Escopo do MVP
 
-Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de processos/serviços/contato, FAQ independente, normas, agenda demonstrativa e checklist de requisitos. O projeto **não** recebe requerimentos, não autentica usuários e não publica dados acadêmicos reais sem validação.
+Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de processos/serviços/contato, FAQ independente, normas e agenda demonstrativa. Os requisitos ficam documentados no repositório, sem checklist na interface pública. A **POC** não recebe requerimentos, não autentica usuários e não publica dados acadêmicos reais sem validação. Uma aplicação editorial privada é proposta para etapa futura.
 
 ## Requisitos já representados na POC
 
@@ -33,7 +33,7 @@ Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de
 | RF-21 | P0 | Separação entre conteúdo institucional e componentes |
 | RF-22 | P1 | Links cruzados entre FAQ, processos, documentos e calendário |
 
-## Complementos incorporados ao checklist da POC em 03/12/2026
+## Complementos de requisitos da POC e do portal — 03/12/2026
 
 | ID proposto | Prioridade | Requisito | Critério de aceite |
 | --- | --- | --- | --- |
@@ -59,10 +59,14 @@ Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de
 7. Os links externos que ainda não foram verificados devem ser tratados como candidatos e não como funcionalidades garantidas.
 8. Mudanças de conteúdo institucional devem passar por revisão documental e homologação na competência própria.
 
+## Sistema editorial previsto — 13/12/2026
+
+O novo [sistema editorial de publicações](sistema-editorial-publicacoes.md) é **uma evolução futura, não uma funcionalidade executada pelo HTML estático**. Terá templates versionados para todo conteúdo público, verificação de e-mail sem senha para autores, recuperação de submissões, acompanhante para ciência, revisores/aprovadores com políticas de autorização, MFA real para aprovação, histórico/auditoria, notificações e publicação estática automatizada. A [lista proposta de 25 templates](catalogo-templates-publicacao.md) mapeia conteúdos permanentes e temporários; o primeiro MVP real priorizará cinco. A apresentação do fluxo é uma [terceira página demonstrativa](../prototypes/portal/sistema-editorial.html).
+
 ## Fora do escopo imediato
 
 - Substituição do sistema de requerimentos do PPGMCS;
-- Login, perfis administrativos e protocolo eletrônico;
+- Login e perfis administrativos reais na POC HTML; previstos exclusivamente para implementação editorial com backend;
 - Cadastro/atualização real de bancas e prazos;
 - Processamento de inscrição para bolsas, auxílios ou RU;
 - Integração com dados pessoais, matrícula ou histórico;
