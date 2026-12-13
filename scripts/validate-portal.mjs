@@ -94,3 +94,9 @@ assert.ok(selectionAdmin.includes("Solicitar publicação") && selectionAdmin.in
 
 assert.ok(selectionAdmin.includes('function canDecide(p)') && selectionAdmin.includes('actor()!==p.requested_by'), 'Solicitante não pode aprovar sua própria publicação, mesmo na simulação');
 assert.ok(selectionAdmin.includes('requested_by:actor()') && selectionAdmin.includes('approved_by=actor()'), 'Solicitante e aprovador devem ser registrados distintamente');
+
+const shortcuts = readFileSync('prototypes/portal/atalhos.html','utf8');
+for (const target of ['index.html', 'sistema-editorial.html', 'publicacoes.html', 'geracoes.html', 'editor-geracao.html', 'coord-processo-seletivo.html']) {
+  assert.ok(shortcuts.includes('href="./' + target + '"'), 'A central de navegação deve apontar para ' + target);
+}
+assert.ok(shortcuts.includes('não dispõe de autenticação, privacidade nem controle de permissões'), 'Central deve alertar sobre acesso público à POC de coordenação');
