@@ -83,3 +83,11 @@ assert.ok(generationEditor.includes('data-field="deadline"') && generationEditor
 assert.ok(generationEditor.includes('edital_id') && generationEditor.includes('generation_id'), 'O modelo deve registrar chaves de edital e geração');
 assert.ok(generationEditor.includes('Simular envio para revisão') && generationEditor.includes('Simular aprovação'), 'O template deve demonstrar revisão');
 assert.ok(generationEditor.includes('Aprovação apenas ilustrativa.'), 'Nenhuma aprovação real pode ser anunciada');
+
+const selectionAdmin = readFileSync('prototypes/portal/coord-processo-seletivo.html','utf8');
+assert.ok(selectionAdmin.includes('name="robots" content="noindex,nofollow,noarchive"'), 'POC de coordenação precisa se identificar como não indexável');
+assert.ok(!html.includes('href="./coord-processo-seletivo.html"'), 'A coordenação não deve aparecer na navegação pública');
+assert.ok(selectionAdmin.includes('function conditions()') && selectionAdmin.includes("approved('guia')"), 'Encerramento deve requerer quadro T26 aprovado');
+assert.ok(selectionAdmin.includes("approved('resultado_final')") && selectionAdmin.includes("approved('edital')"), 'Encerramento deve exigir edital e resultado final');
+assert.ok(selectionAdmin.includes("edital_id:code") && selectionAdmin.includes("generation_id:gen"), 'Publicações devem preservar relação com edital e geração');
+assert.ok(selectionAdmin.includes("Solicitar publicação") && selectionAdmin.includes("Simular aprovação"), 'A POC deve representar solicitação e decisão separadas');
