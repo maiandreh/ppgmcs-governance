@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Publicar apenas o protótipo
+    name: Publicar protótipo e subpágina editorial
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -38,12 +38,14 @@ jobs:
       - name: Preparar conteúdo público
         run: |
           test -f prototypes/portal/index.html
+          test -f prototypes/portal/publicacoes.html
           mkdir -p _site
           cp prototypes/portal/index.html _site/index.html
+          cp prototypes/portal/publicacoes.html _site/publicacoes.html
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
-      - name: Enviar artifact público (somente HTML)
+      - name: Enviar artifact público (páginas estáticas)
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
