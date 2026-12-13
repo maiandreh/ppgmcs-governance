@@ -1,6 +1,10 @@
 # Sistema editorial de publicações — requisitos e arquitetura proposta
 
-**Versão de referência:** 13/12/2026. **Situação:** definição funcional do projeto para prototipação; não é sistema em produção, decisão normativa ou homologação institucional.
+**Versão de referência:** 13/12/2026. **Situação: PROPOSTA EM DEBATE — todas as decisões funcionais e técnicas deste documento estão pendentes de análise e aprovação dos colegas.** A POC demonstra hipóteses, não consenso, homologação ou autorização de implantação.
+
+## Como interpretar este documento
+
+Termos como **deverá**, **requer**, **adotaria** e **recomenda-se** descrevem hipóteses de arquitetura ou requisitos de segurança **caso o grupo escolha essa solução**. Não representam compromissos aprovados. Na reunião, revisar pertinência, alternativas, responsáveis e evidências de cada escolha.
 
 ## 1. Separação de responsabilidades
 
@@ -144,6 +148,21 @@ O e-mail real, conteúdo privado e token de acesso devem ficar em armazenamento 
 
 **MVP futuro:** T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia; verificar e-mail real, acompanhar protocolo, receber aprovação com MFA, publicar artefato estático. Demais templates após validação de conteúdo, fluxo e responsáveis.
 
-## 12. Decisões ainda a validar
+## 12. Questões para avaliação colegiada — todas pendentes
 
 Domínios que podem submeter e acompanhar; e-mails aprovadores por área; delegação/ausência; se acompanhante é obrigatório em algum modelo; modelo de notificações; provedores de e-mail/MFA; políticas para arquivos; retenção e LGPD; hospedagem definitiva; quem aprova conteúdo normativo versus apenas editorial; integração com sistema acadêmico existente. **Não inventar domínios institucionais permitidos nem listas de aprovadores.**
+
+## 13. Registro da sabatina (a preencher após a reunião)
+
+| Tema em discussão | Hipótese apresentada | Alternativas a considerar | Encaminhamento / responsável / data |
+| --- | --- | --- | --- |
+| Site estático gerado | Separar editor e portal público | CMS hospedado; atualização dinâmica | Pendente |
+| Cobertura por templates | Templates versionados para todo conteúdo | Modelo híbrido; páginas manuais excepcionais | Pendente |
+| Identificação do autor | Verificação por e-mail sem senha | SSO institucional; login convencional | Pendente |
+| Aprovador | Lista restrita, MFA real, permissão por tipo | Plataforma institucional já existente | Pendente |
+| Acompanhante | E-mail para ciência, sem aprovação | Sem notificação; grupos de acompanhamento | Pendente |
+| Fluxo e histórico | Ajustar, rejeitar, aprovar, publicar | Revisão por múltiplas instâncias | Pendente |
+| Escopo e templates | 25 candidatos; piloto de 5 | Catálogo menor ou priorização distinta | Pendente |
+| Hospedagem e operação | Backend editorial separado do site estático | Solução integrada | Pendente |
+
+**Não converter pendências em decisões até registrar manifestação explícita do grupo.** A avaliação dos colegas também não substitui homologação por órgão competente quando necessária.
