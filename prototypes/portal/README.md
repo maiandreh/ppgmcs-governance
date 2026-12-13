@@ -12,18 +12,18 @@
 - [Consulta documental por geração](geracoes.html) — página dedicada, acionada na seção Documentos, com obrigações ilustrativas por assunto, fontes e histórico.
 - [Apresentação do sistema editorial](sistema-editorial.html) — apresentação em 15 telas para reuniões, com fluxograma colorido, justificativas, decisões, notas de defesa, tela cheia e impressão.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os cinco HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`, `geracoes.html`, `editor-geracao.html`) e `.nojekyll`.
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica os sete HTMLs da demonstração (`index.html`, `publicacoes.html`, `sistema-editorial.html`, `geracoes.html`, `editor-geracao.html`, `coord-processo-seletivo.html` e `atalhos.html`) e as imagens SVG locais e `.nojekyll`.
 
 ## Fluxo editorial demonstrativo
 
-A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456` já carregado, seis templates com campos preenchidos automaticamente e dados fictícios, indicação opcional de acompanhante, envio para análise, decisão, recuperação por e-mail fictício, reenvio de ajustes e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
+A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456` já carregado, sete templates com campos preenchidos automaticamente, imagens SVG e prévia em tempo real e dados fictícios, indicação opcional de acompanhante, envio para análise, decisão, recuperação por e-mail fictício, reenvio de ajustes e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
 
 ## Documentação do sistema editorial
 
 - [Regras, papéis, estados e arquitetura](../../docs/sistema-editorial-publicacoes.md)
 - [Catálogo proposto de 25 templates](../../docs/catalogo-templates-publicacao.md)
 
-A apresentação inclui uma proposta de identificação de gerações acadêmicas e guias normativos com fontes rastreáveis. É um deck de hipóteses para a sabatina dos colegas, **sem decisões de grupo aprovadas**: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
+A apresentação inclui uma proposta de identificação de gerações acadêmicas e guias normativos com fontes rastreáveis. É um deck de hipóteses para a sabatina dos colegas, **sem decisões de grupo aprovadas**: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece sete exemplos fictícios pré-preenchidos. As páginas HTML são estáticas e não implementam autenticação, envio ou hospedagem definitiva.
 
 ## Organização adotada
 
@@ -85,3 +85,7 @@ O [contrato de referência](../../docs/template-quadro-geracao-vinculos-editais.
 A proposta de [Processo seletivo com aprovação por pares](coord-processo-seletivo.html) possui **simulação publicada via GitHub Pages** e aparece na central de navegação, mas não no menu do portal principal. A página apresenta solicitações e aprovações independentes de edital, retificações, notícias, resultados e T26, com **duas pessoas distintas** na solicitação e aprovação (regra de não autoaprovação), além do bloqueio ilustrativo do encerramento até a aprovação do quadro da mesma geração. **Arquivo não publicado não é privado**: o repositório é público e a POC não possui controle de acesso. Consulte [o fluxo e decisões pendentes](../../docs/coord-processo-seletivo.md).
 
 **Atenção à exposição:** a central e a tela de coordenação são acessíveis publicamente no Pages, apesar do aviso `noindex`. Nenhum dado real deve ser digitado; uma implantação privada exige autenticação e autorização no servidor.
+
+## Versão visual v1.0-RC — 13/12/2026
+
+A página inicial apresenta linguagem de portal acadêmico, preservando sinalização de conteúdos de exemplo e fontes oficiais para regras e prazos. A vitrine tem três casos (edital, notícia, evento futuro de 2027). Os sete modelos de publicações exibem imagens vetoriais locais e pré-visualização de título, descrição, data e capa em tempo real. É possível selecionar imagem do dispositivo durante a edição, sem upload; a imagem existe apenas na sessão. As imagens locais estão em [assets/](assets/) e fazem parte do deploy. A versão não significa funcionamento dos serviços nem homologação institucional. Ver [registro da versão](../../docs/versoes/portal-v1.0-rc.md).
