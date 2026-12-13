@@ -24,21 +24,6 @@
 .catalog .empty{flex:1}
 @media(max-width:670px){.toolbox{grid-template-columns:1fr}.catalog-heading{align-items:flex-start;flex-direction:column}.catalog .process-card{flex-basis:82vw;min-height:195px}.catalog-actions{width:100%;justify-content:space-between}}
 
-/* Identificação visual persistente do projeto — somente apresentação. */
-body::before{
-  content:"";position:fixed;inset:0;z-index:9990;pointer-events:none;
-  background-repeat:repeat;background-size:440px 250px;opacity:.22;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='250' viewBox='0 0 440 250'%3E%3Cg transform='rotate(-24 220 125)' font-family='Arial,sans-serif' text-anchor='middle' fill='%232c4555'%3E%3Ctext x='220' y='110' font-size='27' font-weight='bold'%3ERASCUNHO EM ELABORA%C3%87%C3%83O%3C/text%3E%3Ctext x='220' y='143' font-size='16' font-weight='bold'%3EN%C3%83O OFICIAL%3C/text%3E%3C/g%3E%3C/svg%3E");
-}
-body::after{
-  content:"RASCUNHO • EM ELABORAÇÃO";position:fixed;top:32px;right:-83px;z-index:9991;
-  pointer-events:none;transform:rotate(33deg);background:#745428;color:#fff;
-  font:800 11px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;
-  padding:10px 88px;letter-spacing:.12em;box-shadow:0 4px 14px #172c3460;
-}
-@media(max-width:670px){body::before{background-size:310px 180px;opacity:.17}body::after{top:24px;right:-95px;font-size:10px;padding:8px 87px}}
-@media print{body::after{display:none}body::before{opacity:.12}}
-
 </style>
 </head>
 <body>
