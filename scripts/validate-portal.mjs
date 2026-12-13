@@ -91,3 +91,6 @@ assert.ok(selectionAdmin.includes('function conditions()') && selectionAdmin.inc
 assert.ok(selectionAdmin.includes("approved('resultado_final')") && selectionAdmin.includes("approved('edital')"), 'Encerramento deve exigir edital e resultado final');
 assert.ok(selectionAdmin.includes("edital_id:code") && selectionAdmin.includes("generation_id:gen"), 'Publicações devem preservar relação com edital e geração');
 assert.ok(selectionAdmin.includes("Solicitar publicação") && selectionAdmin.includes("Simular aprovação"), 'A POC deve representar solicitação e decisão separadas');
+
+assert.ok(selectionAdmin.includes('function canDecide(p)') && selectionAdmin.includes('actor()!==p.requested_by'), 'Solicitante não pode aprovar sua própria publicação, mesmo na simulação');
+assert.ok(selectionAdmin.includes('requested_by:actor()') && selectionAdmin.includes('approved_by=actor()'), 'Solicitante e aprovador devem ser registrados distintamente');
