@@ -21,9 +21,9 @@
 <main class="deck" aria-label="Apresentação do projeto editorial PPGMCS">
 <section class="slide active" data-title="Abertura" aria-roledescription="slide">
   <div class="topline"><span class="eyebrow">PPGMCS · Proposta de arquitetura e governança</span><span class="pill note">Hipóteses para sabatina · 16/12/2026 · NÃO APROVADAS</span></div>
-  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Hipóteses de sistema editorial para debate coletivo: formulários estruturados, participação da comunidade, revisão responsável e geração automática do portal.</p></div>
-  <div class="callout"><strong>Status da proposta:</strong> conteúdo integralmente pendente de avaliação dos colegas. As opções exibidas são hipóteses técnicas e não decisões aprovadas.</div><div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
-  <p class="aside">Todas as definições apresentadas estão em avaliação pelos colegas. Não há aprovação de grupo, homologação institucional ou sistema implantado.</p>
+  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Portal institucional navegável com páginas de conhecimento, publicações, agenda e guia acadêmico por geração; fluxo editorial separado para análise de governança.</p></div>
+  <div class="callout"><strong>Escopo da demonstração:</strong> o portal público está pronto como experiência navegável. Os registros do acervo são fictícios e os fluxos administrativos ainda exigem decisão institucional.</div><div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
+  <p class="aside">O portal público é navegável, mas a governança e os atos utilizados na operação real dependem de autorização institucional.</p>
   <aside class="speaker"><strong>Argumento de abertura:</strong> o objetivo não é trocar a autoridade da secretaria por automação. É retirar o trabalho repetitivo de publicar e atualizar conteúdo sem perder a responsabilidade acadêmica.</aside>
 </section>
 
@@ -49,21 +49,21 @@
     <span class="arrow">→</span><div class="tile teal"><span class="number teal">2</span><h3>Gerador estático</h3><p>Converte apenas conteúdo aprovado em arquivos HTML e índices.</p><span class="pill">Build controlado</span></div>
     <span class="arrow">→</span><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Portal público</h3><p>Páginas, agenda, busca, FAQ e documentos, sem login público.</p><span class="pill">Site estático</span></div>
   </div>
-  <div class="callout"><strong>Importante:</strong> GitHub Pages apenas para demonstração. O provedor de hospedagem definitivo, o backend e a autenticação real ainda precisam ser escolhidos.</div>
+  <div class="callout"><strong>Importante:</strong> GitHub Pages apenas para demonstração. O backend editorial, a autenticação e os fluxos de aprovação em produção ainda precisam ser definidos.</div>
   <aside class="speaker"><strong>Por que estático?</strong> Área pública simples, menos superfície de ataque e conteúdo que pode ser gerado de forma reproduzível. A interatividade administrativa exige backend separado, com dados privados protegidos.</aside>
 </section>
 
 <section class="slide" data-title="Modelos de publicação" aria-roledescription="slide">
-  <span class="eyebrow">04 · Catálogo candidato</span><h2>25 templates para avaliação; seis exemplos demonstrativos.</h2>
+  <span class="eyebrow">04 · Catálogo candidato</span><h2>Catálogo editorial e seus destinos no portal institucional</h2>
   <div class="grid3">
     <div class="tile blue"><span class="number blue">T01–T06</span><h3>Ingresso e vida acadêmica</h3><p>Editais, resultados, disciplinas, prazos, procedimentos, normas.</p></div>
     <div class="tile teal"><span class="number teal">T07–T11</span><h3>Qualificação e defesa</h3><p>Bancas, resultados publicáveis, documentos e dissertações.</p></div>
     <div class="tile purple"><span class="number purple">T12–T14</span><h3>Apoio ao estudante</h3><p>Bolsas, serviços universitários, direitos e orientações.</p></div>
     <div class="tile green"><span class="number" style="color:var(--green)">T15–T21</span><h3>Pesquisa e oportunidades</h3><p>Eventos, vagas, chamadas, laboratórios, projetos e notícias.</p></div>
     <div class="tile amber"><span class="number amber">T22–T25</span><h3>Institucional e transversal</h3><p>Perfis, comunicados, FAQ e páginas permanentes.</p></div>
-    <div class="tile"><span class="number">6</span><h3>Exemplos testáveis</h3><p>Qualificação, defesa, evento, oportunidade, notícia e documento.</p></div>
+    <div class="tile"><span class="number">7</span><h3>Áreas do portal</h3><p>O Programa, Ensino, Pesquisa, Ingresso, Vida Acadêmica, Documentos e Comunicação.</p></div>
   </div>
-  <p class="aside">Templates T01–T25 são categorias editoriais propostas. Não correspondem aos 51 itens candidatos de processos/serviços da POC.</p>
+  <p class="aside">Templates T01–T25 organizam a autoria editorial; os 51 procedimentos acadêmicos constituem um catálogo independente. O conteúdo aprovado pode ser apresentado em diferentes páginas do portal.</p>
   <aside class="speaker"><strong>Defesa:</strong> vinte e cinco modelos não são vinte e cinco sistemas separados. É um catálogo extensível, agrupado por padrões de informação. Para a primeira implementação real, priorizar cinco: T07, T08, T15, T16 e T20.</aside>
 </section>
 
@@ -111,23 +111,24 @@
 </section>
 
 <section class="slide" data-title="Distribuição" aria-roledescription="slide">
-  <span class="eyebrow">08 · Regra proposta</span><h2>Uma banca pode alimentar várias áreas automaticamente?</h2>
+  <span class="eyebrow">08 · Regra proposta</span><h2>Uma publicação, vários locais de consulta</h2>
   <div class="grid2"><div class="tile teal"><span class="pill">T07 · Qualificação</span><h3 style="margin-top:15px">Modelo multimodal para análise da evasão acadêmica</h3><p>Discente Exemplo · Orientação Exemplo</p><p>18/03/2027 · data e informações fictícias</p><div class="list-item"><b>Fonte única aprovada</b><span>Identificador estável, revisão, vigência, metadados e autorizações.</span></div></div><div class="tile green"><h3>Gerado automaticamente em:</h3><div class="step"><span class="n">✓</span><div><b>Qualificação e Defesa</b><small>Ficha e histórico público autorizado.</small></div></div><div class="step"><span class="n">✓</span><div><b>Agenda acadêmica</b><small>Data, modalidade e acesso público permitido.</small></div></div><div class="step"><span class="n">?</span><div><b>Página inicial</b><small>Destaque opcional, sujeito à revisão.</small></div></div></div></div>
   <div class="principle">O autor não decide arbitrariamente onde publicar: o template define destinos e o aprovador valida exceções.</div>
   <aside class="speaker"><strong>Defesa:</strong> evita criar três versões distintas da mesma banca e esquecer de corrigir alguma. Remarcação ou cancelamento deve atualizar todas as áreas a partir da fonte da verdade.</aside>
 </section>
 
 <section class="slide" data-title="Gerações e regras" aria-roledescription="slide">
-  <span class="eyebrow">09 · Novo problema de pesquisa de conteúdo</span><h2>Qual regra vale para este estudante?</h2>
-  <p class="sub">A consulta precisa considerar edital, período efetivo de ingresso, geração normativa e alterações posteriores — não apenas exibir o regulamento mais recente.</p>
-  <div class="grid3">
-    <div class="tile blue"><h3>1. Identificar geração</h3><p>Aluno informa edital ou período de ingresso; o sistema resolve a geração candidata e exibe exceções quando existirem.</p><span class="pill">Ingresso / edital</span></div>
-    <div class="tile amber"><h3>2. Mostrar regra aplicável</h3><p>Orientação por assunto, fonte oficial, artigo, vigência e status de validação. Conflitos são encaminhados para conferência.</p><span class="pill">Atos e deliberações</span></div>
-    <div class="tile green"><h3>3. Manter guia atualizado</h3><p>Uma página por geração, com histórico de versões e lista dos atos que alteraram as regras.</p><span class="pill">Fonte de consulta rastreável</span></div>
-  </div>
-  <div class="principle">Hipótese para avaliação: <b>uma geração, um guia consolidado versionado, sempre fundamentado em atos normativos oficiais.</b></div>
-  <p class="aside">Evidência institucional: a página de normas do PPGMCS distingue Regimento 2024 para ingressantes a partir de 2025/1 e Regimento 2022. Isso não determina, por si só, o alcance de todas as regras ou exceções.</p>
-  <aside class="speaker"><strong>Sabatina:</strong> pergunte quem confirma a geração e qual norma rege cada assunto; se ingressantes de editais distintos podem compartilhar um regime; como tratar disposições transitórias; quem valida o guia após deliberação; como impedir que uma mudança futura torne o guia enganoso. O guia não substitui a resolução. Fonte pública: https://ppgmcs.com.br/documentos. Não presumir retroatividade nem dizer que o regime de 2022 abrange todos os ingressantes anteriores.</aside>
+<span class="eyebrow">09 · Consulta acadêmica por ingresso</span><h2>Qual regra vale para este estudante?</h2>
+<p class="sub">O guia reúne obrigações por geração, com prazos, documentos, atos incidentes, exceções e histórico, sem exigir leitura fragmentada de vários arquivos.</p>
+<div class="grid3">
+<div class="tile blue"><h3>Ingresso 2024/2</h3><p>24 créditos · qualificação em 12 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2022</span></div>
+<div class="tile teal"><h3>Ingresso 2025/1</h3><p>28 créditos · qualificação em 14 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2024</span></div>
+<div class="tile amber"><h3>Ingresso 2027/1</h3><p>30 créditos · qualificação em 16 meses · defesa em 24 meses.</p><span class="pill">Alteração fictícia SIM-RES-2026-04</span></div>
+</div>
+<div class="principle"><b>Um guia por geração, com regras por assunto:</b> uma alteração de créditos não substitui automaticamente todos os prazos da turma.</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./geracoes.html" target="_blank" rel="noopener">Abrir consulta por geração ↗</a></div>
+<p class="aside">Os números e atos SIM são fictícios. A página oficial do PPGMCS possui documentos normativos reais, cuja aplicabilidade precisa ser conferida antes de uso institucional.</p>
+<aside class="speaker"><strong>Demonstração:</strong> compare 2024/2, 2025/1 e 2027/1 no guia. Mostre cinco assuntos (matrícula, créditos, qualificação, defesa e documentos), o marco calculado a partir do ingresso e as alterações parciais. Não apresentar os prazos e créditos SIM como exigências reais. O exemplo serve para validar a experiência de consulta, não a interpretação normativa.</aside>
 </section>
 <section class="slide" data-title="Alternativas e riscos" aria-roledescription="slide">
   <span class="eyebrow">09 · Argumentos para debate</span><h2>Quais escolhas fazem sentido? Quais riscos faltam?</h2>
@@ -136,18 +137,18 @@
 </section>
 
 <section class="slide" data-title="Prova de conceito" aria-roledescription="slide">
-  <span class="eyebrow">10 · O que existe hoje</span><h2>O conceito já pode ser demonstrado — mas ainda não está implantado.</h2>
-  <div class="grid3"><div class="tile blue"><h3>Portal demonstrativo</h3><p>Seis menus, catálogo de processos, FAQ, agenda fictícia e navegação transversal.</p><span class="pill">HTML estático</span></div><div class="tile teal"><h3>Simulador editorial</h3><p>Seis templates pré-preenchidos, código fictício, acompanhante, revisão e prévia de destinos.</p><span class="pill">Sem envio real</span></div><div class="tile purple"><h3>Esta apresentação</h3><p>Motivação, desenho, decisões, riscos e encaminhamentos para discussão coletiva.</p><span class="pill">Material de defesa</span></div></div>
-  <div class="callout"><b>GitHub Pages apenas para demonstração.</b> Não há autenticação real, e-mails enviados, banco de submissões, aprovação institucional ou publicação automática implementada.</div>
+  <span class="eyebrow">10 · O que existe hoje</span><h2>Portal institucional e fluxo editorial: o que está disponível</h2>
+  <div class="grid3"><div class="tile blue"><h3>Portal institucional</h3><p>Sete áreas com informações acadêmicas, 19 registros editoriais, páginas individuais, agenda, FAQ e Fale Conosco.</p><span class="pill">HTML estático</span></div><div class="tile teal"><h3>Sistema editorial</h3><p>Modelos de bancas, notícias, documentos e editais; submissão, revisão e projeção local do registro nas áreas públicas.</p><span class="pill">Sem envio real</span></div><div class="tile purple"><h3>Esta apresentação</h3><p>Motivação, desenho, decisões, riscos e encaminhamentos para discussão coletiva.</p><span class="pill">Material de defesa</span></div></div>
+  <div class="callout"><b>GitHub Pages apenas para demonstração.</b> As páginas públicas são estáticas; o editor usa armazenamento local e não envia e-mails, nem registra aprovações institucionais. O backend real permanece separado.</div>
   <div><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador editorial ↗</a></div>
-  <aside class="speaker"><strong>Estratégia para a reunião:</strong> depois deste slide, abra o simulador em outra aba. Use os exemplos pré-preenchidos e o código 123456. Explique que os dados são fictícios e que a aprovação mostrada é apenas uma simulação de interface.</aside>
+  <aside class="speaker"><strong>Estratégia para a reunião:</strong> depois deste slide, abra o simulador em outra aba. Use os templates do editor e o código demonstrativo 123456. Explique que os dados são fictícios e que a aprovação mostrada é apenas uma simulação de interface.</aside>
 </section>
 
 <section class="slide" data-title="Próximos passos" aria-roledescription="slide">
-  <span class="eyebrow">11 · MVP candidato</span><h2>Um piloto pequeno seria uma boa forma de validar a ideia?</h2>
-  <div class="grid3"><div class="tile blue"><span class="number blue">1</span><h3>Validar o processo</h3><p>Confirmar domínios aceitos, quem revisa e aprova cada template, fontes e regras de divulgação.</p></div><div class="tile amber"><span class="number amber">2</span><h3>Entregar um MVP editorial</h3><p>Cinco templates reais: T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia.</p></div><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Gerar o portal</h3><p>Publicar conteúdos aprovados, com histórico, indicadores de revisão, expiração e atualização automática.</p></div></div>
+  <span class="eyebrow">11 · MVP candidato</span><h2>O que falta para passar da interface à operação institucional?</h2>
+  <div class="grid3"><div class="tile blue"><span class="number blue">1</span><h3>Validar o processo</h3><p>Confirmar domínios aceitos, quem revisa e aprova cada template, fontes e regras de divulgação.</p></div><div class="tile amber"><span class="number amber">2</span><h3>Entregar um MVP editorial</h3><p>Cinco templates reais: T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia.</p></div><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Operação editorial integrada</h3><p>Conectar os templates ao repositório de conteúdo, versionamento, aprovação auditável e geração automática das páginas públicas.</p></div></div>
   <div class="principle">Primeiro validamos responsabilidades e informação; depois automatizamos o processo.</div>
-  <aside class="speaker"><strong>Por que esse MVP?</strong> Abrange os cenários de maior variedade editorial na POC: agenda, prazo, notícia, informação institucional, acompanhamento e múltiplos destinos. Não pressupõe que todas as regras acadêmicas já estejam homologadas.</aside>
+  <aside class="speaker"><strong>Por que essa sequência?</strong> A interface pública e os destinos de publicação já podem ser inspecionados. O projeto precisa agora validar responsabilidades, fontes normativas e operação do sistema editorial. Não pressupõe que todas as regras acadêmicas já estejam homologadas.</aside>
 </section>
 
 <section class="slide" data-title="Deliberação" aria-roledescription="slide">
@@ -158,9 +159,9 @@
 </section>
 
 <section class="slide" data-title="Demonstração" aria-roledescription="slide">
-  <span class="eyebrow">13 · Exemplo de interação, não sistema aprovado</span><h2>Vamos percorrer uma publicação de ponta a ponta.</h2>
-  <div class="grid2"><div class="tile teal"><h3>Na demonstração, mostrar</h3><p>1. Confirmar código fictício <b>123456</b>.</p><p>2. Escolher template com exemplo preenchido.</p><p>3. Indicar acompanhante para ciência.</p><p>4. Submeter e simular decisão do aprovador.</p><p>5. Visualizar destinos e recuperação por e-mail.</p></div><div class="tile blue"><h3>Reforçar ao público</h3><p>É uma simulação de fluxo, não uma publicação real.</p><p>Os nomes, contatos, bancas e datas são fictícios.</p><p>Os dados do demonstrativo não são persistidos em servidor.</p></div></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador de publicação ↗</a><a class="link-btn secondary" href="./index.html" target="_blank" rel="noopener">Ver portal demonstrativo ↗</a></div>
+  <span class="eyebrow">13 · Percurso de consulta e publicação</span><h2>Do guia acadêmico à publicação nas áreas do portal</h2>
+  <div class="grid2"><div class="tile teal"><h3>Consulta pública</h3><p>1. Abrir o portal institucional e acessar Documentos.</p><p>2. Selecionar ingresso <b>2025/1</b> no guia por geração.</p><p>3. Conferir os <b>28 créditos</b>, a qualificação em <b>14 meses</b> e a defesa em <b>24 meses</b>.</p><p>4. Alternar para <b>2027/1</b> e observar a regra fictícia de <b>30 créditos</b>.</p><p>5. Abrir a origem normativa e o histórico do guia.</p></div><div class="tile blue"><h3>Publicação editorial</h3><p>1. Abrir o editor e selecionar o template de banca, notícia ou evento.</p><p>2. Preencher a publicação e concluir a aprovação simulada.</p><p>3. Conferir o registro na área institucional, página individual e agenda, quando aplicável.</p><p>4. O salvamento é local; não constitui divulgação oficial.</p></div></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador de publicação ↗</a><a class="link-btn secondary" href="./geracoes.html" target="_blank" rel="noopener">Consultar geração acadêmica ↗</a><a class="link-btn secondary" href="./index.html" target="_blank" rel="noopener">Abrir portal ↗</a></div>
   <p class="footer-hint">Setas ← → para navegar · tecla N para notas de defesa · F para tela cheia · P para imprimir/exportar</p>
   <aside class="speaker"><strong>Fecho sugerido:</strong> “Se concordarmos com a arquitetura e os papéis, o próximo trabalho não é criar mais páginas manualmente: é transformar esses templates e aprovações em um processo operacional verificável.”</aside>
 </section>
