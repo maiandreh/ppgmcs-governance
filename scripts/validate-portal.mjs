@@ -100,3 +100,17 @@ for (const target of ['index.html', 'sistema-editorial.html', 'publicacoes.html'
   assert.ok(shortcuts.includes('href="./' + target + '"'), 'A central de navegação deve apontar para ' + target);
 }
 assert.ok(shortcuts.includes('não dispõe de autenticação, privacidade nem controle de permissões'), 'Central deve alertar sobre acesso público à POC de coordenação');
+
+// Vitrine editorial e prévia dinâmica: componentes locais publicados com o portal.
+assert.ok(html.includes('id="destaques"') && html.includes('id="highlights-track"'), 'O portal precisa da vitrine de destaques');
+assert.ok(!html.includes('Portal acadêmico · Prova de conceito'), 'A capa não deve se apresentar como prova de conceito');
+for (const type of ['edital','noticia','evento']) {
+  assert.ok(html.includes('src="./assets/' + type + '.svg"'), 'Destaque sem imagem: ' + type);
+}
+for (const type of ['edital','qualificacao','noticia','evento','oportunidade','documento']) {
+  const asset=readFileSync('prototypes/portal/assets/' + type + '.svg', 'utf8');
+  assert.ok(asset.includes('<svg') && asset.includes('viewBox='), 'Arte ilustrativa inválida: ' + type);
+}
+assert.ok(editorial.includes('id="pub-image"') && editorial.includes('id="live-cover"'), 'O editor precisa de entrada de imagem e prévia');
+assert.ok(editorial.includes('function renderLivePreview()') && editorial.includes("addEventListener('input',renderLivePreview)"), 'Prévia deve atualizar durante edição');
+assert.ok(editorial.includes("id:'edital'") && editorial.includes("image:'./assets/edital.svg'"), 'Edital precisa de template ilustrado');
