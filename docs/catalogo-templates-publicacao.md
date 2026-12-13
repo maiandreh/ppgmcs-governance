@@ -1,6 +1,6 @@
 # Catálogo proposto de templates editoriais (T01–T25)
 
-**Status:** desenho inicial para validação, registrado em 13/12/2026. Este inventário não constitui lista de formulários oficiais. A POC navegável demonstra somente seis modelos. Os códigos T01–T25 não são os IDs dos 51 registros acadêmicos (P01–P51).
+**Status:** inventário candidato para sabatina dos colegas, registrado em 13/12/2026; quantidade, categorias, campos, distribuição e prioridade **ainda não aprovados**. Este inventário não constitui lista de formulários oficiais. A POC navegável demonstra somente seis modelos. Os códigos T01–T25 não são os IDs dos 51 registros acadêmicos (P01–P51).
 
 **Regras compartilhadas:** todo template tem ID/versão, validação de campos, origem, proprietário editorial, política de anexos, estados, distribuição obrigatória/opcional, revisão, aprovação, publicação, histórico e expiração quando aplicável. Listas de aprovadores e domínios são **configurações protegidas e ainda indefinidas**.
 
@@ -63,7 +63,7 @@
 5. Conteúdo com vigência vencida ou publicação cancelada não deve continuar sendo destacado como próximo evento/vaga ativa.
 6. Publicações com membros de bancas, imagens, dados de pessoas ou links privados só usam informações autorizadas para divulgação.
 
-## Templates priorizados para primeiro MVP
+## Templates sugeridos para primeiro MVP (priorização pendente)
 
 - **T07** — Banca de qualificação;
 - **T08** — Banca de defesa;
