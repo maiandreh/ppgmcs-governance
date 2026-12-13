@@ -6,7 +6,7 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 
 ## Protótipo atual — seis menus temáticos
 
-**[Abrir a POC HTML](prototypes/portal/index.html)** · [Simular publicações](prototypes/portal/publicacoes.html) · [Apresentação do sistema editorial](prototypes/portal/sistema-editorial.html) · [Instruções e limites](prototypes/portal/README.md)
+**[Abrir portal acadêmico](prototypes/portal/index.html)** · [Simular publicações](prototypes/portal/publicacoes.html) · [Apresentação do sistema editorial](prototypes/portal/sistema-editorial.html) · [Instruções e limites](prototypes/portal/README.md)
 
 [GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — disponível quando configurado em **Settings → Pages → GitHub Actions**. A automação publica exclusivamente os HTMLs demonstrativos do portal; não significa homologação institucional.
 
@@ -20,6 +20,10 @@ Iniciativa voluntária de reorganização do portal, conteúdo, serviços acadê
 | **6. Institucional** | Docentes, credenciamento, autoavaliação, colegiado e gestão de agenda |
 
 **FAQ ("Como podemos ajudar?"), Agenda e Documentos** são áreas transversais, acessadas de mais de um menu. A POC apresenta **51 registros candidatos**, entre processos, subprocessos, informações e contatos — não 51 processos homologados. **32 requisitos (RF-01–RF-32) estão documentados, mas o checklist não aparece no portal público.**
+
+## Versão visual candidata
+
+A [versão v1.0-RC](docs/versoes/portal-v1.0-rc.md) apresenta a página pública com destaques ilustrados de seleção, notícia e evento; os modelos editoriais possuem capas SVG e prévia dinâmica durante o preenchimento. A validação acadêmica e institucional ainda não ocorreu.
 
 ## Onde estão as definições atuais
 
