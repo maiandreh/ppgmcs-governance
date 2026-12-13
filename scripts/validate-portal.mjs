@@ -67,3 +67,10 @@ assert.ok(presentation.includes('NÃO APROVADAS'), 'A apresentação precisa sin
 assert.ok(presentation.includes('O que o grupo aceita, altera ou rejeita?'), 'A apresentação deve solicitar sabatina, não anunciar aprovação');
 
 assert.ok(presentation.includes('Qual regra vale para este estudante?'), 'A apresentação deve abordar gerações e aplicabilidade normativa');
+
+const generations = readFileSync('prototypes/portal/geracoes.html','utf8');
+assert.ok(html.includes('href="./geracoes.html"'), 'A área de documentos deve abrir a página dedicada de gerações');
+assert.ok(generations.includes('href="./index.html#documentos"'), 'A página de gerações deve voltar à área documental');
+assert.ok(generations.includes('Protótipo sem valor normativo.'), 'A página deve sinalizar dados ilustrativos sem valor normativo');
+assert.ok(generations.includes('https://ppgmcs.com.br/documentos'), 'A página deve referenciar a fonte oficial de normas');
+assert.ok(generations.includes('data-topic="qualificacao"') && generations.includes('data-topic="defesa"'), 'O guia deve permitir filtragem por assunto');
