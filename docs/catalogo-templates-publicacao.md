@@ -84,3 +84,7 @@ E-mail real, tokens, histórico interno e anexos não aprovados permanecem no si
 A arquitetura de seis menus e o catálogo de 51 itens continuam em [arquitetura do portal](arquitetura-portal.md) e [catálogo acadêmico](catalogo-processos.md). Templates são o **mecanismo de autoria/publicação**; menus e processos são **a navegação e os objetos de referência**.
 
 Consulte [sistema editorial de publicações](sistema-editorial-publicacoes.md) para papéis, autenticação por e-mail, acompanhante, aprovação, estados e geração estática.
+
+## Evolução candidata: guia por geração
+
+Para evitar manter um guia sem origem verificável, avaliar o **T26 — Guia consolidado por geração**, associado ao T06 (ato normativo) e ao cadastro independente de gerações, editais e regras por assunto. A necessidade e o código T26 ainda não foram aprovados e **não alteram** o inventário inicial T01–T25. Ver [proposta de aplicabilidade normativa](geracoes-vigencia-normativa.md).
