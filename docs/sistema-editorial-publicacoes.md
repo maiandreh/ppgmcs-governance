@@ -170,3 +170,7 @@ Domínios que podem submeter e acompanhar; e-mails aprovadores por área; delega
 | Hospedagem e operação | Backend editorial separado do site estático | Solução integrada | Pendente |
 
 **Não converter pendências em decisões até registrar manifestação explícita do grupo.** A avaliação dos colegas também não substitui homologação por órgão competente quando necessária.
+
+## 14. Vínculos entre publicações de ingresso e quadro de geração
+
+Proposta de vinculação por chaves estáveis: edital T01 com `edital_id` e `generation_id`; retificações T01-R e resultados T02 com `edital_id`; quadro T26 versionado por `generation_id` com categorias e itens de pré-requisito, prazo, impedimentos, risco e atos oficiais. A sequência resultado final → preparação/conferência do quadro → aprovação de guia é uma **hipótese de portão editorial**, sem impedir automaticamente a divulgação oficial do resultado enquanto o grupo não decidir. Especificação: [template por geração e encadeamento](template-quadro-geracao-vinculos-editais.md); [editor HTML da POC](../prototypes/portal/editor-geracao.html).
