@@ -102,3 +102,11 @@ Não permitir aprovar o guia se qualquer regra essencial não tiver fonte, alcan
 **Não homologado:** nomenclatura de gerações; quem confirma qual turma usa qual regimento; atos e artigos base; possível uso da expressão “guia oficial”; responsabilidade por interpretação e validação; tratamento de exceções e casos individuais; limites de consulta pública; ciclo de revisão e obrigação de republicar; formato de T26; prioridade do MVP.
 
 Antes de publicar regras reais, secretaria/coordenação e demais órgãos competentes devem verificar os textos originais e as disposições transitórias. Esta documentação não faz tal determinação.
+
+## 11. Complemento de escopo — quadro de obrigações por geração
+
+**DA-01 — Demanda essencial proposta para o site futuro; não aprovada nem implementada.** A consolidação precisa operar **por obrigação e por matéria**, e não pela falsa premissa de que cada regimento novo substitui integralmente o anterior. Cada geração deverá dispor, após validação, de um quadro único com obrigações, prazos, datas/marcos, base de contagem, excepcões e as fontes oficiais que sustentam a regra vigente naquela geração. Uma regra de 2022 poderá continuar pertinente após a edição de um ato de 2024, mas **isso não pode ser presumido** sem análise dos textos oficiais e das disposições pertinentes.
+
+É necessária revisão de todas as gerações potencialmente afetadas por cada ato novo, preservação do histórico e indicação explícita de itens ainda não verificados. Esta fase limita-se ao **registro do requisito**; não se está criando esquema definitivo do template, motor de precedência normativa, cálculo de prazos ou implantação. Detalhamento e competências deverão ser discutidos com os colegas e confirmados pelas instâncias competentes.
+
+Veja [levantamento da demanda DA-01](levantamento.md#demanda-acadêmica-essencial--quadro-de-obrigações-por-geração-13122026).
