@@ -13,7 +13,7 @@ for (const key of ['themes', 'items', 'requirements', 'fields']) {
   assert.deepEqual(seed[key], catalog[key], 'Dados divergentes no campo ' + key + ': atualizar HTML e JSON');
 }
 
-assert.equal(seed.themes.length, 6, 'A arquitetura deve conter os seis menus definidos');
+assert.equal(seed.themes.length, 6, 'O catálogo interno mantém seis grupos acadêmicos');
 assert.equal(seed.items.length, 51, 'Revisar a contagem de itens e atualizar a verificação quando o catálogo mudar');
 assert.equal(seed.requirements.length, 32, 'Revisar o checklist de requisitos e atualizar a verificação');
 const ids = new Set();
@@ -34,7 +34,7 @@ assert.ok(!html.includes('id="requisitos"'), 'A seção interna de requisitos n�
 console.log('POC consistente: ' + seed.themes.length + ' menus, ' + seed.items.length + ' itens, ' + seed.requirements.length + ' requisitos.');
 
 const editorial = readFileSync('prototypes/portal/publicacoes.html','utf8');
-assert.ok(html.includes('href="./publicacoes.html"'), 'O portal principal deve acessar a POC editorial');
+assert.ok(!html.includes('href="./publicacoes.html"'), 'A ferramenta de autoria deve ficar fora da navegação pública');
 assert.ok(editorial.includes('href="./index.html"'), 'A POC editorial deve permitir voltar ao portal');
 assert.ok(!editorial.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A subpágina não deve conter marca d’água');
 assert.ok(editorial.includes('const examples='), 'A subpágina deve oferecer exemplos completos para os templates');
@@ -95,6 +95,15 @@ assert.ok(selectionAdmin.includes("Solicitar publicação") && selectionAdmin.in
 assert.ok(selectionAdmin.includes('function canDecide(p)') && selectionAdmin.includes('actor()!==p.requested_by'), 'Solicitante não pode aprovar sua própria publicação, mesmo na simulação');
 assert.ok(selectionAdmin.includes('requested_by:actor()') && selectionAdmin.includes('approved_by=actor()'), 'Solicitante e aprovador devem ser registrados distintamente');
 
+const institutionalAreas = ['institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao'];
+for (const area of institutionalAreas) {
+  const page = readFileSync('prototypes/portal/' + area + '.html', 'utf8');
+  assert.ok(html.includes('href="./' + area + '.html"'), 'O portal deve abrir a área: ' + area);
+  assert.ok(page.includes('<h1>') && page.includes('href="./index.html"'), 'Página institucional inválida: ' + area);
+  assert.ok(!page.includes('href="./publicacoes.html"'), 'Páginas públicas não devem expor a autoria editorial');
+}
+assert.ok(!html.includes('Sua vida acadêmica, do ingresso à conclusão.'), 'A capa não deve utilizar linguagem de campanha');
+assert.ok(!html.includes('id="jornada"'), 'A homepage deve priorizar o acervo institucional');
 const shortcuts = readFileSync('prototypes/portal/atalhos.html','utf8');
 for (const target of ['index.html', 'sistema-editorial.html', 'publicacoes.html', 'geracoes.html', 'editor-geracao.html', 'coord-processo-seletivo.html']) {
   assert.ok(shortcuts.includes('href="./' + target + '"'), 'A central de navegação deve apontar para ' + target);
