@@ -4,9 +4,14 @@
 
 ## Abrir
 
-- [HTML autocontido](index.html) — pode ser aberto localmente em navegador.
+- [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
+- [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **apenas** este `index.html` (e `.nojekyll`).
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os dois HTMLs demonstrativos (`index.html` e `publicacoes.html`) e `.nojekyll`.
+
+## Fluxo editorial demonstrativo
+
+A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456`, seleção de template, preenchimento, indicação opcional de acompanhante, envio para análise, decisão e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
 
 ## Organização adotada
 
