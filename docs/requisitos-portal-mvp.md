@@ -48,6 +48,16 @@ Portal estático, responsivo e navegável; seis menus de conteúdo, catálogo de
 | RF-31 | P0 | Fontes e contatos verificados | Nenhum link apresentado como oficialmente operacional sem conferência editorial |
 | RF-32 | P1 | Dashboard de oportunidades orientado a fontes | A POC distingue vagas exemplificativas de publicações verificadas, sem inventar ofertas |
 
+## Demanda essencial adicional para avaliação — DA-01 (13/12/2026)
+
+**Quadro de obrigações, prazos e datas por geração acadêmica — prioridade proposta P0, ainda não aprovada.** A partir do edital/turma e período de ingresso, o estudante deverá consultar, em uma fonte consolidada, os deveres e marcos acadêmicos que se aplicam à sua geração, com prazo, base de cálculo, exceções, situação de validação, fonte oficial e histórico de alterações. O quadro deve considerar tanto dispositivos anteriores **que permaneçam aplicáveis** quanto novas resoluções e deliberações, sem supor que um regimento posterior substitua integralmente todos os anteriores.
+
+**Critérios de aceite futuros:** identificar geração; listar obrigações e prazos por assunto; vincular cada regra a seus atos e artigos; sinalizar conflitos e aplicabilidade pendente; revisar quadros afetados após novo ato; conservar versões e revisão institucional. Não calcular datas finais ou declarar regras oficiais sem fonte e validação competentes.
+
+**Limite do trabalho atual:** somente levantamento e documentação, **sem protótipo/implementação do motor normativo**. Esta demanda não modifica os 32 requisitos ou os 51 itens já espelhados no HTML/JSON da POC.
+
+Detalhes: [registro da demanda](levantamento.md#demanda-acadêmica-essencial--quadro-de-obrigações-por-geração-13122026) e [proposta de gerações normativas](geracoes-vigencia-normativa.md).
+
 ## Critérios de aceite comuns
 
 1. Busca pelo nome, código ou subárea recupera os itens esperados; filtros por menu e status funcionam.
