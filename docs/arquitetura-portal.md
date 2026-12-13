@@ -103,6 +103,8 @@ O site definitivo deverá ser **gerado estaticamente** a partir de conteúdo apr
 
 Além da estrutura em seis menus, a orientação apresentada deve poder ser filtrada por **edital, turma e geração normativa**, sem presumir que o regimento mais recente se aplica a todos. Propõe-se um [guia consolidado por geração](geracoes-vigencia-normativa.md), vinculado a resoluções, deliberações, artigos, versões e histórico de alterações. A definição de gerações e interpretação de regras **ainda depende da sabatina e de validação institucional**.
 
+A POC agora inclui uma [página dedicada de consulta por geração](../prototypes/portal/geracoes.html), acessível pela **seção Documentos**, sem ocupar a página inicial com um quadro normativo. O conteúdo de obrigações é deliberadamente ilustrativo, pendente de conferência institucional.
+
 ## Critérios de aceitação estrutural
 
 1. Os seis menus e respectivos subassuntos devem ser localizáveis por teclado e em dispositivos móveis.
