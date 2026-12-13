@@ -61,6 +61,26 @@ const seed=JSON.parse(document.getElementById('seed').textContent);
 const $=id=>document.getElementById(id);
 // Vitrine controlada pelo usuário; sem rotação automática.
 const highlightTrack=$('highlights-track');
+// Publicações com destaque solicitado e aprovadas na simulação local.
+if(window.PPGMCS_DemoPublicacoes){
+ const localFeatured=window.PPGMCS_DemoPublicacoes.saved().filter(p=>p.featured).slice(-3).reverse();
+ for(const p of localFeatured){
+  const card=document.createElement('article');card.className='highlight-item';card.setAttribute('aria-roledescription','slide');
+  const image=document.createElement('img');image.src=p.image;image.alt='Ilustração editorial';image.width=800;image.height=450;
+  const content=document.createElement('div');content.className='highlight-content';
+  const kind=document.createElement('span');kind.className='highlight-type';kind.textContent='Destaque · Aprovação simulada local';
+  const title=document.createElement('h3');title.textContent=p.title;
+  const desc=document.createElement('p');desc.textContent=p.description;
+  const a=document.createElement('a');a.href='./publicacao.html?id='+encodeURIComponent(p.id);a.textContent='Abrir publicação →';
+  content.append(kind,title,desc,a);card.append(image,content);highlightTrack.prepend(card);
+ }
+ if(localFeatured.length){
+  const dots=$('highlights-dots');dots.replaceChildren();
+  [...highlightTrack.querySelectorAll('.highlight-item')].forEach((_,i)=>{
+   const b=document.createElement('button');b.type='button';b.dataset.slide=String(i);b.setAttribute('aria-label','Destaque '+(i+1));if(i===0)b.setAttribute('aria-current','true');dots.append(b);
+  });
+ }
+}
 const highlightCards=[...highlightTrack.querySelectorAll('.highlight-item')];
 const highlightDots=[...document.querySelectorAll('[data-slide]')];
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
