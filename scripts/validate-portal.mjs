@@ -43,7 +43,7 @@ assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação 
 assert.ok(editorial.includes('Nenhum conteúdo aprovado nesta sessão.'), 'A subpágina não deve afirmar publicação real');
 
 const presentation = readFileSync('prototypes/portal/sistema-editorial.html','utf8');
-assert.ok(html.includes('href="./sistema-editorial.html"'), 'O portal principal deve acessar a apresentação editorial');
+assert.ok(!html.includes('href="./sistema-editorial.html"'), 'A apresentação técnica fica na central de demonstrações, não no portal acadêmico');
 assert.ok(editorial.includes('href="./sistema-editorial.html"'), 'O simulador editorial deve acessar a apresentação');
 assert.ok(presentation.includes('href="./publicacoes.html"'), 'A apresentação deve apontar para o simulador');
 assert.ok(presentation.includes('href="./index.html"'), 'A apresentação deve retornar ao portal');
