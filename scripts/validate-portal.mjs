@@ -56,8 +56,8 @@ for (const color of ['blue', 'teal', 'amber', 'green', 'red', 'violet']) {
 }
 assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxograma deve apresentar os caminhos de retorno e rejeição');
 
-assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 14, 'A apresentação para reunião deve ter 14 telas');
-assert.equal((presentation.match(/class="speaker"/g) || []).length, 14, 'Cada tela precisa de notas de defesa');
+assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 15, 'A apresentação para reunião deve ter 15 telas');
+assert.equal((presentation.match(/class="speaker"/g) || []).length, 15, 'Cada tela precisa de notas de defesa');
 for (const id of ['prev','next','notes','full','print']) {
  assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
 }
@@ -65,3 +65,5 @@ assert.ok(presentation.includes('requestFullscreen') && presentation.includes("w
 
 assert.ok(presentation.includes('NÃO APROVADAS'), 'A apresentação precisa sinalizar a ausência de aprovação dos colegas');
 assert.ok(presentation.includes('O que o grupo aceita, altera ou rejeita?'), 'A apresentação deve solicitar sabatina, não anunciar aprovação');
+
+assert.ok(presentation.includes('Qual regra vale para este estudante?'), 'A apresentação deve abordar gerações e aplicabilidade normativa');
