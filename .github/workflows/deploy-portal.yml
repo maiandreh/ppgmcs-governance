@@ -53,6 +53,8 @@ jobs:
           cp prototypes/portal/editor-geracao.html _site/editor-geracao.html
           cp prototypes/portal/coord-processo-seletivo.html _site/coord-processo-seletivo.html
           cp prototypes/portal/atalhos.html _site/atalhos.html
+          mkdir -p _site/assets
+          cp prototypes/portal/assets/*.svg _site/assets/
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
