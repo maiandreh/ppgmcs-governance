@@ -37,7 +37,7 @@ O `index.html` é um protótipo autocontido e mantém uma cópia do catálogo no
 
 ## Publicações acadêmicas (sistema proposto)
 
-Todo conteúdo público deverá derivar de um template versionado, com destinos automáticos e publicação após aprovação. Autor entra sem senha por verificação de e-mail (um fator, não MFA), escolhe modelo e pode indicar um acompanhante para ciência. Acompanhante **não aprova**; revisores e aprovadores têm identidade e permissões específicas, com MFA real para aprovação. O portal definitivo será **gerado estaticamente** por conteúdo autorizado. **GitHub Pages permanece apenas uma POC.** Não existe backend de submissão ou envio de e-mails implementado.
+**Hipótese ainda sujeita à avaliação dos colegas:** todo conteúdo público derivaria de um template versionado, com destinos automáticos e publicação após aprovação. Autor entra sem senha por verificação de e-mail (um fator, não MFA), escolhe modelo e pode indicar um acompanhante para ciência. Acompanhante **não aprova**; revisores e aprovadores têm identidade e permissões específicas, com MFA real para aprovação. Propõe-se que o portal definitivo seja **gerado estaticamente** por conteúdo autorizado, sujeito à análise técnica e à deliberação coletiva. **GitHub Pages permanece apenas uma POC.** Não existe backend de submissão ou envio de e-mails implementado.
 
 ## Registrar demandas de melhoria no projeto
 
