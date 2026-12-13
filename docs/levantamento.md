@@ -59,3 +59,22 @@ A seção **Como podemos ajudar?** deve ser independente, com perguntas e respos
 ## Atualização de escopo — 03/12/2026
 
 **Este documento é o registro histórico do levantamento inicial**; não deve ser usado como mapa de navegação atual. O direcionamento da POC passou a ter **seis menus temáticos** e **51 registros candidatos**, detalhados em [Arquitetura do portal](arquitetura-portal.md) e [Catálogo mestre](catalogo-processos.md). Os complementos incluem regras de ingresso, RU, biblioteca, assistência e direitos estudantis e "Fale conosco" em Pesquisa e Oportunidades. O checklist original de 22 requisitos ganhou propostas RF-23 a RF-32 em [Requisitos do MVP](requisitos-portal-mvp.md). Os registros não estão homologados.
+
+## Demanda acadêmica essencial — quadro de obrigações por geração (13/12/2026)
+
+**ID de levantamento: DA-01 · Prioridade proposta: Essencial (P0) · Status: demanda candidata, pendente de sabatina e validação institucional.**
+
+**Necessidade:** o acadêmico deverá conseguir localizar, a partir do edital/turma e período de ingresso, um **quadro consolidado e atualizado de obrigações, prazos e datas/marcos acadêmicos da geração**. O regimento mais recente não deve ser tratado como substituição integral e automática de todo o conteúdo dos regimentos anteriores. Disposições anteriores podem permanecer aplicáveis, salvo alteração/revogação/afastamento devidamente confirmado.
+
+**Conteúdo mínimo proposto do quadro:**
+- obrigação ou atividade (ex.: matrícula/rematrícula, créditos, proficiência, plano de estudos, qualificação, defesa e entrega final);
+- prazo/regra de contagem, marco inicial, data-limite quando determinável, condições e exceções;
+- geração/edital/turma a que se aplica; situação `confirmada`, `pendente de conferência` ou `não aplicável`;
+- ato original, dispositivo específico, resoluções, deliberações e retificações posteriores que o **mantiveram, alteraram, excepcionaram ou revogaram**, com links oficiais;
+- responsável, data de revisão, versão e histórico de mudanças.
+
+**Critério de aceite conceitual:** a consulta de uma geração deve mostrar todos os itens aplicáveis em um único local, preservando regras anteriores ainda vigentes e sinalizando ambiguidades sem inventar prazos. Uma nova deliberação deve disparar a revisão dos quadros das gerações potencialmente atingidas; o conteúdo somente poderá ser apresentado como validado após conferência de autoridade competente.
+
+**Escopo nesta etapa:** registrar como demanda acadêmica **essencial ao site futuro** e vinculá-la à arquitetura de gerações. **Não desenvolver** agora o template de obrigações, o motor de regras, a consolidação, prazos automáticos ou a interpretação normativa. O funcionamento, a responsabilidade e a prioridade permanecem sujeitos à aprovação dos colegas.
+
+Referência para detalhamento posterior: [gerações e vigência normativa](geracoes-vigencia-normativa.md).
