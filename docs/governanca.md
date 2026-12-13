@@ -41,3 +41,7 @@
 | Validar regras acadêmicas | Levantam e apresentam | Decide |
 | Homologar conteúdo/serviço institucional | Apresentam evidências | Decide |
 | Publicar em ambiente institucional | Preparação técnica | Autoriza/operacionaliza conforme competência |
+
+## Governança do sistema editorial (proposta de 13/12/2026)
+
+O sistema de publicações é separado do formulário de demandas de melhoria e dos requerimentos individuais acadêmicos. Autores com endereço verificado e domínio autorizado podem submeter conteúdo. Podem indicar acompanhante para ciência, sem lhe conceder revisão ou aprovação. Aprovação exige identidade explicitamente autorizada por template/área, MFA real e eventual decisão da autoridade competente. E-mails/contas e domínios permitidos serão definidos após validação institucional. Ver [arquitetura e fluxo editorial](sistema-editorial-publicacoes.md).
