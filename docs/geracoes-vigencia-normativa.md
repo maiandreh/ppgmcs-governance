@@ -120,3 +120,7 @@ O desenho considera referências de navegação: **University of Kansas — Cata
 - https://registrar.ku.edu/catalog-year
 - https://www.ip.usp.br/site/pos_graduacao/regimentos-da-comissao-de-pos-graduacao-e-regulamentos-dos-programas/
 - https://catalog.missouri.edu/academicpolicies/catalogyear/
+
+## 13. Estrutura editorial proposta do guia de geração
+
+A necessidade DA-01 passa a ter especificação de um **template de categorias e itens repetíveis** com pré-requisitos, prazo, marco de contagem, comprovantes, dependências, impedimentos/alertas e fontes normativas. Editais carregariam o carimbo de geração; retificações e resultados carregariam o código do edital. O portão entre resultado final e validação do guia deve preservar o prazo legal da divulgação e requer deliberação coletiva. Consulte [modelo T26 e vínculos editoriais](template-quadro-geracao-vinculos-editais.md) e [editor demonstrativo](../prototypes/portal/editor-geracao.html).
