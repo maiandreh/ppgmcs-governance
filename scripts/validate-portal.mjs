@@ -129,3 +129,12 @@ assert.ok(html.includes('href="./fale-conosco.html"'),'Portal precisa acessar Fa
 assert.ok(contactPage.includes('id="contact-form"') && contactPage.includes('id="lookup-form"'),'Contato precisa de envio e consulta');
 assert.ok(contactPage.includes("localRecords.set(code") && contactPage.includes("localRecords.get(code"),'Protocolo de demonstração precisa ser consultável');
 assert.ok(contactPage.includes('não envia mensagens à secretaria') && contactPage.includes('https://ppgmcs.com.br/contato'),'Contato não pode simular envio real');
+
+const slides = (html.match(/class="highlight-item"/g)||[]).length;
+assert.ok(slides >= 8, 'Portal deve exibir ao menos 8 publicações no carrossel');
+assert.ok(html.includes('id="highlight-toggle"') && html.includes('window.setInterval'), 'Carrossel deve rotacionar automaticamente, com opção de pausa');
+assert.ok(html.includes('prefers-reduced-motion') && html.includes('visibilitychange'), 'Rotação deve respeitar preferências de movimento e visibilidade');
+const academicEvents = html.match(/"day":"2027-[0-9]{2}-[0-9]{2}"/g)||[];
+assert.ok(academicEvents.length >= 20, 'Calendário precisa de variedade de atividades ao longo de 2027');
+assert.ok(html.includes('Nenhum destes eventos está confirmado'), 'Calendário ilustrativo não pode parecer oficial');
+assert.ok(contactPage.includes('id="faq-search"') && (contactPage.match(/class="faq-item"/g)||[]).length >= 8, 'Fale Conosco precisa de pelo menos oito perguntas frequentes pesquisáveis');
