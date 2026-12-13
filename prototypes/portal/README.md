@@ -97,3 +97,11 @@ O [portal](index.html) foi reorganizado segundo a referência do PPGCC/UFMG: a n
 Os itens de catálogo interno continuam no HTML e no JSON sem perda de dados, mas são consultáveis em Serviços e requerimentos. As ferramentas editoriais permanecem acessíveis somente por URLs próprias e pela central de navegação para testes; a página pública e a consulta por geração não oferecem botões de autoria. As páginas informativas dirigem o visitante às fontes existentes em `ppgmcs.com.br` quando ainda não há dados confiáveis para replicação. **A separação de menu não protege as páginas editoriais publicadas no GitHub Pages**; um backend privado é condição de implantação real.
 
 Antes da reorganização, o HTML da homepage foi preservado em [backup pré-institucional](../../backups/portal/v2026-12-13-pre-institucional/index.html).
+
+## Conteúdo distribuído após aprovação editorial — 13/12/2026
+
+O portal público agora apresenta **19 registros editoriais inteiramente ilustrativos**, distribuídos por tipo entre as sete páginas de consulta, além da homepage. As páginas têm quadros e listagens acadêmicas adicionais e os registros possuem uma página individual de leitura em `publicacao.html?id=...`.
+
+Em `publicacoes.html`, após a etapa de **aprovação simulada** de um template, o conteúdo é convertido em um registro de leitura local e aparece automaticamente, **somente naquele navegador**, no acervo da(s) seção(ões) correspondente(s). Bancas e eventos são também incluídos no calendário; registros com destaque solicitado aparecem no carrossel. O fluxo utiliza `localStorage` com a chave `ppgmcs-editorial-aprovados-v1`, limitada a 30 publicações locais, e não realiza deploy nem altera páginas reais de outras pessoas.
+
+O documento e a imagem exibidos são **exemplos, sem validade institucional**. Imagens selecionadas pelo usuário no formulário do editor são pré-visualizadas localmente; o registro de vitrine utiliza a ilustração padrão do template, porque a imagem temporária do navegador não é um arquivo publicado. Um backend real deverá fazer armazenamento e verificação editorial de imagens autorizadas, com versão, licença, texto alternativo e fonte.
