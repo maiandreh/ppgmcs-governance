@@ -138,3 +138,19 @@ const academicEvents = html.match(/"day":"2027-[0-9]{2}-[0-9]{2}"/g)||[];
 assert.ok(academicEvents.length >= 20, 'Calendário precisa de variedade de atividades ao longo de 2027');
 assert.ok(html.includes('Nenhum destes eventos está confirmado'), 'Calendário ilustrativo não pode parecer oficial');
 assert.ok(contactPage.includes('id="faq-search"') && (contactPage.match(/class="faq-item"/g)||[]).length >= 8, 'Fale Conosco precisa de pelo menos oito perguntas frequentes pesquisáveis');
+
+const publicRecordPage=readFileSync('prototypes/portal/publicacao.html','utf8');
+const publicationEngine=readFileSync('prototypes/portal/publicacoes-vitrine.js','utf8');
+assert.ok(publicRecordPage.includes('data-publication-detail') && publicRecordPage.includes('publicacoes-vitrine.js'), 'Página detalhada deve usar motor de publicações');
+assert.ok(html.includes('data-publications="inicio"') && html.includes('publicacoes-vitrine.js'), 'Home deve apresentar publicações e conteúdos aprovados em simulação');
+assert.ok(editorial.includes('PPGMCS_DemoPublicacoes.publish(record)'), 'A aprovação de template deve projetar a publicação no portal');
+assert.ok(editorial.includes('approved-page-link') && editorial.includes('Simulação'), 'Após aprovação deve existir link de consulta simulada');
+assert.ok(publicationEngine.includes("const STORE='ppgmcs-editorial-aprovados-v1'") && publicationEngine.includes('localStorage.setItem(STORE'), 'A projeção demonstrativa deve persistir apenas neste navegador');
+assert.ok(publicationEngine.includes('data-publication-detail') && publicationEngine.includes('calendarEntries'), 'Publicações devem abrir detalhes e alimentar agenda');
+for (const area of ['institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao']) {
+ const page=readFileSync('prototypes/portal/'+area+'.html','utf8');
+ assert.ok(page.includes('data-publications="'+area+'"'), 'Área sem listagem de publicações: '+area);
+ assert.ok(page.includes('id="consultas"') && page.includes('class="academic-table"'), 'Área sem conteúdo acadêmico de consulta: '+area);
+ assert.ok(page.includes('publicacoes-vitrine.js'), 'Área sem motor de projeção editorial: '+area);
+}
+assert.ok((publicationEngine.match(/"id":"exemplo-/g)||[]).length >= 19, 'A vitrine deve conter no mínimo 19 exemplos de publicação');
