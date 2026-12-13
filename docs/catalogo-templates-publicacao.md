@@ -1,6 +1,6 @@
 # Catálogo proposto de templates editoriais (T01–T25)
 
-**Status:** inventário candidato para sabatina dos colegas, registrado em 13/12/2026; quantidade, categorias, campos, distribuição e prioridade **ainda não aprovados**. Este inventário não constitui lista de formulários oficiais. A POC navegável demonstra somente seis modelos. Os códigos T01–T25 não são os IDs dos 51 registros acadêmicos (P01–P51).
+**Status:** inventário candidato para sabatina dos colegas, registrado em 13/12/2026; quantidade, categorias, campos, distribuição e prioridade **ainda não aprovados**. Este inventário não constitui lista de formulários oficiais. A POC navegável demonstra sete modelos ilustrados, com prévia durante o preenchimento. Os códigos T01–T25 não são os IDs dos 51 registros acadêmicos (P01–P51).
 
 **Regras compartilhadas:** todo template tem ID/versão, validação de campos, origem, proprietário editorial, política de anexos, estados, distribuição obrigatória/opcional, revisão, aprovação, publicação, histórico e expiração quando aplicável. Listas de aprovadores e domínios são **configurações protegidas e ainda indefinidas**.
 
@@ -71,7 +71,7 @@
 - **T16** — Oportunidade de pesquisa;
 - **T20** — Notícia e divulgação científica.
 
-São cinco templates para construção real inicial. A [POC demonstrativa](../prototypes/portal/publicacoes.html) possui seis opções de interface, inclusive documento, apenas para exploração.
+São cinco templates para construção real inicial. A [POC demonstrativa](../prototypes/portal/publicacoes.html) possui sete opções de interface, inclusive documento, apenas para exploração.
 
 ## Campos universais propostos
 
@@ -92,3 +92,7 @@ Para evitar manter um guia sem origem verificável, avaliar o **T26 — Guia con
 ## Proposta de encadeamento edital → geração → obrigações (T26)
 
 **Hipótese não aprovada.** T01 (edital) recebe `edital_id` e carimbo `generation_id`. Subtipo T01-R (retificação) exige o mesmo `edital_id` e referência da versão retificada. T02 (resultado parcial, recursos e resultado final) referencia `edital_id` e a etapa; a geração vinculada deve ser verificável. Propõe-se **T26 — Quadro de obrigações, prazos, marcos e alertas por geração**, com categorias e itens repetíveis, revisão e aprovação específicas antes de disponibilizar um guia como validado. Não confundir aprovação do resultado pela autoridade seletiva com revisão editorial do guia. Detalhes: [especificação do template e encadeamento](template-quadro-geracao-vinculos-editais.md). [POC do editor T26](../prototypes/portal/editor-geracao.html).
+
+## Interface editorial ilustrada — v1.0-RC
+
+Na POC pública de autoria, os modelos de edital, qualificação, defesa, evento, oportunidade, notícia e documento receberam capas SVG locais. O preenchimento atualiza uma prévia de cartão editorial em tempo real; a imagem padrão pode ser substituída temporariamente por imagem local. Isso não representa submissão de arquivo ou publicação oficial. [Ver registro da versão candidata](versoes/portal-v1.0-rc.md).
