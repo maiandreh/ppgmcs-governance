@@ -35,3 +35,11 @@ A Frente 1 adotou, **para demonstração**, o mapa de seis menus: Ingresso; Vida
 - [Requisitos do MVP](requisitos-portal-mvp.md)
 
 **Nota:** entrada de demandas do projeto, serviços acadêmicos e canal de contato do programa são fluxos distintos.
+
+## Demanda acadêmica transversal essencial para a Frente 1 — DA-01
+
+**Proposta para deliberação:** permitir ao acadêmico localizar um quadro de **obrigações, prazos e datas/marcos da sua geração**, identificada por edital/turma/ingresso, com referências a regimentos e aos atos de conselho/deliberação que mantiveram, modificaram ou excepcionaram regras. A atualização deve preservar dispositivos anteriores ainda aplicáveis, sem pressupor revogação integral por regimento posterior.
+
+**Prioridade sugerida: P0 (essencial ao site futuro).** Nesta fase apenas registramos a necessidade; implementação e interpretação normativa estão fora do escopo, pendentes da sabatina e validação acadêmica.
+
+Detalhamento: [levantamento DA-01](levantamento.md#demanda-acadêmica-essencial--quadro-de-obrigações-por-geração-13122026).
