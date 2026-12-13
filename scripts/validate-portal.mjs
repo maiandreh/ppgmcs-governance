@@ -74,3 +74,12 @@ assert.ok(generations.includes('href="./index.html#documentos"'), 'A página de 
 assert.ok(generations.includes('Protótipo sem valor normativo.'), 'A página deve sinalizar dados ilustrativos sem valor normativo');
 assert.ok(generations.includes('https://ppgmcs.com.br/documentos'), 'A página deve referenciar a fonte oficial de normas');
 assert.ok(generations.includes('data-topic="qualificacao"') && generations.includes('data-topic="defesa"'), 'O guia deve permitir filtragem por assunto');
+
+const generationEditor = readFileSync('prototypes/portal/editor-geracao.html','utf8');
+assert.ok(editorial.includes('href="./editor-geracao.html"'), 'Subpágina editorial deve acessar o template T26');
+assert.ok(generations.includes('href="./editor-geracao.html"'), 'Guia de gerações deve acessar o template editorial ilustrativo');
+assert.ok(generationEditor.includes('id="categories"') && generationEditor.includes('id="add-category"'), 'Template T26 deve permitir categorias dinâmicas');
+assert.ok(generationEditor.includes('data-field="deadline"') && generationEditor.includes('data-field="avoid"'), 'Cada item deve informar prazo e alerta');
+assert.ok(generationEditor.includes('edital_id') && generationEditor.includes('generation_id'), 'O modelo deve registrar chaves de edital e geração');
+assert.ok(generationEditor.includes('Simular envio para revisão') && generationEditor.includes('Simular aprovação'), 'O template deve demonstrar revisão');
+assert.ok(generationEditor.includes('Aprovação apenas ilustrativa.'), 'Nenhuma aprovação real pode ser anunciada');
