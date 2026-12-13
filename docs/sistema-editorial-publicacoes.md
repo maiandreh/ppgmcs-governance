@@ -148,6 +148,10 @@ O e-mail real, conteúdo privado e token de acesso devem ficar em armazenamento 
 
 **MVP futuro:** T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia; verificar e-mail real, acompanhar protocolo, receber aprovação com MFA, publicar artefato estático. Demais templates após validação de conteúdo, fluxo e responsáveis.
 
+## Consulta de normas por geração (nova proposta)
+
+Para evitar recomendar regras de uma turma a outra, propõe-se cadastro independente de editais/turmas, gerações normativas e atos oficiais, além de guias consolidados versionados por geração. O sistema editorial registraria atos e suas alterações; a geração seria o filtro de aplicabilidade; o guia seria a fonte de consulta unificada, sem substituir atos originais. Essa proposta está detalhada em [gerações e vigência normativa](geracoes-vigencia-normativa.md) e precisa de verificação jurídica/acadêmica do alcance de cada ato antes de uso real.
+
 ## 12. Questões para avaliação colegiada — todas pendentes
 
 Domínios que podem submeter e acompanhar; e-mails aprovadores por área; delegação/ausência; se acompanhante é obrigatório em algum modelo; modelo de notificações; provedores de e-mail/MFA; políticas para arquivos; retenção e LGPD; hospedagem definitiva; quem aprova conteúdo normativo versus apenas editorial; integração com sistema acadêmico existente. **Não inventar domínios institucionais permitidos nem listas de aprovadores.**
