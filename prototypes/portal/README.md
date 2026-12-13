@@ -19,7 +19,7 @@ A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do
 - [Regras, papéis, estados e arquitetura](../../docs/sistema-editorial-publicacoes.md)
 - [Catálogo proposto de 25 templates](../../docs/catalogo-templates-publicacao.md)
 
-A apresentação é um deck para começar a reunião e defender as decisões: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
+A apresentação é um deck de hipóteses para a sabatina dos colegas, **sem decisões de grupo aprovadas**: navegue com ←/→, ative as notas de fala com N, use F para tela cheia e P para imprimir/salvar em PDF. Ela expõe o fluxo, alternativas, riscos e a distinção entre autor, acompanhante e aprovador. O simulador oferece seis exemplos fictícios pré-preenchidos. Os três HTMLs são estáticos e não implementam autenticação, envio ou hospedagem definitiva.
 
 ## Organização adotada
 
