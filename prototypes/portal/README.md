@@ -6,10 +6,11 @@
 
 - [HTML autocontido do portal](index.html) — pode ser aberto localmente em navegador.
 - [Subpágina editorial demonstrativa](publicacoes.html) — templates, código fictício, acompanhante, revisão e prévia de publicação.
+- [Editor demonstrativo do quadro da geração](editor-geracao.html) — proposta T26, categorias, requisitos, prazos, riscos, códigos de edital e geração, revisão e aprovação fictícias.
 - [Consulta documental por geração](geracoes.html) — página dedicada, acionada na seção Documentos, com obrigações ilustrativas por assunto, fontes e histórico.
 - [Apresentação do sistema editorial](sistema-editorial.html) — apresentação em 15 telas para reuniões, com fluxograma colorido, justificativas, decisões, notas de defesa, tela cheia e impressão.
 - [Site demonstrativo no GitHub Pages](https://maiandreh.github.io/ppgmcs-governance/) — somente após configuração e conclusão do deploy.
-- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os quatro HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`, `geracoes.html`) e `.nojekyll`.
+- [Workflow de publicação](../../.github/workflows/deploy-portal.yml): publica **somente** os cinco HTMLs demonstrativos (`index.html`, `publicacoes.html`, `sistema-editorial.html`, `geracoes.html`, `editor-geracao.html`) e `.nojekyll`.
 
 ## Fluxo editorial demonstrativo
 
@@ -72,3 +73,7 @@ Publicação de POC no Pages não é publicação oficial do PPGMCS. Não enviar
 ## Versão de segurança antes da página de gerações
 
 Os três HTMLs anteriores estão preservados em [`backups/portal/v2026-12-13-pre-geracoes/`](../../backups/portal/v2026-12-13-pre-geracoes/) com manifesto, SHA de arquivo e cópias verificadas. Essa pasta não integra a publicação no Pages.
+
+## Encadeamento editorial de ingresso (proposta)
+
+O [contrato de referência](../../docs/template-quadro-geracao-vinculos-editais.md) especifica carimbo `generation_id` no edital, `edital_id` em retificações e resultados e a proposta T26 para quadro de obrigações. A aprovação fictícia em `editor-geracao.html` **não** publica nem atualiza `geracoes.html`. A obrigatoriedade do portão entre resultado final e guia é tema da sabatina; a divulgação do resultado oficial não deve ser atrasada por regra puramente editorial não homologada.
