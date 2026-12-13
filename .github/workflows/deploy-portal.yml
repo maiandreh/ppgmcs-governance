@@ -40,12 +40,14 @@ jobs:
           test -f prototypes/portal/index.html
           test -f prototypes/portal/publicacoes.html
           test -f prototypes/portal/geracoes.html
+          test -f prototypes/portal/editor-geracao.html
           test -f prototypes/portal/sistema-editorial.html
           mkdir -p _site
           cp prototypes/portal/index.html _site/index.html
           cp prototypes/portal/publicacoes.html _site/publicacoes.html
           cp prototypes/portal/sistema-editorial.html _site/sistema-editorial.html
           cp prototypes/portal/geracoes.html _site/geracoes.html
+          cp prototypes/portal/editor-geracao.html _site/editor-geracao.html
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
