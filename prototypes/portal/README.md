@@ -11,7 +11,7 @@
 
 ## Fluxo editorial demonstrativo
 
-A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456`, seleção de template, preenchimento, indicação opcional de acompanhante, envio para análise, decisão e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
+A subpágina `publicacoes.html` é acessível pelo menu e pela área superior do portal. Simula acesso com código `123456`, seleção de template, preenchimento, indicação opcional de acompanhante, envio para análise, decisão, recuperação por e-mail fictício, reenvio de ajustes e distribuição de conteúdo. **Não envia e-mail, não autentica contas, não registra dados em servidor e não publica no portal**. Os dados ficam apenas na sessão ativa e devem ser fictícios. A área do aprovador é puramente ilustrativa, sem permissão real.
 
 ## Organização adotada
 
