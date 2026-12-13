@@ -88,3 +88,7 @@ Consulte [sistema editorial de publicações](sistema-editorial-publicacoes.md) 
 ## Evolução candidata: guia por geração
 
 Para evitar manter um guia sem origem verificável, avaliar o **T26 — Guia consolidado por geração**, associado ao T06 (ato normativo) e ao cadastro independente de gerações, editais e regras por assunto. A necessidade e o código T26 ainda não foram aprovados e **não alteram** o inventário inicial T01–T25. Ver [proposta de aplicabilidade normativa](geracoes-vigencia-normativa.md).
+
+## Proposta de encadeamento edital → geração → obrigações (T26)
+
+**Hipótese não aprovada.** T01 (edital) recebe `edital_id` e carimbo `generation_id`. Subtipo T01-R (retificação) exige o mesmo `edital_id` e referência da versão retificada. T02 (resultado parcial, recursos e resultado final) referencia `edital_id` e a etapa; a geração vinculada deve ser verificável. Propõe-se **T26 — Quadro de obrigações, prazos, marcos e alertas por geração**, com categorias e itens repetíveis, revisão e aprovação específicas antes de disponibilizar um guia como validado. Não confundir aprovação do resultado pela autoridade seletiva com revisão editorial do guia. Detalhes: [especificação do template e encadeamento](template-quadro-geracao-vinculos-editais.md). [POC do editor T26](../prototypes/portal/editor-geracao.html).
