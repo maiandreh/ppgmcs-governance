@@ -62,3 +62,6 @@ for (const id of ['prev','next','notes','full','print']) {
  assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
 }
 assert.ok(presentation.includes('requestFullscreen') && presentation.includes("window.print()"), 'A apresentação precisa de modo tela cheia e impressão');
+
+assert.ok(presentation.includes('NÃO APROVADAS'), 'A apresentação precisa sinalizar a ausência de aprovação dos colegas');
+assert.ok(presentation.includes('O que o grupo aceita, altera ou rejeita?'), 'A apresentação deve solicitar sabatina, não anunciar aprovação');
