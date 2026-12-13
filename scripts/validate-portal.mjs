@@ -41,3 +41,12 @@ assert.ok(editorial.includes('const examples='), 'A subpágina deve oferecer exe
 assert.ok(editorial.includes('fillExample(t)'), 'O template deve carregar seu exemplo automaticamente');
 assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação deve ser explicitamente fictícia');
 assert.ok(editorial.includes('Nenhum conteúdo aprovado nesta sessão.'), 'A subpágina não deve afirmar publicação real');
+
+const presentation = readFileSync('prototypes/portal/sistema-editorial.html','utf8');
+assert.ok(html.includes('href="./sistema-editorial.html"'), 'O portal principal deve acessar a apresentação editorial');
+assert.ok(editorial.includes('href="./sistema-editorial.html"'), 'O simulador editorial deve acessar a apresentação');
+assert.ok(presentation.includes('href="./publicacoes.html"'), 'A apresentação deve apontar para o simulador');
+assert.ok(presentation.includes('href="./index.html"'), 'A apresentação deve retornar ao portal');
+assert.ok(presentation.includes('T01–T06') && presentation.includes('T22–T25'), 'A apresentação deve cobrir os grupos do catálogo de templates');
+assert.ok(presentation.includes('GitHub Pages apenas para demonstração.'), 'A apresentação deve distinguir Pages da hospedagem real');
+assert.ok(!presentation.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A apresentação não deve ter marca d’água');
