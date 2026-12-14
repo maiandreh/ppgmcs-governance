@@ -348,3 +348,42 @@ html[data-theme="dark"] body #subchips button.chip[aria-pressed="true"] {
   -webkit-text-fill-color:#fff!important;
   box-shadow:inset 0 0 0 1px #79dac733!important;
 }
+
+/* Consultas frequentes: links independentes e cantos inteiros, sem bordas sobrepostas. */
+body .hero-side .institution-links{
+  display:grid;
+  gap:8px;
+  margin-top:16px;
+  min-width:0;
+}
+body .hero-side .institution-links a,
+html[data-theme="dark"] body .hero-side .institution-links a{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-width:0;
+  padding:11px 14px!important;
+  margin:0!important;
+  border:1px solid #ffffff38!important;
+  border-radius:12px!important;
+  background:#ffffff12;
+  background-clip:padding-box;
+  overflow:hidden;
+  line-height:1.4;
+  text-decoration:none;
+}
+body .hero-side .institution-links a:last-child,
+html[data-theme="dark"] body .hero-side .institution-links a:last-child{
+  border-bottom:1px solid #ffffff38!important;
+}
+body .hero-side .institution-links a span{flex-shrink:0}
+body .hero-side .institution-links a:hover{background:#ffffff20}
+html[data-theme="dark"] body .hero-side .institution-links a{
+  background:#153443!important;
+  border-color:#456875!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a:last-child{
+  border-bottom-color:#456875!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a:hover{background:#245365!important}
