@@ -79,7 +79,7 @@
 <main class="deck" aria-label="Apresentação do projeto editorial PPGMCS">
 <section class="slide active" data-title="Abertura" aria-roledescription="slide">
   <div class="topline"><span class="eyebrow">PPGMCS · Proposta de arquitetura e governança</span><span class="pill note">Hipóteses para sabatina · 16/12/2026 · NÃO APROVADAS</span></div>
-  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Portal institucional navegável com páginas de conhecimento, publicações, agenda e guia acadêmico por geração; fluxo editorial separado para análise de governança.</p></div>
+  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Portal institucional navegável com páginas de conhecimento, publicações, agenda e guias acadêmicos organizados por modalidade e geração; fluxo editorial separado para análise de governança.</p></div>
   <div class="callout"><strong>Escopo da demonstração:</strong> o portal público está pronto como experiência navegável. Os registros do acervo são fictícios e os fluxos administrativos ainda exigem decisão institucional.</div><div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
   <p class="aside">O portal público é navegável, mas a governança e os atos utilizados na operação real dependem de autorização institucional.</p>
   <aside class="speaker"><strong>Argumento de abertura:</strong> o objetivo não é trocar a autoridade da secretaria por automação. É retirar o trabalho repetitivo de publicar e atualizar conteúdo sem perder a responsabilidade acadêmica.</aside>
@@ -95,9 +95,9 @@
 <section class="slide" data-title="Princípio central" aria-roledescription="slide">
   <span class="eyebrow">02 · Hipótese para discussão</span><h2>Devemos organizar todo conteúdo público por templates?</h2>
   <p class="lead">Em vez de editar páginas, o autor seleciona a finalidade da publicação e preenche somente os campos pertinentes.</p>
-  <div class="grid2"><div class="tile teal"><h3>O template define</h3><div class="list"><div class="list-item"><b>Campos e validações</b><span>Ex.: título, data, orientador, fonte e vigência.</span></div><div class="list-item"><b>Destinos automáticos</b><span>Ex.: agenda, Qualificação e Defesa, notícias.</span></div><div class="list-item"><b>Política editorial</b><span>Quem pode enviar e quem precisa aprovar.</span></div></div></div><div class="tile purple"><h3>O autor informa</h3><div class="list"><div class="list-item"><b>Conteúdo específico</b><span>Dados da banca, evento, oportunidade ou página.</span></div><div class="list-item"><b>Fonte ou evidência</b><span>Link/documento de origem quando necessário.</span></div><div class="list-item"><b>Acompanhante opcional</b><span>Docente ou colaborador com ciência do assunto.</span></div></div></div></div>
-  <div class="principle">Uma publicação estruturada pode aparecer em várias áreas do site, sem duplicação.</div>
-  <aside class="speaker"><strong>Por que templates?</strong> Evitam formulários genéricos e campos desnecessários, reforçam validação e tornam previsível a distribuição. O conteúdo permanente (FAQ, página institucional, contato) também precisa de modelo.</aside>
+  <div class="grid2"><div class="tile teal"><h3>O template define</h3><div class="list"><div class="list-item"><b>Campos e validações</b><span>Ex.: nível acadêmico, título, data, orientador, fonte e vigência.</span></div><div class="list-item"><b>Destinos automáticos</b><span>Ex.: agenda, Qualificação e Defesa, notícias.</span></div><div class="list-item"><b>Política editorial</b><span>Quem pode enviar e quem precisa aprovar.</span></div></div></div><div class="tile purple"><h3>O autor informa</h3><div class="list"><div class="list-item"><b>Conteúdo específico</b><span>Dados da banca, evento, oportunidade ou página.</span></div><div class="list-item"><b>Fonte ou evidência</b><span>Link/documento de origem quando necessário.</span></div><div class="list-item"><b>Acompanhante opcional</b><span>Docente ou colaborador com ciência do assunto.</span></div></div></div></div>
+  <div class="principle">Uma publicação estruturada pode aparecer em várias áreas do site, sem duplicação, identificando mestrado ou doutorado quando aplicável.</div>
+  <aside class="speaker"><strong>Por que templates?</strong> Evitam formulários genéricos e campos desnecessários, reforçam validação e tornam previsível a distribuição. O conteúdo permanente (FAQ, página institucional, contato) também precisa de modelo. Templates de bancas e trabalhos acadêmicos devem distinguir dissertação e tese, sem compartilhar automaticamente regras curriculares.</aside>
 </section>
 
 <section class="slide" data-title="Arquitetura" aria-roledescription="slide">
@@ -114,8 +114,8 @@
 <section class="slide" data-title="Modelos de publicação" aria-roledescription="slide">
   <span class="eyebrow">04 · Catálogo candidato</span><h2>Catálogo editorial e seus destinos no portal institucional</h2>
   <div class="grid3">
-    <div class="tile blue"><span class="number blue">T01–T06</span><h3>Ingresso e vida acadêmica</h3><p>Editais, resultados, disciplinas, prazos, procedimentos, normas.</p></div>
-    <div class="tile teal"><span class="number teal">T07–T11</span><h3>Qualificação e defesa</h3><p>Bancas, resultados publicáveis, documentos e dissertações.</p></div>
+    <div class="tile blue"><span class="number blue">T01–T06</span><h3>Ingresso e vida acadêmica</h3><p>Editais, resultados, disciplinas, prazos e normas, identificados por modalidade.</p></div>
+    <div class="tile teal"><span class="number teal">T07–T11</span><h3>Qualificação e defesa</h3><p>Bancas, qualificações, defesas, dissertações e teses, conforme a modalidade.</p></div>
     <div class="tile purple"><span class="number purple">T12–T14</span><h3>Apoio ao estudante</h3><p>Bolsas, serviços universitários, direitos e orientações.</p></div>
     <div class="tile green"><span class="number" style="color:var(--green)">T15–T21</span><h3>Pesquisa e oportunidades</h3><p>Eventos, vagas, chamadas, laboratórios, projetos e notícias.</p></div>
     <div class="tile amber"><span class="number amber">T22–T25</span><h3>Institucional e transversal</h3><p>Perfis, comunicados, FAQ e páginas permanentes.</p></div>
@@ -179,14 +179,14 @@
 <span class="eyebrow">09 · Consulta acadêmica por ingresso</span><h2>Qual regra vale para este estudante?</h2>
 <p class="sub">O guia reúne obrigações por geração, com prazos, documentos, atos incidentes, exceções e histórico, sem exigir leitura fragmentada de vários arquivos.</p>
 <div class="grid3">
-<div class="tile blue"><h3>Ingresso 2024/2</h3><p>24 créditos · qualificação em 12 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2022</span></div>
-<div class="tile teal"><h3>Ingresso 2025/1</h3><p>28 créditos · qualificação em 14 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2024</span></div>
-<div class="tile amber"><h3>Ingresso 2027/1</h3><p>30 créditos · qualificação em 16 meses · defesa em 24 meses.</p><span class="pill">Alteração fictícia SIM-RES-2026-04</span></div>
+<div class="tile blue"><h3>Ingresso 2024/2</h3><p>Exemplo de mestrado: 24 créditos · qualificação em 12 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2022</span></div>
+<div class="tile teal"><h3>Ingresso 2025/1</h3><p>Exemplo de mestrado: 28 créditos · qualificação em 14 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2024</span></div>
+<div class="tile amber"><h3>Ingresso 2027/1</h3><p>Exemplo de mestrado: 30 créditos · qualificação em 16 meses · defesa em 24 meses.</p><span class="pill">Alteração fictícia SIM-RES-2026-04</span></div>
 </div>
-<div class="principle"><b>Um guia por geração, com regras por assunto:</b> uma alteração de créditos não substitui automaticamente todos os prazos da turma.</div>
+<div class="principle"><b>Um guia por modalidade e geração, com regras por assunto:</b> uma alteração de créditos não substitui automaticamente todos os prazos da turma.</div>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./geracoes.html" target="_blank" rel="noopener">Abrir consulta por geração ↗</a></div>
 <p class="aside">Os números e atos SIM são fictícios. A página oficial do PPGMCS possui documentos normativos reais, cuja aplicabilidade precisa ser conferida antes de uso institucional.</p>
-<aside class="speaker"><strong>Demonstração:</strong> compare 2024/2, 2025/1 e 2027/1 no guia. Mostre cinco assuntos (matrícula, créditos, qualificação, defesa e documentos), o marco calculado a partir do ingresso e as alterações parciais. Não apresentar os prazos e créditos SIM como exigências reais. O exemplo serve para validar a experiência de consulta, não a interpretação normativa.</aside>
+<aside class="speaker"><strong>Demonstração:</strong> compare 2024/2, 2025/1 e 2027/1 no guia. Mostre cinco assuntos (matrícula, créditos, qualificação, defesa e documentos), o marco calculado a partir do ingresso e as alterações parciais. Não apresentar os prazos e créditos SIM como exigências reais nem aplicar automaticamente regras de mestrado a doutorado. O exemplo serve para validar a experiência de consulta, não a interpretação normativa.</aside>
 </section>
 <section class="slide" data-title="Alternativas e riscos" aria-roledescription="slide">
   <span class="eyebrow">09 · Argumentos para debate</span><h2>Quais escolhas fazem sentido? Quais riscos faltam?</h2>
@@ -205,7 +205,7 @@
 <section class="slide" data-title="Próximos passos" aria-roledescription="slide">
   <span class="eyebrow">11 · MVP candidato</span><h2>O que falta para passar da interface à operação institucional?</h2>
   <div class="grid3"><div class="tile blue"><span class="number blue">1</span><h3>Validar o processo</h3><p>Confirmar domínios aceitos, quem revisa e aprova cada template, fontes e regras de divulgação.</p></div><div class="tile amber"><span class="number amber">2</span><h3>Entregar um MVP editorial</h3><p>Cinco templates reais: T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia.</p></div><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Operação editorial integrada</h3><p>Conectar os templates ao repositório de conteúdo, versionamento, aprovação auditável e geração automática das páginas públicas.</p></div></div>
-  <div class="principle">Primeiro validamos responsabilidades e informação; depois automatizamos o processo.</div>
+  <div class="principle">Primeiro validamos responsabilidades, modalidade acadêmica e informação; depois automatizamos o processo.</div>
   <aside class="speaker"><strong>Por que essa sequência?</strong> A interface pública e os destinos de publicação já podem ser inspecionados. O projeto precisa agora validar responsabilidades, fontes normativas e operação do sistema editorial. Não pressupõe que todas as regras acadêmicas já estejam homologadas.</aside>
 </section>
 
@@ -218,7 +218,7 @@
 
 <section class="slide" data-title="Demonstração" aria-roledescription="slide">
   <span class="eyebrow">13 · Percurso de consulta e publicação</span><h2>Do guia acadêmico à publicação nas áreas do portal</h2>
-  <div class="grid2"><div class="tile teal"><h3>Consulta pública</h3><p>1. Abrir o portal institucional e acessar Documentos.</p><p>2. Selecionar ingresso <b>2025/1</b> no guia por geração.</p><p>3. Conferir os <b>28 créditos</b>, a qualificação em <b>14 meses</b> e a defesa em <b>24 meses</b>.</p><p>4. Alternar para <b>2027/1</b> e observar a regra fictícia de <b>30 créditos</b>.</p><p>5. Abrir a origem normativa e o histórico do guia.</p></div><div class="tile blue"><h3>Publicação editorial</h3><p>1. Abrir o editor e selecionar o template de banca, notícia ou evento.</p><p>2. Preencher a publicação e concluir a aprovação simulada.</p><p>3. Conferir o registro na área institucional, página individual e agenda, quando aplicável.</p><p>4. O salvamento é local; não constitui divulgação oficial.</p></div></div>
+  <div class="grid2"><div class="tile teal"><h3>Consulta pública</h3><p>1. Abrir o portal institucional e acessar Documentos; os exemplos disponíveis hoje são de mestrado.</p><p>2. Selecionar ingresso <b>2025/1</b> no guia por geração.</p><p>3. Conferir os <b>28 créditos</b>, a qualificação em <b>14 meses</b> e a defesa em <b>24 meses</b>.</p><p>4. Alternar para <b>2027/1</b> e observar a regra fictícia de <b>30 créditos</b>.</p><p>5. Abrir a origem normativa e o histórico do guia.</p></div><div class="tile blue"><h3>Publicação editorial</h3><p>1. Abrir o editor e selecionar o template de banca, notícia ou evento.</p><p>2. Preencher a publicação e concluir a aprovação simulada.</p><p>3. Conferir o registro na área institucional, página individual e agenda, quando aplicável.</p><p>4. O salvamento é local; não constitui divulgação oficial.</p></div></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador de publicação ↗</a><a class="link-btn secondary" href="./geracoes.html" target="_blank" rel="noopener">Consultar geração acadêmica ↗</a><a class="link-btn secondary" href="./index.html" target="_blank" rel="noopener">Abrir portal ↗</a></div>
   <p class="footer-hint">Setas ← → para navegar · tecla N para notas de defesa · F para tela cheia · P para imprimir/exportar</p>
   <aside class="speaker"><strong>Fecho sugerido:</strong> “Se concordarmos com a arquitetura e os papéis, o próximo trabalho não é criar mais páginas manualmente: é transformar esses templates e aprovações em um processo operacional verificável.”</aside>
