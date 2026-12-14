@@ -155,7 +155,7 @@ function initialCalendarMonth(){
  let storedMonth=null;
  try{storedMonth=sessionStorage.getItem('ppgmcs-calendar-focus');sessionStorage.removeItem('ppgmcs-calendar-focus')}catch(e){}
  const latest=window.PPGMCS_DemoPublicacoes?.calendarEntries()?.at(-1)?.day?.slice(0,7);
- const focus=[queryMonth,storedMonth,latest].find(v=>/^\\d{4}-\\d{2}$/.test(v||''));
+ const focus=[queryMonth,storedMonth,latest].find(v=>/^\d{4}-\d{2}$/.test(v||''));
  if(focus){const [y,m]=focus.split('-').map(Number);if(m>=1&&m<=12)return new Date(y,m-1,1)}
  return new Date(2027,2,1);
 }
