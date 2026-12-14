@@ -81,3 +81,132 @@ html[data-tema-pagina="apresentacao"][data-theme="light"] .pill{background:#e9ef
 html[data-tema-pagina="apresentacao"][data-theme="light"] .number{color:var(--teal)}
 html[data-tema-pagina="apresentacao"][data-theme="light"] a{color:#006e73}
 html[data-tema-pagina="apresentacao"][data-theme="light"] :is(.flow-diagram,.node,.flow-node,.sequence,.step,.bar,.callout,.principle){border-color:#bed0d5}
+
+
+/* Revisão visual: consistência dos cantos e da separação de seções. */
+:root{--radius-sm:10px;--radius-md:14px;--radius-lg:18px}
+body :is(.card,.panel,.section,.side,.summary,.box,.calendarbox,.event,.process-card,.institution-card,.editorial-record,.editorial-article,.notice,.hero-side){border-radius:var(--radius-lg)}
+body :is(.btn,.tab,.topic,.month-controls button,.days button,.event-actions button,.catalog-arrow,.highlights-controls button){border-radius:12px}
+body :is(.tag,.pill,.status){border-radius:9px}
+
+/* O cabeçalho dos destaques integra a seção, não é uma faixa isolada. */
+body .highlights .heading{
+ background:transparent!important;
+ color:inherit;
+ border:0!important;
+ border-radius:0;
+ padding:0;
+ align-items:flex-end;
+ gap:20px;
+}
+body .highlights .heading h2{color:inherit}
+body .highlights .heading p{color:var(--muted)}
+body .highlights-controls{align-self:flex-end}
+body .highlights-controls button{border-radius:12px}
+
+/* Cartões do carrossel: fundos e textos devem formar uma peça contínua. */
+body .highlights-viewport{border-radius:18px}
+body .highlights .highlight-item{border-radius:18px;overflow:hidden}
+body .highlights .highlight-content{min-width:0}
+body .highlights .highlight-item img{border-radius:0;display:block}
+body .highlights .highlight-type{font-weight:800}
+body .highlights .highlights-dots button{border-radius:100px}
+body .highlights .highlights-dots button[aria-current="true"]{border-radius:100px}
+
+html[data-theme="dark"] body{
+ background:#0c1a26!important;
+}
+html[data-theme="dark"] body .intro{
+ background:linear-gradient(115deg,#0a2534 0%,#10414a 58%,#165a5a 100%)!important;
+}
+html[data-theme="dark"] body .highlights.page-section{
+ background:linear-gradient(180deg,#0d2734 0%,#102734 100%)!important;
+ margin:0!important;
+ border-top:1px solid #1b424b;
+ border-bottom:1px solid #1b424b;
+}
+html[data-theme="dark"] body .highlights .heading{
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+ color:#eff9f8!important;
+}
+html[data-theme="dark"] body .highlights .heading h2{color:#f4fbfc!important}
+html[data-theme="dark"] body .highlights .heading p{color:#b8d0d7!important}
+html[data-theme="dark"] body .highlights .highlight-item{
+ background:#172e3b!important;
+ border:1px solid #395766!important;
+ box-shadow:0 10px 24px #020c1640!important;
+ color:#eef7f8!important;
+}
+html[data-theme="dark"] body .highlights .highlight-content{
+ background:#172e3b!important;
+ color:#eff8f8!important;
+}
+html[data-theme="dark"] body .highlights .highlight-type{color:#83e6d4!important}
+html[data-theme="dark"] body .highlights .highlight-content h3{
+ color:#f2fbfc!important;
+ opacity:1!important;
+}
+html[data-theme="dark"] body .highlights .highlight-content p{
+ color:#c3d6dc!important;
+ opacity:1!important;
+}
+html[data-theme="dark"] body .highlights .highlight-content a{
+ color:#88e7d9!important;
+ opacity:1!important;
+}
+html[data-theme="dark"] body .highlights .highlights-controls button{
+ background:#21404e!important;
+ border:1px solid #66848e!important;
+ color:#f3fbfa!important;
+}
+html[data-theme="dark"] body .highlights .highlights-controls button:hover{
+ background:#326371!important;
+}
+html[data-theme="dark"] body .highlights .highlights-dots button{
+ background:#7d9b9f!important;
+ opacity:.85;
+}
+html[data-theme="dark"] body .highlights .highlights-dots button[aria-current="true"]{
+ background:#61e0ca!important;
+ opacity:1;
+}
+html[data-theme="dark"] body #publicacoes.page-section,
+html[data-theme="dark"] body #servicos.page-section{
+ background:#0f2330!important;
+ border-top:0!important;
+}
+html[data-theme="dark"] body #programa.page-section,
+html[data-theme="dark"] body #agenda.page-section{
+ background:#0c1c29!important;
+}
+html[data-theme="dark"] body :is(#publicacoes,#servicos,#programa,#agenda) .heading{
+ background:transparent!important;
+ border:0!important;
+ padding:0!important;
+}
+html[data-theme="dark"] body .hero-side{
+ background:#ffffff0d!important;
+ border:1px solid #ffffff40!important;
+ border-radius:20px!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a{
+ background:#102b3a!important;
+ color:#d2ecec!important;
+ border-radius:10px!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a:hover{background:#205062!important}
+html[data-theme="dark"] body :is(.card,.panel,.section,.side,.calendarbox,.summary,.box,.event,.process-card,.institution-card,.editorial-record,.editorial-article){
+ border-radius:18px!important;
+}
+html[data-theme="dark"] body :is(.btn,.tab,.topic,.month-controls button,.days button,.event-actions button,.catalog-arrow){
+ border-radius:12px!important;
+}
+html[data-theme="dark"] body :is(.tag,.pill,.status){
+ border-radius:9px!important;
+}
+@media(max-width:620px){
+ body .highlights .heading{align-items:flex-start;flex-direction:column}
+ body .highlights-controls{align-self:flex-end}
+}
