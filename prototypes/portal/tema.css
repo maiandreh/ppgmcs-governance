@@ -650,3 +650,14 @@ html[data-theme="dark"] body.contact-page #lookup-result{color:#c6e4e5!important
  html[data-theme="dark"] body.contact-page .layout{padding-top:26px!important}
  html[data-theme="dark"] body.contact-page > .hero{padding:28px 0!important}
 }
+
+/* Calendário: espaços antes do primeiro dia do mês não são datas. */
+body #agenda .days > span[aria-hidden="true"],
+html[data-theme="dark"] body #agenda .days > span[aria-hidden="true"]{
+  background:transparent!important;
+  background-image:none!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+  outline:none!important;
+  pointer-events:none;
+}
