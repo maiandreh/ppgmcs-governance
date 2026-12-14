@@ -172,3 +172,9 @@ assert.ok(publicationEngine.includes('grid-auto-rows:max-content') && publicatio
 assert.ok(editorial.includes('id="open-public-preview"') && editorial.includes('calendar-preview-link'), 'Editor deve mostrar a prévia do portal e oferecer acesso à agenda');
 assert.ok(html.includes('buildCalendarEvents') && html.includes('refreshCalendarData') && html.includes('initialCalendarMonth'), 'Agenda deve carregar eventos locais e abrir no mês relevante');
 assert.ok(publicationEngine.includes("ppgmcs:publications-changed") && publicationEngine.includes('function preview(record,target)'), 'Acervo deve disponibilizar prévia do portal e notificar atualizações');
+
+assert.ok(html.includes('data-agenda-action="share"') && html.includes('data-agenda-action="calendar"'), 'Agenda precisa de ações laterais para compartilhar e adicionar');
+assert.ok(html.includes('navigator.share') && html.includes('navigator.clipboard'), 'Compartilhamento deve oferecer compartilhamento nativo ou cópia do link');
+assert.ok(html.includes('BEGIN:VCALENDAR') && html.includes('DTSTART;VALUE=DATE:') && html.includes('END:VEVENT'), 'Agenda deve gerar convite iCalendar (.ics)');
+assert.ok(html.includes("url.searchParams.set('evento'") && html.includes("url.searchParams.set('titulo'"), 'Eventos oficiais de vitrine e registros locais devem oferecer links compartilháveis');
+assert.ok(html.includes('data-agenda-index') && html.includes('event-action-status'), 'Cada evento deve associar ações e feedback acessível');
