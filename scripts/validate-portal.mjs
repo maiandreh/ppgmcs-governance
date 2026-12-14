@@ -190,8 +190,8 @@ assert.ok(themeJS.includes("aria-pressed") && themeJS.includes("ppgmcs-theme-tog
 assert.ok(themeCSS.includes('html[data-theme="dark"]') && themeCSS.includes('data-tema-pagina="apresentacao"][data-theme="light"]'), 'Modo noturno deve cobrir o portal e o modo claro deve cobrir os slides');
 for(const page of ['index','atalhos','institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao','fale-conosco','geracoes','publicacao','publicacoes','sistema-editorial','coord-processo-seletivo','editor-geracao']){
   const file=readFileSync('prototypes/portal/'+page+'.html','utf8');
-  assert.ok(file.includes('href="./tema.css"') && file.includes('src="./tema.js"'), 'Tema compartilhado ausente em '+page);
-  assert.ok(file.indexOf('href="./tema.css"')<file.indexOf('</head>') && file.indexOf('src="./tema.js"')<file.indexOf('</head>'), 'Tema deve carregar antes da renderizacao em '+page);
+  assert.ok(file.includes('href="./tema.css?v=20261214-contraste03"') && file.includes('src="./tema.js?v=20261214-contraste03"'), 'Tema compartilhado ausente em '+page);
+  assert.ok(file.indexOf('href="./tema.css?v=20261214-contraste03"')<file.indexOf('</head>') && file.indexOf('src="./tema.js?v=20261214-contraste03"')<file.indexOf('</head>'), 'Tema deve carregar antes da renderizacao em '+page);
 }
 
 const themeRefinements=readFileSync('prototypes/portal/tema.css','utf8');
@@ -206,3 +206,5 @@ assert.ok(correctedTheme.includes('body #chips .chip') && correctedTheme.include
 assert.ok(correctedTheme.includes('body #chips .chip[aria-pressed="true"]') && correctedTheme.includes('color:#fff!important'), 'Filtro selecionado deve manter contraste forte');
 assert.ok(correctedTheme.includes('body :is(.catalog-arrow,.highlights-controls button)') && correctedTheme.includes('color:#f3fbfa!important'), 'Setas e controles precisam de contraste no modo noturno');
 assert.ok(correctedTheme.includes('body #documentos .heading') && correctedTheme.includes('background:transparent!important'), 'Faixa de regulamentos deve usar cabecalho transparente');
+
+assert.ok(html.includes('html[data-theme="dark"] #chips .chip') && html.includes('html[data-theme="dark"] .page-section .heading'), 'A home deve possuir um fallback CSS local para controles e titulos');
