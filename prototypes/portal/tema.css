@@ -509,3 +509,144 @@ html[data-theme="dark"] body #faq-list .faq-answer{
 }
 html[data-theme="dark"] body #faq-list .faq-answer p{color:#d5e8ee!important}
 html[data-theme="dark"] body #faq-list .faq-answer a{color:#8ce7d8!important}
+
+/* Fale Conosco: estilos de componentes exclusivos desta página.
+   Evitam que .brand e .hero herdados de outros layouts produzam texto claro sobre branco. */
+body.contact-page .brand{background:#fff;color:#173240}
+body.contact-page .hero{background:#edf5f3;color:#173240;border-radius:0;box-shadow:none}
+body.contact-page .hero h1{color:#173240}
+body.contact-page .hero p{color:#526875}
+body.contact-page .hero .crumb{color:#526875}
+body.contact-page .layout{padding-top:36px}
+body.contact-page .faq-item{border-radius:12px}
+body.contact-page .faq-item > summary{color:#173240}
+body.contact-page .faq-item > summary:hover{background:#eaf5f3}
+body.contact-page .panel{border-radius:18px}
+html[data-theme="dark"] body.contact-page header.brand{
+  background:#132b39!important;
+  color:#edf7f9!important;
+  border:0!important;
+  border-bottom:1px solid #355365!important;
+}
+html[data-theme="dark"] body.contact-page header.brand a,
+html[data-theme="dark"] body.contact-page header.brand strong{
+  color:#ecf7f8!important;
+}
+html[data-theme="dark"] body.contact-page header.brand small{
+  color:#b7cbd5!important;
+}
+html[data-theme="dark"] body.contact-page > .hero{
+  background:#142e3c!important;
+  background-color:#142e3c!important;
+  background-image:none!important;
+  border:0!important;
+  border-bottom:1px solid #395866!important;
+  border-radius:0!important;
+  color:#f3fafb!important;
+  padding:36px 0!important;
+  box-shadow:none!important;
+}
+html[data-theme="dark"] body.contact-page > .hero h1{
+  color:#f3fafb!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body.contact-page > .hero p{
+  color:#c6d9e0!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body.contact-page > .hero .crumb{
+  color:#b8cbd4!important;
+}
+html[data-theme="dark"] body.contact-page > .hero .crumb a{
+  color:#8ee4d7!important;
+}
+html[data-theme="dark"] body.contact-page .layout{
+  padding-top:36px!important;
+}
+html[data-theme="dark"] body.contact-page .panel{
+  background:#172b39!important;
+  color:#edf7f9!important;
+  border:1px solid #395666!important;
+  border-radius:18px!important;
+}
+html[data-theme="dark"] body.contact-page .panel h2,
+html[data-theme="dark"] body.contact-page .panel .field label,
+html[data-theme="dark"] body.contact-page .panel strong{
+  color:#edf7f9!important;
+}
+html[data-theme="dark"] body.contact-page .panel p,
+html[data-theme="dark"] body.contact-page .panel .help{
+  color:#bcd0d9!important;
+}
+html[data-theme="dark"] body.contact-page .field :is(input,select,textarea){
+  background:#0e2330!important;
+  color:#eaf6f7!important;
+  border:1px solid #587484!important;
+  border-radius:10px!important;
+}
+html[data-theme="dark"] body.contact-page .field :is(input,textarea)::placeholder{
+  color:#a4b9c3!important;
+}
+html[data-theme="dark"] body.contact-page .faq-item{
+  background:#1c3442!important;
+  border:1px solid #466474!important;
+  border-radius:12px!important;
+}
+html[data-theme="dark"] body.contact-page .faq-item > summary{
+  background:#1c3442!important;
+  color:#edf7f9!important;
+  -webkit-text-fill-color:#edf7f9!important;
+}
+html[data-theme="dark"] body.contact-page .faq-item > summary:hover{
+  background:#284958!important;
+}
+html[data-theme="dark"] body.contact-page .faq-answer,
+html[data-theme="dark"] body.contact-page .faq-answer p{
+  background:#162b39!important;
+  color:#d3e4e9!important;
+}
+html[data-theme="dark"] body.contact-page .faq-answer a,
+html[data-theme="dark"] body.contact-page .side a{
+  color:#90e5d8!important;
+}
+html[data-theme="dark"] body.contact-page .btn{
+  background:#127e75!important;
+  border:1px solid #40b9a8!important;
+  color:white!important;
+  border-radius:11px!important;
+}
+html[data-theme="dark"] body.contact-page .btn:hover{background:#159488!important}
+html[data-theme="dark"] body.contact-page .btn.secondary{
+  background:#223e4c!important;
+  border-color:#607e8b!important;
+  color:#ecf7f8!important;
+}
+html[data-theme="dark"] body.contact-page .btn.secondary:hover{background:#2c5261!important}
+html[data-theme="dark"] body.contact-page .notice{
+  background:#342c23!important;
+  border:1px solid #8a6b43!important;
+  color:#f5ddba!important;
+  border-radius:13px!important;
+}
+html[data-theme="dark"] body.contact-page .notice strong{color:#ffe8c4!important}
+html[data-theme="dark"] body.contact-page .notice a{color:#9ae9df!important}
+html[data-theme="dark"] body.contact-page .receipt{
+  background:#163b34!important;
+  border:1px solid #468f7e!important;
+  color:#e1faf0!important;
+  border-radius:12px!important;
+}
+html[data-theme="dark"] body.contact-page .receipt :is(p,strong){color:#e1faf0!important}
+html[data-theme="dark"] body.contact-page .receipt .status{
+  background:#205647!important;
+  color:#dcfaed!important;
+}
+html[data-theme="dark"] body.contact-page .side .line{
+  border-top:1px solid #395666!important;
+}
+html[data-theme="dark"] body.contact-page #lookup-result{color:#c6e4e5!important}
+@media(max-width:750px){
+ body.contact-page .layout,
+ html[data-theme="dark"] body.contact-page .layout{padding-top:26px!important}
+ html[data-theme="dark"] body.contact-page > .hero{padding:28px 0!important}
+}
