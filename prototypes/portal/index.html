@@ -201,19 +201,23 @@ function lookupCalendarLink(e){
  }else url.searchParams.set('evento',eventKey(e));
  url.hash='agenda';return url.toString();
 }
-function escapeCalendarText(x){return String(x||'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;')}
-function calendarFile(event){
- // Evento de dia inteiro: o portal não cadastra hora de término para os compromissos.
+function googleCalendarUrl(event){
+ // Sem horário de término confirmado, o compromisso é sugerido como evento de dia inteiro.
  const begin=event.day.replace(/-/g,'');
- const d=new Date(event.day+'T12:00:00');d.setDate(d.getDate()+1);
- const next=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('');
- const uid=encodeURIComponent(eventKey(event)).slice(0,130)+'@ppgmcs-demo';
- const details=[event.info,'Link: '+lookupCalendarLink(event),'Atividade do ambiente demonstrativo do PPGMCS; confirme dados oficiais.'].join(' | ');
- const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//PPGMCS//Agenda de demonstracao//PT-BR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),
- 'DTSTART;VALUE=DATE:'+begin,'DTEND;VALUE=DATE:'+next,'SUMMARY:'+escapeCalendarText(event.title),'DESCRIPTION:'+escapeCalendarText(details),'URL:'+lookupCalendarLink(event),'END:VEVENT','END:VCALENDAR'].join('\r\n');
- const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});
- const href=URL.createObjectURL(blob);const a=document.createElement('a');a.href=href;a.download='ppgmcs-agenda-'+event.day+'.ics';document.body.append(a);a.click();a.remove();window.setTimeout(()=>URL.revokeObjectURL(href),2500);
- $('event-action-status').textContent='Convite de calendário criado. Abra o arquivo .ics para adicionar ao aplicativo de agenda.';
+ const date=new Date(event.day+'T12:00:00');date.setDate(date.getDate()+1);
+ const end=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('');
+ const url=new URL('https://calendar.google.com/calendar/render');
+ url.searchParams.set('action','TEMPLATE');
+ url.searchParams.set('text',event.title);
+ url.searchParams.set('dates',begin+'/'+end);
+ url.searchParams.set('details',[event.info,'Publicação no portal: '+lookupCalendarLink(event),'Agenda demonstrativa do PPGMCS. Confirme informações e datas oficiais antes de participar.'].join('\n'));
+ return url.toString();
+}
+function openGoogleCalendar(event){
+ const url=googleCalendarUrl(event);
+ const opened=window.open(url,'_blank','noopener,noreferrer');
+ if(!opened){window.location.assign(url);return}
+ $('event-action-status').textContent='Google Agenda aberto com os dados do compromisso. Revise as informações e clique em Salvar.';
 }
 async function shareCalendarEvent(event){
  const url=lookupCalendarLink(event);
@@ -230,14 +234,14 @@ function renderEvents(){
  const requested=sharedParams.get('evento');
  $('eventList').innerHTML=events.length?events.map((e,i)=>{
   const selected=requested===eventKey(e)||e.shared;
-  return '<article class="event'+(selected?' event-selected':'')+'" data-agenda-index="'+i+'"><div class="event-layout"><div class="event-text"><span>'+new Date(e.day+'T12:00:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'short'})+' · '+escapeText(e.kind)+'</span><strong>'+escapeText(e.title)+'</strong><span>'+escapeText(e.info)+'</span>'+(e.publicationId?'<a href="./publicacao.html?id='+encodeURIComponent(e.publicationId)+'">Abrir publicação →</a>':'')+'</div><div class="event-actions"><button type="button" data-agenda-action="share" title="Compartilhar compromisso" aria-label="Compartilhar: '+escapeText(e.title)+'">'+agendaIconShare+'</button><button type="button" data-agenda-action="calendar" title="Adicionar à agenda (.ics)" aria-label="Adicionar à agenda: '+escapeText(e.title)+'">'+agendaIconCalendar+'</button></div></div></article>';
+  return '<article class="event'+(selected?' event-selected':'')+'" data-agenda-index="'+i+'"><div class="event-layout"><div class="event-text"><span>'+new Date(e.day+'T12:00:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'short'})+' · '+escapeText(e.kind)+'</span><strong>'+escapeText(e.title)+'</strong><span>'+escapeText(e.info)+'</span>'+(e.publicationId?'<a href="./publicacao.html?id='+encodeURIComponent(e.publicationId)+'">Abrir publicação →</a>':'')+'</div><div class="event-actions"><button type="button" data-agenda-action="share" title="Compartilhar compromisso" aria-label="Compartilhar: '+escapeText(e.title)+'">'+agendaIconShare+'</button><button type="button" data-agenda-action="calendar" title="Adicionar ao Google Agenda" aria-label="Adicionar à agenda: '+escapeText(e.title)+'">'+agendaIconCalendar+'</button></div></div></article>';
  }).join(''):'<p class="small">Nenhuma atividade cadastrada neste período. Use os controles para navegar.</p>';
  $('eventList')._visibleEvents=events;
 }
 $('eventList').addEventListener('click',e=>{
  const button=e.target.closest('button[data-agenda-action]');if(!button)return;
  const entry=button.closest('[data-agenda-index]');const item=$('eventList')._visibleEvents?.[Number(entry?.dataset.agendaIndex)];if(!item)return;
- if(button.dataset.agendaAction==='calendar')calendarFile(item);else void shareCalendarEvent(item);
+ if(button.dataset.agendaAction==='calendar')openGoogleCalendar(item);else void shareCalendarEvent(item);
 });
 $('days').addEventListener('click',e=>{const btn=e.target.closest('button[data-day]');if(!btn)return;selectedDate=selectedDate===btn.dataset.day?null:btn.dataset.day;renderCalendar()});
 $('prevMonth').onclick=()=>{monthDate=new Date(monthDate.getFullYear(),monthDate.getMonth()-1,1);selectedDate=null;renderCalendar()};
