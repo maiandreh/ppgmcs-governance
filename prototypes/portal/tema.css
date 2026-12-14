@@ -470,3 +470,42 @@ html[data-theme="dark"] body > section.heading + main.wrap{padding-top:40px!impo
  body > section.heading + main.wrap,
  html[data-theme="dark"] body > section.heading + main.wrap{padding-top:28px!important}
 }
+
+/* FAQ do Fale Conosco: contraste completo para perguntas abertas e fechadas. */
+html[data-theme="dark"] body #faq-list .faq-item {
+  background:#182f3d!important;
+  color:#edf7f9!important;
+  border:1px solid #466474!important;
+  border-radius:12px!important;
+  overflow:hidden;
+}
+html[data-theme="dark"] body #faq-list .faq-item > summary {
+  display:list-item;
+  background:#182f3d!important;
+  background-image:none!important;
+  color:#edf7f9!important;
+  -webkit-text-fill-color:#edf7f9!important;
+  border:0!important;
+  opacity:1!important;
+  border-radius:0!important;
+}
+html[data-theme="dark"] body #faq-list .faq-item > summary::after{
+  color:#70e0ca!important;
+  -webkit-text-fill-color:#70e0ca!important;
+}
+html[data-theme="dark"] body #faq-list .faq-item:hover > summary,
+html[data-theme="dark"] body #faq-list .faq-item > summary:focus-visible {
+  background:#254858!important;
+}
+html[data-theme="dark"] body #faq-list .faq-item[open] > summary{
+  background:#204452!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+html[data-theme="dark"] body #faq-list .faq-answer{
+  background:#172b39!important;
+  color:#d5e8ee!important;
+  border-top:1px solid #466474!important;
+}
+html[data-theme="dark"] body #faq-list .faq-answer p{color:#d5e8ee!important}
+html[data-theme="dark"] body #faq-list .faq-answer a{color:#8ce7d8!important}
