@@ -55,6 +55,8 @@ jobs:
           cp prototypes/portal/atalhos.html _site/atalhos.html
           cp prototypes/portal/publicacao.html _site/publicacao.html
           cp prototypes/portal/publicacoes-vitrine.js _site/publicacoes-vitrine.js
+          cp prototypes/portal/tema.js _site/tema.js
+          cp prototypes/portal/tema.css _site/tema.css
           cp prototypes/portal/fale-conosco.html _site/fale-conosco.html
           for page in institucional ensino pesquisa ingresso vida-academica documentos comunicacao; do
             test -f "prototypes/portal/$page.html"
