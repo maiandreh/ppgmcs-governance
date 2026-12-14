@@ -199,3 +199,10 @@ assert.ok(themeRefinements.includes('body .highlights .heading{') && themeRefine
 assert.ok(themeRefinements.includes('.highlights .highlight-content h3') && themeRefinements.includes('.highlights .highlight-content p'), 'Titulo e descricao dos destaques precisam de contraste no tema noturno');
 assert.ok(themeRefinements.includes('.highlights .highlights-controls button') && themeRefinements.includes('.highlights .highlights-dots button'), 'Controles de destaque devem ser legiveis no tema noturno');
 assert.ok(themeRefinements.includes('#publicacoes.page-section') && themeRefinements.includes('#servicos.page-section'), 'Seções adjacentes precisam de fundos coerentes');
+
+const correctedTheme=readFileSync('prototypes/portal/tema.css','utf8');
+assert.ok(!correctedTheme.includes('body :is(.heading,.hero:not(.intro),.pale'), 'Cabeçalhos nao podem receber fundo retangular por seletor global');
+assert.ok(correctedTheme.includes('body #chips .chip') && correctedTheme.includes('body #subchips .chip'), 'Filtros precisam de estilos escuros especificos');
+assert.ok(correctedTheme.includes('body #chips .chip[aria-pressed="true"]') && correctedTheme.includes('color:#fff!important'), 'Filtro selecionado deve manter contraste forte');
+assert.ok(correctedTheme.includes('body :is(.catalog-arrow,.highlights-controls button)') && correctedTheme.includes('color:#f3fbfa!important'), 'Setas e controles precisam de contraste no modo noturno');
+assert.ok(correctedTheme.includes('body #documentos .heading') && correctedTheme.includes('background:transparent!important'), 'Faixa de regulamentos deve usar cabecalho transparente');
