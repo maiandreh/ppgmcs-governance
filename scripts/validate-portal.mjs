@@ -175,7 +175,10 @@ assert.ok(publicationEngine.includes("ppgmcs:publications-changed") && publicati
 
 assert.ok(html.includes('data-agenda-action="share"') && html.includes('data-agenda-action="calendar"'), 'Agenda precisa de ações laterais para compartilhar e adicionar');
 assert.ok(html.includes('navigator.share') && html.includes('navigator.clipboard'), 'Compartilhamento deve oferecer compartilhamento nativo ou cópia do link');
-assert.ok(html.includes('calendar.google.com/calendar/render') && html.includes("url.searchParams.set('action','TEMPLATE')") && html.includes('openGoogleCalendar(item)'), 'Adicionar à agenda deve abrir formulário de evento preenchido no Google Agenda');
+assert.ok(html.includes('cdn.jsdelivr.net/npm/add-to-calendar-button@3') && html.includes('window.atcb_action(config,button)'), 'Adicionar à agenda deve usar o seletor multicalendário');
+assert.ok(html.includes("if(appleDevice)return ['apple','google'") && html.includes("if(android)return ['google','ical'"), 'O seletor deve ordenar os serviços conforme o dispositivo');
+assert.ok(html.includes("listStyle:'modal'") && html.includes("language:'pt_BR'"), 'O seletor deve ter escolha acessível de calendário em português');
+assert.ok(html.includes('googleCalendarUrl(event)'), 'Deve existir fallback para Google Agenda quando o componente externo estiver indisponível');
 assert.ok(!html.includes('BEGIN:VCALENDAR') && !html.includes("a.download='ppgmcs-agenda-"), 'A agenda não deve baixar arquivos ICS');
 assert.ok(html.includes("url.searchParams.set('evento'") && html.includes("url.searchParams.set('titulo'"), 'Eventos oficiais de vitrine e registros locais devem oferecer links compartilháveis');
 assert.ok(html.includes('data-agenda-index') && html.includes('event-action-status'), 'Cada evento deve associar ações e feedback acessível');
