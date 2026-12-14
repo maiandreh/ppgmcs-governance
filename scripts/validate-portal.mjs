@@ -182,3 +182,14 @@ assert.ok(html.includes('googleCalendarUrl(event)'), 'Deve existir fallback para
 assert.ok(!html.includes('BEGIN:VCALENDAR') && !html.includes("a.download='ppgmcs-agenda-"), 'A agenda não deve baixar arquivos ICS');
 assert.ok(html.includes("url.searchParams.set('evento'") && html.includes("url.searchParams.set('titulo'"), 'Eventos oficiais de vitrine e registros locais devem oferecer links compartilháveis');
 assert.ok(html.includes('data-agenda-index') && html.includes('event-action-status'), 'Cada evento deve associar ações e feedback acessível');
+
+const themeJS=readFileSync('prototypes/portal/tema.js','utf8');
+const themeCSS=readFileSync('prototypes/portal/tema.css','utf8');
+assert.ok(themeJS.includes("prefers-color-scheme: dark") && themeJS.includes("localStorage.setItem(KEY,value)") && themeJS.includes("window.addEventListener('storage'"), 'Tema deve seguir o dispositivo, salvar a escolha e sincronizar paginas');
+assert.ok(themeJS.includes("aria-pressed") && themeJS.includes("ppgmcs-theme-toggle"), 'Controle de tema deve ser acessivel');
+assert.ok(themeCSS.includes('html[data-theme="dark"]') && themeCSS.includes('data-tema-pagina="apresentacao"][data-theme="light"]'), 'Modo noturno deve cobrir o portal e o modo claro deve cobrir os slides');
+for(const page of ['index','atalhos','institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao','fale-conosco','geracoes','publicacao','publicacoes','sistema-editorial','coord-processo-seletivo','editor-geracao']){
+  const file=readFileSync('prototypes/portal/'+page+'.html','utf8');
+  assert.ok(file.includes('href="./tema.css"') && file.includes('src="./tema.js"'), 'Tema compartilhado ausente em '+page);
+  assert.ok(file.indexOf('href="./tema.css"')<file.indexOf('</head>') && file.indexOf('src="./tema.js"')<file.indexOf('</head>'), 'Tema deve carregar antes da renderizacao em '+page);
+}
