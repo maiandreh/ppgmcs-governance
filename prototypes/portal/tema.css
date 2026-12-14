@@ -19,7 +19,7 @@ html[data-theme="dark"] body{background:#0c1824!important;color:#e8f2f3!importan
 html[data-theme="dark"] body a:not(.btn):not(.link):not(.tag):not(.brand):not(.link-btn):not(.nav a){color:#8be4d5}
 html[data-theme="dark"] body :is(.header,.brandrow,.brand,.card,.section,.side,.panel,.tile,.box,.summary,.subpanel,.academic-table-wrap,.calendarbox,.event,.kpi,.doc,.process-card,.institution-card,.institution-card,.stage,.metric,.category,.item,.result,.receipt,.template,.preview,.content-card,.intro-card,.institution-links,.field-card,.live-preview-card,.highlight-item,.faq details,.req,.reference,.rule-row,.academic-table td,.academic-table th){border-color:#314a56}
 html[data-theme="dark"] body :is(.header,.brandrow,.card,.section,.side,.panel,.tile,.box,.summary,.subpanel,.calendarbox,.event,.kpi,.doc,.process-card,.institution-card,.stage,.metric,.category,.item,.result,.receipt,.template,.institution-links,.field-card,.faq details,.req){background:#172938!important;color:#e8f2f3!important}
-html[data-theme="dark"] body :is(.heading,.hero:not(.intro),.pale,.institutional-intro,.academic-examples,.calendar,.notice-area,.section-pale,.content-pale){background-color:#102532!important}
+html[data-theme="dark"] body :is(.hero:not(.intro),.pale,.institutional-intro,.academic-examples,.calendar,.notice-area,.section-pale,.content-pale){background-color:#102532!important}
 html[data-theme="dark"] body :is(.heading,.hero:not(.intro)) :is(h1,h2,h3){color:#eff8f8}
 html[data-theme="dark"] body :is(.header,.brandrow,.brand) :is(a,strong,h1,h2){color:#e8f2f3}
 html[data-theme="dark"] body :is(.card,.section,.panel,.side,.box,.event,.summary,.tile,.doc,.process-card,.institution-card,.faq) :is(h1,h2,h3,h4,strong,b){color:#e8f2f3}
@@ -209,4 +209,106 @@ html[data-theme="dark"] body :is(.tag,.pill,.status){
 @media(max-width:620px){
  body .highlights .heading{align-items:flex-start;flex-direction:column}
  body .highlights-controls{align-self:flex-end}
+}
+
+
+/* Correção estrutural: cabeçalhos de seção não são cartões.
+   A regra antiga .heading aplicava uma faixa retangular a qualquer título. */
+html[data-theme="dark"] body .page-section > .wrap > .heading,
+html[data-theme="dark"] body .page-section .heading,
+html[data-theme="dark"] body section.page-section .heading{
+  background:transparent!important;
+  background-color:transparent!important;
+  background-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  color:#f0f8f8!important;
+  padding:0!important;
+}
+html[data-theme="dark"] body .page-section .heading :is(h1,h2,h3){
+  color:#f4fbfc!important;
+}
+html[data-theme="dark"] body .page-section .heading p{color:#b5cad2!important}
+html[data-theme="dark"] body #documentos.page-section{
+  background:#102532!important;
+}
+html[data-theme="dark"] body #documentos .heading{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  border-radius:0!important;
+}
+html[data-theme="dark"] body #documentos .heading .btn.primary{
+  color:white!important;
+  background:#127e74!important;
+  border-color:#35b7a7!important;
+}
+/* Os filtros do catálogo usavam background branco e --navy, que no modo
+   noturno passa a ser claro: isso tornava o texto quase invisível. */
+html[data-theme="dark"] body #chips .chip,
+html[data-theme="dark"] body #subchips .chip{
+  background:#1a3543!important;
+  border:1px solid #52717d!important;
+  color:#e5f4f5!important;
+  border-radius:999px!important;
+  opacity:1!important;
+  box-shadow:none!important;
+}
+html[data-theme="dark"] body #chips .chip:hover,
+html[data-theme="dark"] body #subchips .chip:hover{
+  background:#294b56!important;
+  border-color:#7da7a6!important;
+}
+html[data-theme="dark"] body #chips .chip[aria-pressed="true"],
+html[data-theme="dark"] body #subchips .chip[aria-pressed="true"]{
+  background:#137e75!important;
+  border-color:#52cbb9!important;
+  color:#fff!important;
+  box-shadow:0 0 0 1px #52cbb955!important;
+}
+html[data-theme="dark"] body :is(.catalog-arrow,.highlights-controls button){
+  background:#203f4d!important;
+  border:1px solid #668a95!important;
+  color:#f3fbfa!important;
+  border-radius:12px!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body :is(.catalog-arrow,.highlights-controls button):hover{
+  background:#305966!important;
+}
+html[data-theme="dark"] body :is(.catalog-arrow,.highlights-controls button):disabled{
+  opacity:.5!important;
+}
+html[data-theme="dark"] body #servicos .catalog-actions .btn{
+  background:#203f4d!important;
+  color:#e9f7f8!important;
+  border-color:#668a95!important;
+}
+html[data-theme="dark"] body #servicos .catalog-actions .btn:hover{
+  background:#305966!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a{
+  color:#e5f7f5!important;
+  background:#123140!important;
+  border:1px solid #3e6370!important;
+  border-radius:10px!important;
+  padding:10px 12px!important;
+  margin:3px 0!important;
+}
+html[data-theme="dark"] body .hero-side .institution-links a:hover{
+  background:#235263!important;
+  border-color:#70a5a9!important;
+}
+/* Nas páginas de área, o cabeçalho é uma faixa de largura total,
+   enquanto os cartões seguintes precisam de um pequeno respiro. */
+html[data-theme="dark"] body > .heading,
+html[data-theme="dark"] body header + .heading,
+html[data-theme="dark"] body nav + .heading{
+  border-radius:0!important;
+}
+html[data-theme="dark"] body .heading + main,
+html[data-theme="dark"] body .heading + .wrap{
+  border-top:0!important;
 }
