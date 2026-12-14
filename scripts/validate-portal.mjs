@@ -40,7 +40,7 @@ assert.ok(!editorial.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A subpágina
 assert.ok(editorial.includes('const examples='), 'A subpágina deve oferecer exemplos completos para os templates');
 assert.ok(editorial.includes('fillExample(t)'), 'O template deve carregar seu exemplo automaticamente');
 assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação deve ser explicitamente fictícia');
-assert.ok(editorial.includes('Nenhum conteúdo aprovado nesta sessão.'), 'A subpágina não deve afirmar publicação real');
+assert.ok(editorial.includes('A prévia não publica o conteúdo.') && editorial.includes('PPGMCS_DemoPublicacoes.preview(draft'), 'A prévia deve mostrar como a publicação ficará no portal, sem registrar publicação real');
 
 const presentation = readFileSync('prototypes/portal/sistema-editorial.html','utf8');
 assert.ok(!html.includes('href="./sistema-editorial.html"'), 'A apresentação técnica fica na central de demonstrações, não no portal acadêmico');
@@ -167,3 +167,8 @@ for (const area of ['institucional','ensino','pesquisa','ingresso','vida-academi
  const page=readFileSync('prototypes/portal/'+area+'.html','utf8');
  assert.ok(!page.includes('Ambiente demonstrativo: nomes') && !page.includes('Os registros abaixo são exemplos'), 'Área institucional ainda mostra linguagem de protótipo: '+area);
 }
+
+assert.ok(publicationEngine.includes('grid-auto-rows:max-content') && publicationEngine.includes('height:158px'), 'Os cartões do acervo devem ter dimensões compactas e altura controlada');
+assert.ok(editorial.includes('id="open-public-preview"') && editorial.includes('calendar-preview-link'), 'Editor deve mostrar a prévia do portal e oferecer acesso à agenda');
+assert.ok(html.includes('buildCalendarEvents') && html.includes('refreshCalendarData') && html.includes('initialCalendarMonth'), 'Agenda deve carregar eventos locais e abrir no mês relevante');
+assert.ok(publicationEngine.includes("ppgmcs:publications-changed") && publicationEngine.includes('function preview(record,target)'), 'Acervo deve disponibilizar prévia do portal e notificar atualizações');
