@@ -190,8 +190,11 @@ assert.ok(themeJS.includes("aria-pressed") && themeJS.includes("ppgmcs-theme-tog
 assert.ok(themeCSS.includes('html[data-theme="dark"]') && themeCSS.includes('data-tema-pagina="apresentacao"][data-theme="light"]'), 'Modo noturno deve cobrir o portal e o modo claro deve cobrir os slides');
 for(const page of ['index','atalhos','institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao','fale-conosco','geracoes','publicacao','publicacoes','sistema-editorial','coord-processo-seletivo','editor-geracao']){
   const file=readFileSync('prototypes/portal/'+page+'.html','utf8');
-  assert.ok(file.includes('href="./tema.css?v=20261214-contraste03"') && file.includes('src="./tema.js?v=20261214-contraste03"'), 'Tema compartilhado ausente em '+page);
-  assert.ok(file.indexOf('href="./tema.css?v=20261214-contraste03"')<file.indexOf('</head>') && file.indexOf('src="./tema.js?v=20261214-contraste03"')<file.indexOf('</head>'), 'Tema deve carregar antes da renderizacao em '+page);
+  const cssRef=file.match(/<link\\b[^>]*\\bhref=["']\\.\\/tema\\.css(?:\\?[^"']*)?["'][^>]*>/i);
+  const jsRef=file.match(/<script\\b[^>]*\\bsrc=["']\\.\\/tema\\.js(?:\\?[^"']*)?["'][^>]*>/i);
+  assert.ok(cssRef && jsRef, 'Tema compartilhado ausente em '+page);
+  const headEnd=file.indexOf('</head>');
+  assert.ok(headEnd>=0 && cssRef.index<headEnd && jsRef.index<headEnd, 'Tema deve carregar antes da renderizacao em '+page);
 }
 
 const themeRefinements=readFileSync('prototypes/portal/tema.css','utf8');
