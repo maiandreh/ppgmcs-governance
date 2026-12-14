@@ -209,7 +209,7 @@ function calendarFile(event){
  const next=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('');
  const uid=encodeURIComponent(eventKey(event)).slice(0,130)+'@ppgmcs-demo';
  const details=[event.info,'Link: '+lookupCalendarLink(event),'Atividade do ambiente demonstrativo do PPGMCS; confirme dados oficiais.'].join(' | ');
- const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//PPGMCS//Agenda de demonstracao//PT-BR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\\.\\d{3}/,''),
+ const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//PPGMCS//Agenda de demonstracao//PT-BR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),
  'DTSTART;VALUE=DATE:'+begin,'DTEND;VALUE=DATE:'+next,'SUMMARY:'+escapeCalendarText(event.title),'DESCRIPTION:'+escapeCalendarText(details),'URL:'+lookupCalendarLink(event),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});
  const href=URL.createObjectURL(blob);const a=document.createElement('a');a.href=href;a.download='ppgmcs-agenda-'+event.day+'.ics';document.body.append(a);a.click();a.remove();window.setTimeout(()=>URL.revokeObjectURL(href),2500);
