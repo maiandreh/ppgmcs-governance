@@ -387,3 +387,17 @@ html[data-theme="dark"] body .hero-side .institution-links a:last-child{
   border-bottom-color:#456875!important;
 }
 html[data-theme="dark"] body .hero-side .institution-links a:hover{background:#245365!important}
+
+/* O grupo de links não é um cartão: remover a placa retangular herdada. */
+body .hero-side .institution-links,
+html[data-theme="dark"] body .hero-side .institution-links {
+  background:transparent!important;
+  background-color:transparent!important;
+  background-image:none!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  outline:0!important;
+  padding:0!important;
+  overflow:visible!important;
+}
