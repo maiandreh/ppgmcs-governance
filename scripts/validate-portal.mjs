@@ -193,3 +193,9 @@ for(const page of ['index','atalhos','institucional','ensino','pesquisa','ingres
   assert.ok(file.includes('href="./tema.css"') && file.includes('src="./tema.js"'), 'Tema compartilhado ausente em '+page);
   assert.ok(file.indexOf('href="./tema.css"')<file.indexOf('</head>') && file.indexOf('src="./tema.js"')<file.indexOf('</head>'), 'Tema deve carregar antes da renderizacao em '+page);
 }
+
+const themeRefinements=readFileSync('prototypes/portal/tema.css','utf8');
+assert.ok(themeRefinements.includes('body .highlights .heading{') && themeRefinements.includes('background:transparent!important'), 'Carrossel nao deve ter cabecalho escuro isolado');
+assert.ok(themeRefinements.includes('.highlights .highlight-content h3') && themeRefinements.includes('.highlights .highlight-content p'), 'Titulo e descricao dos destaques precisam de contraste no tema noturno');
+assert.ok(themeRefinements.includes('.highlights .highlights-controls button') && themeRefinements.includes('.highlights .highlights-dots button'), 'Controles de destaque devem ser legiveis no tema noturno');
+assert.ok(themeRefinements.includes('#publicacoes.page-section') && themeRefinements.includes('#servicos.page-section'), 'Seções adjacentes precisam de fundos coerentes');
