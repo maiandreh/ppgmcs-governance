@@ -312,3 +312,39 @@ html[data-theme="dark"] body .heading + main,
 html[data-theme="dark"] body .heading + .wrap{
   border-top:0!important;
 }
+
+/* Contraste definitivo dos filtros do catálogo — aplicado depois das regras genéricas. */
+html[data-theme="dark"] body #servicos #chips button.chip,
+html[data-theme="dark"] body #servicos #subchips button.chip,
+html[data-theme="dark"] body #chips button.chip,
+html[data-theme="dark"] body #subchips button.chip {
+  appearance:none!important;
+  -webkit-appearance:none!important;
+  background:#203c49!important;
+  background-image:none!important;
+  color:#f0f8fa!important;
+  -webkit-text-fill-color:#f0f8fa!important;
+  border:1px solid #668b98!important;
+  opacity:1!important;
+  box-shadow:none!important;
+  text-shadow:none!important;
+}
+html[data-theme="dark"] body #servicos #chips button.chip:hover,
+html[data-theme="dark"] body #servicos #subchips button.chip:hover,
+html[data-theme="dark"] body #chips button.chip:hover,
+html[data-theme="dark"] body #subchips button.chip:hover{
+  background:#315564!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+html[data-theme="dark"] body #servicos #chips button.chip[aria-pressed="true"],
+html[data-theme="dark"] body #servicos #subchips button.chip[aria-pressed="true"],
+html[data-theme="dark"] body #chips button.chip[aria-pressed="true"],
+html[data-theme="dark"] body #subchips button.chip[aria-pressed="true"] {
+  background:#117e75!important;
+  background-image:none!important;
+  border-color:#79dac7!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  box-shadow:inset 0 0 0 1px #79dac733!important;
+}
