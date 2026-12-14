@@ -66,9 +66,15 @@ jobs:
           cp prototypes/portal/assets/*.svg _site/assets/
           # Torna cada deploy imune ao cache de folhas/JS antigos dos navegadores.
           # O SHA do commit identifica inequivocamente a revisao atual.
-          for page in _site/*.html; do
-            sed -i -E "s@(tema\\.(css|js))\\?v=[^\\\"]+@\\1?v=${GITHUB_SHA}@g" "$page"
-          done
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          sha = os.environ['GITHUB_SHA']
+          for page in Path('_site').glob('*.html'):
+              html = page.read_text(encoding='utf-8')
+              html = re.sub(r'(tema\\.(?:css|js))\\?v=[^"]+', lambda m: m.group(1) + '?v=' + sha, html)
+              page.write_text(html, encoding='utf-8')
+          PY
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
