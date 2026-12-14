@@ -434,3 +434,39 @@ html[data-theme="dark"] body > section.heading + main.wrap{
   html[data-theme="dark"] body > nav.nav + section.heading{padding:28px 0 30px!important}
   html[data-theme="dark"] body > section.heading + main.wrap{padding-top:28px!important}
 }
+
+/* Cabeçalho autônomo das páginas internas (não confundir com .page-section .heading). */
+body > section.heading{
+  display:block;
+  background:#edf4f2;
+  color:#173240;
+  border-bottom:1px solid #d4e3e4;
+  border-radius:0;
+}
+body > section.heading h1{color:#173240}
+body > section.heading p{color:#526875}
+body > section.heading + main.wrap{padding-top:40px}
+html[data-theme="dark"] body > section.heading{
+  display:block!important;
+  background:#142e3c!important;
+  background-color:#142e3c!important;
+  background-image:none!important;
+  color:#f2f9fa!important;
+  border:0!important;
+  border-bottom:1px solid #385464!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+html[data-theme="dark"] body > section.heading h1{
+  color:#f2f9fa!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body > section.heading p{color:#c2d5dd!important;opacity:1!important}
+html[data-theme="dark"] body > section.heading .breadcrumb{color:#b1c7d0!important}
+html[data-theme="dark"] body > section.heading .breadcrumb a{color:#8ce4d9!important}
+html[data-theme="dark"] body > section.heading + main.wrap{padding-top:40px!important}
+@media(max-width:730px){
+ body > section.heading + main.wrap,
+ html[data-theme="dark"] body > section.heading + main.wrap{padding-top:28px!important}
+}
