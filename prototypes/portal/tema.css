@@ -401,3 +401,36 @@ html[data-theme="dark"] body .hero-side .institution-links {
   padding:0!important;
   overflow:visible!important;
 }
+
+/* Cabeçalho das páginas internas: faixa escura legível e separação do conteúdo. */
+html[data-theme="dark"] body > nav.nav + section.heading{
+  background:#142e3c!important;
+  background-color:#142e3c!important;
+  background-image:none!important;
+  border-top:0!important;
+  border-bottom:1px solid #385464!important;
+  border-radius:0!important;
+  padding:34px 0 36px!important;
+  box-shadow:none!important;
+}
+html[data-theme="dark"] body > nav.nav + section.heading :is(h1,h2){
+  color:#f2f9fa!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body > nav.nav + section.heading p{
+  color:#c2d5dd!important;
+  opacity:1!important;
+}
+html[data-theme="dark"] body > nav.nav + section.heading .breadcrumb{
+  color:#a9c3ce!important;
+}
+html[data-theme="dark"] body > nav.nav + section.heading .breadcrumb a{
+  color:#80dfd1!important;
+}
+html[data-theme="dark"] body > section.heading + main.wrap{
+  padding-top:38px!important;
+}
+@media(max-width:730px){
+  html[data-theme="dark"] body > nav.nav + section.heading{padding:28px 0 30px!important}
+  html[data-theme="dark"] body > section.heading + main.wrap{padding-top:28px!important}
+}
