@@ -15,8 +15,64 @@
 .sequence{display:flex;flex-wrap:wrap;align-items:center;gap:11px}.sequence .tile{flex:1 1 190px}.sequence .arrow{font-size:26px;color:var(--teal)}.metric{display:flex;align-items:baseline;gap:9px}.metric .number{font-size:44px}.diagram-caption{color:var(--muted);font-size:12px;margin:0}.step{display:flex;gap:18px;align-items:flex-start;border-bottom:1px solid var(--line);padding:15px 0}.step:last-child{border:0}.step small{color:var(--muted)}.step .n{width:37px;height:37px;display:grid;place-items:center;border:1px solid #47827d;border-radius:10px;background:#18443f;color:#b2f4de;font-weight:800;flex:0 0 auto}.link-btn{display:inline-flex;align-items:center;background:var(--teal);color:#042c2b;text-decoration:none;font-weight:850;border-radius:11px;padding:14px 20px;width:max-content}.link-btn.secondary{background:transparent;border:1px solid #608294;color:#d9f7f3}.speaker{display:none;border:1px dashed #688b8d;background:#0b2736;border-radius:12px;padding:14px 19px;font-size:14px;color:#c2e8df}.speaker strong{color:#82ddc9}.speaker.visible{display:block}
 .footer-hint{font-size:12px;color:var(--muted);text-align:center}
 @media(max-width:850px){.slide{min-height:calc(100dvh - 67px);align-content:start;padding-top:35px}.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.flow-diagram svg{min-width:980px}.controls .keyboard-hint{display:none}}@media(max-width:540px){.grid2,.grid3,.grid4{grid-template-columns:1fr}.sequence .arrow{display:none}.controls{padding:9px 12px}.controls button{padding:8px 9px}.slide{padding:24px 18px 35px}}@media print{html,body{height:auto;background:white;color:#152b39;print-color-adjust:exact;-webkit-print-color-adjust:exact}.deck{display:block}.slide{display:grid!important;break-after:page;page-break-after:always;min-height:96vh;max-height:none;width:100%;padding:34px;animation:none}.controls,.progress{display:none}.tile{background:#eaf1f3;color:#152b39}.tile p,.sub,.lead{color:#3b5965}.speaker{display:none!important}.flow-diagram{overflow:visible}.flow-diagram svg{min-width:0}.eyebrow{color:#007f78}h1,h2,h3{color:#152b39}}
+
+/* Exibição adaptativa: o slide ocupa a janela disponível sem zoom manual do navegador. */
+@media screen{
+  html,body{height:100%;overflow:hidden}
+  .deck{height:100dvh;min-height:0;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+  .slide{height:100%;min-height:0!important;max-width:none;padding:0!important;overflow:hidden;place-items:center;align-content:center}
+  .slide.active{display:grid}
+  .slide-inner{display:grid;align-content:center;gap:clamp(10px,1.5vh,22px);width:100%;max-width:1440px;padding:clamp(14px,2.8vh,36px) clamp(18px,4.4vw,72px);transform-origin:center center;min-width:0}
+  .slide-inner > *{min-width:0}
+  .slide h1{font-size:clamp(34px,4.6vw,66px)}
+  .slide h2{font-size:clamp(28px,3.5vw,48px)}
+  .slide h3{font-size:clamp(17px,1.5vw,22px)}
+  .slide .lead{font-size:clamp(17px,1.8vw,25px)}
+  .slide .tile{padding:clamp(12px,1.45vw,21px)}
+  .slide .list-item{padding:12px 16px}
+  .slide .list{gap:8px}
+  .slide .number{font-size:clamp(27px,3vw,46px)}
+  .slide .principle{font-size:clamp(17px,1.7vw,23px);padding:13px 18px}
+  .slide .callout{padding:11px 15px}
+  .slide .step{padding:10px 0}
+  .slide .speaker{padding:10px 14px}
+  .slide .sequence .tile{flex-basis:170px}
+  .controls{position:relative;z-index:4;min-height:58px;padding:8px clamp(12px,2.5vw,32px);flex-wrap:wrap}
+  .controls button{padding:7px 11px}
+  .progress{position:fixed;bottom:var(--presentation-controls-height,58px);z-index:5}
+  .flow-diagram{min-width:0}
+  .flow-diagram svg{min-width:0;width:100%;max-height:44vh}
+}
+@media screen and (max-width:850px){
+  .slide{align-content:center}
+  .slide-inner{padding:14px 20px;gap:12px}
+  .slide .grid3,.slide .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .slide .grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls .keyboard-hint{display:none}
+}
+@media screen and (max-width:600px){
+  .slide-inner{padding:12px 14px}
+  .slide .grid2,.slide .grid3,.slide .grid4{grid-template-columns:1fr}
+  .controls{gap:7px}
+  .controls-left,.controls-right{gap:5px}
+  .controls button{padding:7px 8px;font-size:12px}
+}
+@media screen and (max-height:720px){
+  .slide-inner{gap:9px;padding-top:12px;padding-bottom:12px}
+  .slide h1{font-size:clamp(30px,4vw,56px)}
+  .slide h2{font-size:clamp(25px,3vw,43px)}
+  .slide .tile{padding:12px 15px}
+  .slide .speaker{font-size:12px}
+  .slide .deck-kicker,.slide .pill{padding:4px 8px}
+}
+@media print{
+  html,body{overflow:visible!important}
+  .slide-inner{display:grid;gap:16px;width:100%;transform:none!important;padding:0!important}
+  .slide{overflow:visible!important;height:auto!important}
+}
+
 </style>
-<link rel="stylesheet" href="./tema.css?v=20261214-contraste03">
+<link rel="stylesheet" href="./tema.css?v=20261214-slides-fit12">
 <script src="./tema.js?v=20261214-contraste03"></script>
 </head>
 <body>
@@ -179,6 +235,33 @@
 const slides=Array.from(document.querySelectorAll('.slide'));
 const $=id=>document.getElementById(id);
 let index=0, notes=false;
+
+/* Cada slide é medido no viewport real; o conteúdo se adapta ao espaço disponível. */
+slides.forEach(slide=>{
+  const inner=document.createElement('div');
+  inner.className='slide-inner';
+  while(slide.firstChild)inner.appendChild(slide.firstChild);
+  slide.appendChild(inner);
+});
+const controls=document.querySelector('.controls');
+let fitRequest=0;
+function fitSlide(){
+  const slide=slides[index],inner=slide?.querySelector('.slide-inner');
+  if(!slide||!inner||matchMedia('print').matches)return;
+  document.documentElement.style.setProperty('--presentation-controls-height',controls.offsetHeight+'px');
+  inner.style.transform='none';
+  const availableHeight=Math.max(1,slide.clientHeight-8);
+  const availableWidth=Math.max(1,slide.clientWidth-8);
+  const contentHeight=inner.scrollHeight;
+  const contentWidth=inner.scrollWidth;
+  const scale=Math.min(1,availableHeight/contentHeight,availableWidth/contentWidth);
+  inner.style.transform='scale('+Math.max(0.4,scale).toFixed(4)+')';
+}
+function scheduleFit(){cancelAnimationFrame(fitRequest);fitRequest=requestAnimationFrame(fitSlide)}
+window.addEventListener('resize',scheduleFit,{passive:true});
+window.addEventListener('orientationchange',scheduleFit,{passive:true});
+if(document.fonts?.ready)document.fonts.ready.then(scheduleFit);
+
 function show(n){
  index=Math.min(slides.length-1,Math.max(0,n));
  slides.forEach((s,i)=>{s.classList.toggle('active',i===index);s.setAttribute('aria-hidden',String(i!==index));});
@@ -188,13 +271,15 @@ function show(n){
  document.title=slides[index].dataset.title+' · PPGMCS — Apresentação editorial';
  history.replaceState(null,'','#slide-'+(index+1));
  window.scrollTo({top:0,behavior:'instant'});
+ scheduleFit();
 }
-function setNotes(v){notes=v;document.querySelectorAll('.speaker').forEach(x=>x.classList.toggle('visible',notes));$('notes').setAttribute('aria-pressed',String(notes));}
+function setNotes(v){notes=v;document.querySelectorAll('.speaker').forEach(x=>x.classList.toggle('visible',notes));$('notes').setAttribute('aria-pressed',String(notes));scheduleFit();}
 $('prev').addEventListener('click',()=>show(index-1));$('next').addEventListener('click',()=>show(index+1));
 $('notes').addEventListener('click',()=>setNotes(!notes));
-$('full').addEventListener('click',()=>{if(!document.fullscreenElement){document.documentElement.requestFullscreen?.().catch(()=>{});}else document.exitFullscreen?.();});
+$('full').addEventListener('click',()=>{if(!document.fullscreenElement){document.documentElement.requestFullscreen?.().then(scheduleFit).catch(()=>{});}else document.exitFullscreen?.().then(scheduleFit);});
 $('print').addEventListener('click',()=>window.print());
 document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();show(index+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(index-1)}else if(e.key==='Home'){e.preventDefault();show(0)}else if(e.key==='End'){e.preventDefault();show(slides.length-1)}else if(e.key.toLowerCase()==='n'){setNotes(!notes)}else if(e.key.toLowerCase()==='f'){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.().catch(()=>{});else document.exitFullscreen?.()}else if(e.key.toLowerCase()==='p'){window.print()}});
+document.addEventListener('fullscreenchange',scheduleFit);
 const match=location.hash.match(/^#slide-(\d+)$/);
 show(match?Number(match[1])-1:0);
 </script>
