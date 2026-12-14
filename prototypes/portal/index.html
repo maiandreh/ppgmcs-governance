@@ -38,9 +38,13 @@ html[data-theme="dark"] .catalog-arrow,html[data-theme="dark"] .highlights-contr
 html[data-theme="dark"] .page-section .heading{background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important}
 html[data-theme="dark"] .page-section .heading h2{color:#f4fbfc!important}
 html[data-theme="dark"] #documentos .heading{background:transparent!important}
+
+/* Fallback local para o catálogo, inclusive se o CSS compartilhado estiver em cache. */
+html[data-theme="dark"] body #chips button.chip,html[data-theme="dark"] body #subchips button.chip{background:#203c49!important;color:#f0f8fa!important;-webkit-text-fill-color:#f0f8fa!important;border:1px solid #668b98!important;opacity:1!important}
+html[data-theme="dark"] body #chips button.chip[aria-pressed="true"],html[data-theme="dark"] body #subchips button.chip[aria-pressed="true"]{background:#117e75!important;color:white!important;-webkit-text-fill-color:white!important;border-color:#79dac7!important}
 </style>
-<link rel="stylesheet" href="./tema.css?v=20261214-contraste03">
-<script src="./tema.js?v=20261214-contraste03"></script>
+<link rel="stylesheet" href="./tema.css?v=20261214-contraste04">
+<script src="./tema.js?v=20261214-contraste04"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
