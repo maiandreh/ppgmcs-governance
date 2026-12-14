@@ -144,7 +144,7 @@ function renderReviewer(){$('review-actions').hidden=!record||record.status!=='e
 function resolve(status){if(!record||record.status!=='em_revisao')return;record.status=status;record.reviewComment=$('review-comment').value.trim();addEvent(({aprovado:'Publicação aprovada',rejeitado:'Publicação rejeitada',ajustes:'Ajustes solicitados'}[status])+' pela revisão simulada');if(record.companion&&record.notify)addEvent('Atualização ao acompanhante (simulada)');renderNotifications();renderReviewer();if(status==='aprovado'){
   try{
     record.localPublicationId=window.PPGMCS_DemoPublicacoes.publish(record);
-    if(['evento','qualificacao','defesa'].includes(record.type)&&/^\\d{4}-\\d{2}-\\d{2}$/.test(record.date)){
+    if(['evento','qualificacao','defesa'].includes(record.type)&&/^\d{4}-\d{2}-\d{2}$/.test(record.date)){
       sessionStorage.setItem('ppgmcs-calendar-focus',record.date.slice(0,7));
     }
     addEvent('Registro projetado nas páginas públicas desta simulação (somente neste navegador)');
