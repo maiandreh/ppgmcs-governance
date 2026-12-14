@@ -19,6 +19,7 @@ function publish(record){
  if(!next||!next.title||!next.description)throw Error('Conteúdo inválido para prévia local');
  const existing=saved().filter(r=>r.id!==next.id);
  localStorage.setItem(STORE,JSON.stringify([...existing,next].slice(-30)));
+ window.dispatchEvent(new CustomEvent('ppgmcs:publications-changed',{detail:{id:next.id,type:next.type,date:next.date}}));
  return next.id;
 }
 function dateLabel(d){if(!d||!/^\d{4}-\d{2}-\d{2}$/.test(d))return 'Data não informada';const [y,m,day]=d.split('-');return day+'/'+m+'/'+y}
@@ -35,23 +36,23 @@ function card(record){
 }
 const style=`
 .editorial-record-intro{font-size:13px;color:#526875;margin:8px 0 17px}
-.editorial-record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 26px}
-.editorial-record{display:flex;min-width:0;background:#fff;border:1px solid #dce5e7;border-radius:11px;overflow:hidden;text-decoration:none;color:#173240;box-shadow:0 4px 15px #14334208}
+.editorial-record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 26px;align-items:start;grid-auto-rows:max-content}
+.editorial-record{display:grid;grid-template-columns:158px minmax(0,1fr);align-self:start;align-items:start;height:auto;min-height:158px;min-width:0;background:#fff;border:1px solid #dce5e7;border-radius:11px;overflow:hidden;text-decoration:none;color:#173240;box-shadow:0 4px 15px #14334208}
 .editorial-record:hover{border-color:#7eb3ad;background:#fafdfc}
-.editorial-record-image{width:36%;max-width:170px;aspect-ratio:1;object-fit:cover;flex-shrink:0}
-.editorial-record-body{padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.editorial-record-image{display:block;width:158px;height:158px;object-fit:cover;align-self:start;min-width:0}
+.editorial-record-body{padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0;height:auto}
 .editorial-record-meta{color:#176e67;font-size:11px;font-weight:750}
-.editorial-record-title{font-size:14px;line-height:1.32}
+.editorial-record-title{font-size:15px;line-height:1.32}
 .editorial-record-description{font-size:12px;color:#526875;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .editorial-record-label{font-size:11px;color:#61747a;margin-top:auto}
 .editorial-record-note{background:#fff7e8;color:#805619;border:1px solid #ecd7b4;border-radius:8px;padding:11px 13px;margin:15px 0;font-size:12px}
 .editorial-record-count{font-size:12px;color:#526875}
 .editorial-article{background:#fff;border:1px solid #dce5e7;border-radius:12px;overflow:hidden;margin:16px 0 30px}
-.editorial-article img{width:100%;max-height:290px;object-fit:cover;display:block}
+.editorial-article img{width:100%;max-height:290px;object-fit:cover;display:block}.portal-preview-section{margin-bottom:22px}.portal-preview-section>h3{font-size:16px;margin-bottom:9px}.portal-preview-section>.editorial-record-grid{grid-template-columns:1fr;max-width:710px}.portal-preview-section .editorial-article{max-width:710px}
 .editorial-article-main{padding:26px}.editorial-article h1{font-size:clamp(24px,4vw,35px);line-height:1.2;margin:8px 0}
 .editorial-article p{color:#526875}.editorial-article-meta{font-size:12px;color:#17706a;font-weight:750}
 @media(max-width:840px){.editorial-record-grid{grid-template-columns:1fr}}
-@media(max-width:540px){.editorial-record-image{width:32%;max-width:126px}.editorial-record-description{display:none}.editorial-record-body{padding:11px}.editorial-article-main{padding:17px}}
+@media(max-width:540px){.editorial-record{grid-template-columns:104px minmax(0,1fr);min-height:112px}.editorial-record-image{width:104px;height:112px}.editorial-record-description{display:-webkit-box;-webkit-line-clamp:2}.editorial-record-body{padding:11px}.editorial-record-title{font-size:13px}.editorial-article-main{padding:17px}}
 `;
 const tag=document.createElement('style');tag.textContent=style;document.head.append(tag);
 function render(){
@@ -80,12 +81,29 @@ function render(){
   article.append(img,main);detail.append(article)
  }
 }
+function preview(record,target){
+ const item={...record,id:record.id||'previsualizacao',title:record.title||'Título da publicação',description:record.description||'Descrição da publicação',image:record.image||asset(record.type)};
+ const listing=node('section','portal-preview-section');
+ listing.append(node('h3','','Nas listagens do portal'));
+ const grid=node('div','editorial-record-grid');
+ grid.append(card(item));listing.append(grid);
+ const detail=node('section','portal-preview-section');
+ detail.append(node('h3','','Página individual da publicação'));
+ const article=node('article','editorial-article');
+ const cover=node('img');cover.src=item.image;cover.alt='Capa da publicação';cover.loading='lazy';
+ const inner=node('div','editorial-article-main');
+ inner.append(node('div','editorial-article-meta',(types[item.type]||item.type||'Publicação')+' · '+dateLabel(item.date)),
+ node('h1','',item.title),node('p','',item.description),node('p','',item.extra||''));
+ article.append(cover,inner);detail.append(article);
+ target.replaceChildren(listing,detail);
+}
 function calendarEntries(){
- return all().filter(p=>p.approvedLocally&&['evento','qualificacao','defesa'].includes(p.type)&&p.date).map(p=>({day:p.date,kind:types[p.type],title:p.title+' — simulação local',info:'Atividade aprovada na simulação, sem confirmação institucional'}));
+ return saved().filter(p=>['evento','qualificacao','defesa'].includes(p.type)&&p.date).map(p=>({day:p.date,kind:types[p.type],title:p.title,info:p.extra||'Atividade acadêmica',publicationId:p.id}));
 }
 function count(){return saved().length}
 function clear(){localStorage.removeItem(STORE)}
-window.PPGMCS_DemoPublicacoes={all,saved,publish,render,calendarEntries,count,clear,types};
+window.PPGMCS_DemoPublicacoes={all,saved,publish,render,preview,calendarEntries,count,clear,types};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
 window.addEventListener('storage',e=>{if(e.key===STORE)render()});
+window.addEventListener('ppgmcs:publications-changed',render);
 })();
