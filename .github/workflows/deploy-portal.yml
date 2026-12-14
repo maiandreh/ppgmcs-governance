@@ -64,6 +64,11 @@ jobs:
           done
           mkdir -p _site/assets
           cp prototypes/portal/assets/*.svg _site/assets/
+          # Torna cada deploy imune ao cache de folhas/JS antigos dos navegadores.
+          # O SHA do commit identifica inequivocamente a revisao atual.
+          for page in _site/*.html; do
+            sed -i -E "s@(tema\\.(css|js))\\?v=[^\\\"]+@\\1?v=${GITHUB_SHA}@g" "$page"
+          done
           printf '' > _site/.nojekyll
           echo "Conteúdo do artifact:"
           find _site -maxdepth 2 -type f -print
