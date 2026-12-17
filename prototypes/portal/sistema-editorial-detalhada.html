@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Apresentação de reunião — proposta de sistema editorial de publicações acadêmicas do PPGMCS, 16 de dezembro de 2026.">
+<title>PPGMCS — Proposta do sistema editorial | Apresentação</title>
+<style>
+:root{color-scheme:dark;--bg:#081c2c;--panel:#112f42;--panel2:#163d50;--white:#f1f8fa;--muted:#a6c1cd;--line:#3a6172;--teal:#36c2a5;--blue:#75adfa;--amber:#ffd083;--green:#83d89f;--red:#ffa19f;--purple:#ceb4fa}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:clamp(14px,1.4vw,17px);line-height:1.48}button,a{font:inherit}button{cursor:pointer}a{color:#a7e7e2}button:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.deck{min-height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto}.slide{display:none;min-height:calc(100dvh - 67px);padding:clamp(25px,4vw,63px) clamp(22px,6vw,100px) 38px;max-width:1540px;width:100%;margin:auto;align-content:center;gap:clamp(16px,2.2vw,28px)}.slide.active{display:grid;animation:appear .22s ease-out}@keyframes appear{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:clamp(12px,1vw,15px);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:800}.lead{font-size:clamp(20px,2.2vw,29px);color:var(--muted);max-width:850px;margin:0}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(42px,5.7vw,77px);letter-spacing:-.053em;line-height:1.06;margin-bottom:7px;max-width:1100px}h2{font-size:clamp(32px,4.2vw,58px);letter-spacing:-.046em;line-height:1.12;margin-bottom:3px}h3{font-size:clamp(18px,1.65vw,23px);margin-bottom:7px;line-height:1.22}p{margin-bottom:7px}.deck-kicker{display:inline-flex;border:1px solid #388579;color:#9fe2d4;border-radius:999px;padding:8px 13px;font-size:13px;width:max-content;font-weight:700}.sub{font-size:clamp(15px,1.35vw,18px);color:var(--muted);max-width:1050px}
+.grid2,.grid3,.grid4{display:grid;gap:clamp(12px,1.4vw,19px);align-items:stretch}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:clamp(17px,2vw,27px)}.tile p{color:var(--muted);font-size:.92em}.tile strong{color:#fff}.tile.blue{border-top:4px solid var(--blue)}.tile.teal{border-top:4px solid var(--teal)}.tile.amber{border-top:4px solid var(--amber)}.tile.green{border-top:4px solid var(--green)}.tile.red{border-top:4px solid var(--red)}.tile.purple{border-top:4px solid var(--purple)}.number{font-size:clamp(32px,4vw,56px);font-weight:850;line-height:1.1;letter-spacing:-.045em}.number.teal{color:var(--teal)}.number.blue{color:var(--blue)}.number.amber{color:var(--amber)}.number.purple{color:var(--purple)}.list{display:grid;gap:12px}.list-item{background:var(--panel);padding:17px 22px;border-radius:13px;border-left:4px solid var(--teal)}.list-item b{display:block}.list-item span{color:var(--muted);font-size:.92em}.principle{font-size:clamp(19px,2.1vw,26px);border-left:5px solid var(--teal);padding:18px 25px;background:#0e3342;border-radius:0 13px 13px 0}.callout{border:1px solid #ad8956;background:#3a3026;border-radius:12px;padding:15px 18px;color:#ffe5b8}.aside{font-size:13px;color:var(--muted)}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:11px clamp(17px,3.5vw,44px);background:#061725;border-top:1px solid #274657;min-height:67px}.controls button{border:1px solid #436477;border-radius:9px;background:#19384a;color:#ecfafb;padding:8px 13px;font-weight:750}.controls button:disabled{opacity:.32}.controls button:hover:not(:disabled){background:#295369}.controls-left,.controls-right{display:flex;gap:8px;align-items:center}.counter{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);font-weight:700}.progress{height:4px;position:absolute;bottom:67px;left:0;background:var(--teal);width:0;transition:width .18s ease}.topline{display:flex;align-items:center;justify-content:space-between;gap:18px}.smallcaps{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:800}.pill{display:inline-flex;border:1px solid #577a89;border-radius:999px;color:#d9eaed;padding:5px 10px;font-size:12px;font-weight:700}.pill.note{color:#ffe1a9;border-color:#8e6c3d}
+.flow-diagram{border:1px solid #456879;border-radius:17px;background:#f7fafb;padding:16px;overflow-x:auto}.flow-diagram svg{width:100%;min-width:980px;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,sans-serif}.flow-diagram .node{stroke-width:2}.flow-diagram .blue{fill:#e3effe;stroke:#3268ae}.flow-diagram .teal{fill:#def5ef;stroke:#078277}.flow-diagram .amber{fill:#fff0ce;stroke:#b47711}.flow-diagram .green{fill:#dff6e8;stroke:#2c8950}.flow-diagram .red{fill:#ffe7e7;stroke:#b84b46}.flow-diagram .violet{fill:#efe9ff;stroke:#7860ac}.flow-diagram .node-title{fill:#142c3a;font-size:15px;font-weight:800;text-anchor:middle}.flow-diagram .node-detail{fill:#3e5a65;font-size:12px;text-anchor:middle}.flow-diagram .connector{fill:none;stroke:#526a78;stroke-width:2.6;marker-end:url(#arrow)}.flow-diagram .connector.adjust{stroke:#ad7110;marker-end:url(#arrowAdjust)}.flow-diagram .connector.reject{stroke:#b84b46;marker-end:url(#arrowReject)}.flow-diagram .edge-label{font-size:12px;font-weight:850;fill:#455c69}.flow-diagram .edge-label.adjust{fill:#94600d}.flow-diagram .edge-label.reject{fill:#a23a38}.legend{display:flex;gap:10px 16px;flex-wrap:wrap}.legend b{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:750}.legend i{display:inline-block;width:13px;height:13px;border-radius:4px}.legend .blue i{background:var(--blue)}.legend .teal i{background:var(--teal)}.legend .amber i{background:var(--amber)}.legend .green i{background:var(--green)}.legend .red i{background:var(--red)}.legend .purple i{background:var(--purple)}
+.sequence{display:flex;flex-wrap:wrap;align-items:center;gap:11px}.sequence .tile{flex:1 1 190px}.sequence .arrow{font-size:26px;color:var(--teal)}.metric{display:flex;align-items:baseline;gap:9px}.metric .number{font-size:44px}.diagram-caption{color:var(--muted);font-size:12px;margin:0}.step{display:flex;gap:18px;align-items:flex-start;border-bottom:1px solid var(--line);padding:15px 0}.step:last-child{border:0}.step small{color:var(--muted)}.step .n{width:37px;height:37px;display:grid;place-items:center;border:1px solid #47827d;border-radius:10px;background:#18443f;color:#b2f4de;font-weight:800;flex:0 0 auto}.link-btn{display:inline-flex;align-items:center;background:var(--teal);color:#042c2b;text-decoration:none;font-weight:850;border-radius:11px;padding:14px 20px;width:max-content}.link-btn.secondary{background:transparent;border:1px solid #608294;color:#d9f7f3}.speaker{display:none;border:1px dashed #688b8d;background:#0b2736;border-radius:12px;padding:14px 19px;font-size:14px;color:#c2e8df}.speaker strong{color:#82ddc9}.speaker.visible{display:block}
+.footer-hint{font-size:12px;color:var(--muted);text-align:center}
+@media(max-width:850px){.slide{min-height:calc(100dvh - 67px);align-content:start;padding-top:35px}.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.flow-diagram svg{min-width:980px}.controls .keyboard-hint{display:none}}@media(max-width:540px){.grid2,.grid3,.grid4{grid-template-columns:1fr}.sequence .arrow{display:none}.controls{padding:9px 12px}.controls button{padding:8px 9px}.slide{padding:24px 18px 35px}}@media print{html,body{height:auto;background:white;color:#152b39;print-color-adjust:exact;-webkit-print-color-adjust:exact}.deck{display:block}.slide{display:grid!important;break-after:page;page-break-after:always;min-height:96vh;max-height:none;width:100%;padding:34px;animation:none}.controls,.progress{display:none}.tile{background:#eaf1f3;color:#152b39}.tile p,.sub,.lead{color:#3b5965}.speaker{display:none!important}.flow-diagram{overflow:visible}.flow-diagram svg{min-width:0}.eyebrow{color:#007f78}h1,h2,h3{color:#152b39}}
+
+/* Exibição adaptativa: o slide ocupa a janela disponível sem zoom manual do navegador. */
+@media screen{
+  html,body{height:100%;overflow:hidden}
+  .deck{height:100dvh;min-height:0;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+  .slide{height:100%;min-height:0!important;max-width:none;padding:0!important;overflow:hidden;place-items:center;align-content:center}
+  .slide.active{display:grid}
+  .slide-inner{display:grid;align-content:center;gap:clamp(10px,1.5vh,22px);width:100%;max-width:1440px;padding:clamp(14px,2.8vh,36px) clamp(18px,4.4vw,72px);transform-origin:center center;min-width:0}
+  .slide-inner > *{min-width:0}
+  .slide h1{font-size:clamp(34px,4.6vw,66px)}
+  .slide h2{font-size:clamp(28px,3.5vw,48px)}
+  .slide h3{font-size:clamp(17px,1.5vw,22px)}
+  .slide .lead{font-size:clamp(17px,1.8vw,25px)}
+  .slide .tile{padding:clamp(12px,1.45vw,21px)}
+  .slide .list-item{padding:12px 16px}
+  .slide .list{gap:8px}
+  .slide .number{font-size:clamp(27px,3vw,46px)}
+  .slide .principle{font-size:clamp(17px,1.7vw,23px);padding:13px 18px}
+  .slide .callout{padding:11px 15px}
+  .slide .step{padding:10px 0}
+  .slide .speaker{padding:10px 14px}
+  .slide .sequence .tile{flex-basis:170px}
+  .controls{position:relative;z-index:4;min-height:58px;padding:8px clamp(12px,2.5vw,32px);flex-wrap:wrap}
+  .controls button{padding:7px 11px}
+  .progress{position:fixed;bottom:var(--presentation-controls-height,58px);z-index:5}
+  .flow-diagram{min-width:0}
+  .flow-diagram svg{min-width:0;width:100%;max-height:44vh}
+}
+@media screen and (max-width:850px){
+  .slide{align-content:center}
+  .slide-inner{padding:14px 20px;gap:12px}
+  .slide .grid3,.slide .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .slide .grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls .keyboard-hint{display:none}
+}
+@media screen and (max-width:600px){
+  .slide-inner{padding:12px 14px}
+  .slide .grid2,.slide .grid3,.slide .grid4{grid-template-columns:1fr}
+  .controls{gap:7px}
+  .controls-left,.controls-right{gap:5px}
+  .controls button{padding:7px 8px;font-size:12px}
+}
+@media screen and (max-height:720px){
+  .slide-inner{gap:9px;padding-top:12px;padding-bottom:12px}
+  .slide h1{font-size:clamp(30px,4vw,56px)}
+  .slide h2{font-size:clamp(25px,3vw,43px)}
+  .slide .tile{padding:12px 15px}
+  .slide .speaker{font-size:12px}
+  .slide .deck-kicker,.slide .pill{padding:4px 8px}
+}
+@media print{
+  html,body{overflow:visible!important}
+  .slide-inner{display:grid;gap:16px;width:100%;transform:none!important;padding:0!important}
+  .slide{overflow:visible!important;height:auto!important}
+}
+
+</style>
+<link rel="stylesheet" href="./tema.css?v=20261214-slides-fit12">
+<script src="./tema.js?v=20261214-contraste03"></script>
+</head>
+<body>
+<main class="deck" aria-label="Apresentação do projeto editorial PPGMCS">
+<section class="slide active" data-title="Abertura" aria-roledescription="slide">
+  <div class="topline"><span class="eyebrow">PPGMCS · Proposta de arquitetura e governança</span><span class="pill note">Hipóteses para sabatina · 16/12/2026 · NÃO APROVADAS</span></div>
+  <div><h1>Como publicar informações acadêmicas de forma simples, confiável e organizada?</h1><p class="lead">Portal institucional navegável com páginas de conhecimento, publicações, agenda e guias acadêmicos organizados por modalidade e geração; fluxo editorial separado para análise de governança.</p></div>
+  <div class="callout"><strong>Escopo da demonstração:</strong> o portal público está pronto como experiência navegável. Os registros do acervo são fictícios e os fluxos administrativos ainda exigem decisão institucional.</div><div class="grid3"><div class="tile blue"><b>Participar</b><p>Qualquer colaborador elegível propõe conteúdo sem editar o site.</p></div><div class="tile amber"><b>Conferir</b><p>A instituição mantém a competência para revisar e aprovar.</p></div><div class="tile green"><b>Publicar</b><p>Uma aprovação gera informação em várias áreas do portal.</p></div></div>
+  <p class="aside">O portal público é navegável, mas a governança e os atos utilizados na operação real dependem de autorização institucional.</p>
+  <aside class="speaker"><strong>Argumento de abertura:</strong> o objetivo não é trocar a autoridade da secretaria por automação. É retirar o trabalho repetitivo de publicar e atualizar conteúdo sem perder a responsabilidade acadêmica.</aside>
+</section>
+
+<section class="slide" data-title="Problema" aria-roledescription="slide">
+  <span class="eyebrow">01 · Diagnóstico de desenho</span><h2>O portal não deve depender de alguém que saiba editar HTML para atualizar uma informação.</h2>
+  <div class="grid3"><div class="tile blue"><span class="number blue">01</span><h3>Conteúdo disperso</h3><p>Eventos, bancas, normas, avisos e oportunidades precisam estar relacionados sem cópias divergentes.</p></div><div class="tile amber"><span class="number amber">02</span><h3>Publicação manual</h3><p>Uma pessoa técnica não deve ser necessária para toda alteração editorial de rotina.</p></div><div class="tile red"><span class="number" style="color:var(--red)">03</span><h3>Responsabilidade pouco explícita</h3><p>É preciso separar quem informa, quem acompanha, quem revisa e quem pode aprovar.</p></div></div>
+  <div class="principle">O desafio não é apenas reorganizar menus. É estruturar <b>como as informações chegam, são validadas e permanecem atualizadas</b>.</div>
+  <aside class="speaker"><strong>Defesa:</strong> apresente estes pontos como necessidades de projeto, e não como uma auditoria factual do portal oficial. A proposta nasce do catálogo e dos fluxos mapeados na POC.</aside>
+</section>
+
+<section class="slide" data-title="Princípio central" aria-roledescription="slide">
+  <span class="eyebrow">02 · Hipótese para discussão</span><h2>Devemos organizar todo conteúdo público por templates?</h2>
+  <p class="lead">Em vez de editar páginas, o autor seleciona a finalidade da publicação e preenche somente os campos pertinentes.</p>
+  <div class="grid2"><div class="tile teal"><h3>O template define</h3><div class="list"><div class="list-item"><b>Campos e validações</b><span>Ex.: nível acadêmico, título, data, orientador, fonte e vigência.</span></div><div class="list-item"><b>Destinos automáticos</b><span>Ex.: agenda, Qualificação e Defesa, notícias.</span></div><div class="list-item"><b>Política editorial</b><span>Quem pode enviar e quem precisa aprovar.</span></div></div></div><div class="tile purple"><h3>O autor informa</h3><div class="list"><div class="list-item"><b>Conteúdo específico</b><span>Dados da banca, evento, oportunidade ou página.</span></div><div class="list-item"><b>Fonte ou evidência</b><span>Link/documento de origem quando necessário.</span></div><div class="list-item"><b>Acompanhante opcional</b><span>Docente ou colaborador com ciência do assunto.</span></div></div></div></div>
+  <div class="principle">Uma publicação estruturada pode aparecer em várias áreas do site, sem duplicação, identificando mestrado ou doutorado quando aplicável.</div>
+  <aside class="speaker"><strong>Por que templates?</strong> Evitam formulários genéricos e campos desnecessários, reforçam validação e tornam previsível a distribuição. O conteúdo permanente (FAQ, página institucional, contato) também precisa de modelo. Templates de bancas e trabalhos acadêmicos devem distinguir dissertação e tese, sem compartilhar automaticamente regras curriculares.</aside>
+</section>
+
+<section class="slide" data-title="Arquitetura" aria-roledescription="slide">
+  <span class="eyebrow">03 · Arquitetura proposta</span><h2>Faz sentido separar edição de conteúdo e consulta pública?</h2>
+  <div class="sequence">
+    <div class="tile blue"><span class="number blue">1</span><h3>Sistema editorial</h3><p>Identificação, templates, rascunhos, revisões e notificações.</p><span class="pill">Privado · backend</span></div>
+    <span class="arrow">→</span><div class="tile teal"><span class="number teal">2</span><h3>Gerador estático</h3><p>Converte apenas conteúdo aprovado em arquivos HTML e índices.</p><span class="pill">Build controlado</span></div>
+    <span class="arrow">→</span><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Portal público</h3><p>Páginas, agenda, busca, FAQ e documentos, sem login público.</p><span class="pill">Site estático</span></div>
+  </div>
+  <div class="callout"><strong>Importante:</strong> GitHub Pages apenas para demonstração. O backend editorial, a autenticação e os fluxos de aprovação em produção ainda precisam ser definidos.</div>
+  <aside class="speaker"><strong>Por que estático?</strong> Área pública simples, menos superfície de ataque e conteúdo que pode ser gerado de forma reproduzível. A interatividade administrativa exige backend separado, com dados privados protegidos.</aside>
+</section>
+
+<section class="slide" data-title="Modelos de publicação" aria-roledescription="slide">
+  <span class="eyebrow">04 · Catálogo candidato</span><h2>Catálogo editorial e seus destinos no portal institucional</h2>
+  <div class="grid3">
+    <div class="tile blue"><span class="number blue">T01–T06</span><h3>Ingresso e vida acadêmica</h3><p>Editais, resultados, disciplinas, prazos e normas, identificados por modalidade.</p></div>
+    <div class="tile teal"><span class="number teal">T07–T11</span><h3>Qualificação e defesa</h3><p>Bancas, qualificações, defesas, dissertações e teses, conforme a modalidade.</p></div>
+    <div class="tile purple"><span class="number purple">T12–T14</span><h3>Apoio ao estudante</h3><p>Bolsas, serviços universitários, direitos e orientações.</p></div>
+    <div class="tile green"><span class="number" style="color:var(--green)">T15–T21</span><h3>Pesquisa e oportunidades</h3><p>Eventos, vagas, chamadas, laboratórios, projetos e notícias.</p></div>
+    <div class="tile amber"><span class="number amber">T22–T25</span><h3>Institucional e transversal</h3><p>Perfis, comunicados, FAQ e páginas permanentes.</p></div>
+    <div class="tile"><span class="number">7</span><h3>Áreas do portal</h3><p>O Programa, Ensino, Pesquisa, Ingresso, Vida Acadêmica, Documentos e Comunicação.</p></div>
+  </div>
+  <p class="aside">Templates T01–T25 organizam a autoria editorial; os 51 procedimentos acadêmicos constituem um catálogo independente. O conteúdo aprovado pode ser apresentado em diferentes páginas do portal.</p>
+  <aside class="speaker"><strong>Defesa:</strong> vinte e cinco modelos não são vinte e cinco sistemas separados. É um catálogo extensível, agrupado por padrões de informação. Para a primeira implementação real, priorizar cinco: T07, T08, T15, T16 e T20.</aside>
+</section>
+
+<section class="slide" data-title="Identidade" aria-roledescription="slide">
+  <span class="eyebrow">05 · Autenticação em avaliação</span><h2>Verificação por e-mail é suficiente para o autor?</h2>
+  <div class="grid2"><div class="tile blue"><h3>Autor: e-mail verificado</h3><div class="step"><span class="n">1</span><div><b>Informa e-mail</b><small>Domínio permitido, ainda a definir institucionalmente.</small></div></div><div class="step"><span class="n">2</span><div><b>Recebe código temporário</b><small>Prova controle da caixa postal.</small></div></div><div class="step"><span class="n">3</span><div><b>Submete e recupera</b><small>Usa novo desafio para acompanhar os próprios protocolos.</small></div></div></div><div class="tile amber"><h3>Aprovador: identidade reforçada</h3><div class="step"><span class="n">1</span><div><b>Identidade explicitamente autorizada</b><small>Por template e área de competência.</small></div></div><div class="step"><span class="n">2</span><div><b>Autenticação multifator real</b><small>Ex.: passkey/WebAuthn ou provedor institucional.</small></div></div><div class="step"><span class="n">3</span><div><b>Decisão registrada</b><small>Sem aprovação por pertencer apenas a um domínio.</small></div></div></div></div>
+  <div class="callout">Código recebido por e-mail é <b>autenticação sem senha de um fator</b>; não é, sozinho, 2FA. A aplicação real exige limites de tentativas, expiração, uso único e autorização no servidor.</div>
+  <aside class="speaker"><strong>Argumento:</strong> menos fricção para colaborar, sem diminuir o rigor da aprovação. A ausência de cadastro visual não significa ausência de registro interno: identidade, protocolos e permissões continuam necessários.</aside>
+</section>
+
+<section class="slide" data-title="Papéis" aria-roledescription="slide">
+  <span class="eyebrow">06 · Papéis para avaliação</span><h2>Como separar ciência, revisão e aprovação?</h2>
+  <div class="grid3"><div class="tile blue"><h3>Autor</h3><p>Cria, corrige e acompanha as próprias publicações, após verificação de e-mail.</p></div><div class="tile purple"><h3>Acompanhante</h3><p>Docente/colaborador opcional recebe ciência e pode entrar em contato com a equipe editorial.</p><span class="pill">Não aprova</span></div><div class="tile amber"><h3>Revisor</h3><p>Confere informações, fontes, completude e pode solicitar correções.</p></div><div class="tile green"><h3>Aprovador</h3><p>Autoriza ou rejeita conforme a competência institucional e o tipo de conteúdo.</p></div><div class="tile teal"><h3>Administrador</h3><p>Configura templates, domínios, permissões e infraestrutura.</p></div><div class="tile"><h3>Visitante</h3><p>Consulta exclusivamente conteúdos públicos aprovados, sem identificação.</p></div></div>
+  <div class="principle">O acompanhante é um canal de ciência, não um aprovador informal.</div>
+  <aside class="speaker"><strong>Pergunta provável:</strong> “O orientador recebe e-mail, então ele pode aprovar?” Não automaticamente. A indicação só gera notificação; autorização vem de regra institucional independente. É preciso definir minimização dos dados e opção de parar notificações.</aside>
+</section>
+
+<section class="slide" data-title="Fluxograma" aria-roledescription="slide">
+  <span class="eyebrow">07 · Fluxo proposto — não homologado</span><h2>Este fluxo atende às responsabilidades do programa?</h2>
+  <p class="sub">Acompanhante recebe ciência opcional. Ajustes retornam ao autor, rejeição encerra a submissão, aprovação libera geração estática.</p>
+  <div class="flow-diagram" role="img" aria-label="Fluxograma: verificar e-mail, escolher template, revisar e decidir. Aprovar leva à geração do site estático e publicação; solicitar ajustes devolve ao autor; rejeitar encerra; acompanhante recebe ciência.">
+  <svg viewBox="0 0 1100 545" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526a78"/></marker>
+      <marker id="arrowAdjust" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ad7110"/></marker>
+      <marker id="arrowReject" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b84b46"/></marker>
+    </defs>
+    <rect class="node blue" x="12" y="77" width="184" height="84" rx="13"/><text class="node-title" x="104" y="110">Verificar e-mail</text><text class="node-detail" x="104" y="134">Autor · sem senha</text>
+    <rect class="node teal" x="232" y="77" width="184" height="84" rx="13"/><text class="node-title" x="324" y="109">Escolher template</text><text class="node-detail" x="324" y="134">Preencher e enviar</text>
+    <rect class="node amber" x="454" y="77" width="184" height="84" rx="13"/><text class="node-title" x="546" y="109">Revisão</text><text class="node-detail" x="546" y="134">Conferir e validar</text>
+    <polygon class="node amber" points="750,64 839,119 750,174 661,119"/><text class="node-title" x="750" y="114">Decisão</text><text class="node-detail" x="750" y="135">competente</text>
+    <rect class="node green" x="879" y="77" width="207" height="84" rx="13"/><text class="node-title" x="982" y="110">Aprovação</text><text class="node-detail" x="982" y="134">Autoridade habilitada</text>
+    <path class="connector" d="M196 119H232"/><path class="connector" d="M416 119H454"/><path class="connector" d="M638 119H661"/><path class="connector" d="M839 119H879"/><text class="edge-label" x="841" y="101">Aprovar</text>
+    <rect class="node violet" x="232" y="245" width="184" height="69" rx="13"/><text class="node-title" x="324" y="273">Acompanhante</text><text class="node-detail" x="324" y="295">Ciência opcional</text><path class="connector" d="M324 161V245"/><text class="edge-label" x="334" y="207">Aviso</text>
+    <rect class="node amber" x="454" y="358" width="184" height="79" rx="13"/><text class="node-title" x="546" y="391">Solicitar ajustes</text><text class="node-detail" x="546" y="414">Devolver ao autor</text>
+    <path class="connector adjust" d="M750 174V395H638"/><text class="edge-label adjust" x="656" y="378">Ajustes</text><path class="connector adjust" d="M454 395H324V161"/><text class="edge-label adjust" x="339" y="378">Corrigir e reenviar</text>
+    <rect class="node red" x="12" y="358" width="184" height="79" rx="13"/><text class="node-title" x="104" y="391">Rejeitar</text><text class="node-detail" x="104" y="414">Justificativa e registro</text>
+    <path class="connector reject" d="M750 174V339H104V358"/><text class="edge-label reject" x="119" y="323">Rejeição</text>
+    <rect class="node teal" x="879" y="245" width="207" height="75" rx="13"/><text class="node-title" x="982" y="277">Gerar site estático</text><text class="node-detail" x="982" y="300">Somente versão aprovada</text><path class="connector" d="M982 161V245"/>
+    <rect class="node green" x="879" y="398" width="207" height="80" rx="13"/><text class="node-title" x="982" y="430">Publicar em áreas</text><text class="node-detail" x="982" y="452">Agenda, menus, notícias</text><path class="connector" d="M982 320V398"/>
+    <rect class="node violet" x="661" y="398" width="184" height="80" rx="13"/><text class="node-title" x="753" y="430">Manter versões</text><text class="node-detail" x="753" y="452">Retificar ou arquivar</text><path class="connector" d="M879 439H845"/>
+  </svg></div>
+  <div class="legend"><b class="blue"><i></i>Identificação</b><b class="teal"><i></i>Autoria e geração</b><b class="amber"><i></i>Revisão</b><b class="green"><i></i>Aprovação e publicação</b><b class="red"><i></i>Rejeição</b><b class="purple"><i></i>Ciência e histórico</b></div>
+  <aside class="speaker"><strong>Fala sugerida:</strong> acompanhe da esquerda para a direita. A decisão tem três saídas. O retorno por ajustes não publica nada; a publicação só acontece depois da autorização e do build. O acompanhante não é parte da cadeia de aprovação.</aside>
+</section>
+
+<section class="slide" data-title="Distribuição" aria-roledescription="slide">
+  <span class="eyebrow">08 · Regra proposta</span><h2>Uma publicação, vários locais de consulta</h2>
+  <div class="grid2"><div class="tile teal"><span class="pill">T07 · Qualificação</span><h3 style="margin-top:15px">Modelo multimodal para análise da evasão acadêmica</h3><p>Discente Exemplo · Orientação Exemplo</p><p>18/03/2027 · data e informações fictícias</p><div class="list-item"><b>Fonte única aprovada</b><span>Identificador estável, revisão, vigência, metadados e autorizações.</span></div></div><div class="tile green"><h3>Gerado automaticamente em:</h3><div class="step"><span class="n">✓</span><div><b>Qualificação e Defesa</b><small>Ficha e histórico público autorizado.</small></div></div><div class="step"><span class="n">✓</span><div><b>Agenda acadêmica</b><small>Data, modalidade e acesso público permitido.</small></div></div><div class="step"><span class="n">?</span><div><b>Página inicial</b><small>Destaque opcional, sujeito à revisão.</small></div></div></div></div>
+  <div class="principle">O autor não decide arbitrariamente onde publicar: o template define destinos e o aprovador valida exceções.</div>
+  <aside class="speaker"><strong>Defesa:</strong> evita criar três versões distintas da mesma banca e esquecer de corrigir alguma. Remarcação ou cancelamento deve atualizar todas as áreas a partir da fonte da verdade.</aside>
+</section>
+
+<section class="slide" data-title="Gerações e regras" aria-roledescription="slide">
+<span class="eyebrow">09 · Consulta acadêmica por ingresso</span><h2>Qual regra vale para este estudante?</h2>
+<p class="sub">O guia reúne obrigações por geração, com prazos, documentos, atos incidentes, exceções e histórico, sem exigir leitura fragmentada de vários arquivos.</p>
+<div class="grid3">
+<div class="tile blue"><h3>Ingresso 2024/2</h3><p>Exemplo de mestrado: 24 créditos · qualificação em 12 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2022</span></div>
+<div class="tile teal"><h3>Ingresso 2025/1</h3><p>Exemplo de mestrado: 28 créditos · qualificação em 14 meses · defesa em 24 meses.</p><span class="pill">Base fictícia SIM-REG-2024</span></div>
+<div class="tile amber"><h3>Ingresso 2027/1</h3><p>Exemplo de mestrado: 30 créditos · qualificação em 16 meses · defesa em 24 meses.</p><span class="pill">Alteração fictícia SIM-RES-2026-04</span></div>
+</div>
+<div class="principle"><b>Um guia por modalidade e geração, com regras por assunto:</b> uma alteração de créditos não substitui automaticamente todos os prazos da turma.</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./geracoes.html" target="_blank" rel="noopener">Abrir consulta por geração ↗</a></div>
+<p class="aside">Os números e atos SIM são fictícios. A página oficial do PPGMCS possui documentos normativos reais, cuja aplicabilidade precisa ser conferida antes de uso institucional.</p>
+<aside class="speaker"><strong>Demonstração:</strong> compare 2024/2, 2025/1 e 2027/1 no guia. Mostre cinco assuntos (matrícula, créditos, qualificação, defesa e documentos), o marco calculado a partir do ingresso e as alterações parciais. Não apresentar os prazos e créditos SIM como exigências reais nem aplicar automaticamente regras de mestrado a doutorado. O exemplo serve para validar a experiência de consulta, não a interpretação normativa.</aside>
+</section>
+<section class="slide" data-title="Alternativas e riscos" aria-roledescription="slide">
+  <span class="eyebrow">09 · Argumentos para debate</span><h2>Quais escolhas fazem sentido? Quais riscos faltam?</h2>
+  <div class="grid2"><div class="tile green"><h3>Hipóteses e benefícios esperados</h3><div class="list"><div class="list-item"><b>Templates vs. texto livre</b><span>Validação e consistência editorial.</span></div><div class="list-item"><b>E-mail sem senha vs. contas tradicionais</b><span>Menor fricção para autores ocasionais.</span></div><div class="list-item"><b>Site estático vs. portal dinâmico integral</b><span>Separa superfície pública de processos protegidos.</span></div><div class="list-item"><b>Acompanhante vs. aprovação informal</b><span>Colaboração sem confundir competências.</span></div></div></div><div class="tile amber"><h3>Riscos que precisam de controles</h3><div class="list"><div class="list-item"><b>E-mail não é MFA</b><span>Regras diferentes para autor e aprovador.</span></div><div class="list-item"><b>Dados acadêmicos e pessoais</b><span>LGPD, consentimentos quando pertinentes, minimização e revisão.</span></div><div class="list-item"><b>Conteúdo desatualizado</b><span>Expiração, versões, fontes e arquivamento.</span></div><div class="list-item"><b>Permissões e disponibilidade</b><span>Delegação formal, auditoria, recuperação e plano operacional.</span></div></div></div></div>
+  <aside class="speaker"><strong>Pergunta provável:</strong> “Por que não usar apenas Google Forms?” Forms pode coletar respostas, mas o modelo proposto exige campos por template, verificação de e-mail, controle de versões, autorização de servidor, destino automático e publicação consistente. A tecnologia final ainda não está definida.</aside>
+</section>
+
+<section class="slide" data-title="Prova de conceito" aria-roledescription="slide">
+  <span class="eyebrow">10 · O que existe hoje</span><h2>Portal institucional e fluxo editorial: o que está disponível</h2>
+  <div class="grid3"><div class="tile blue"><h3>Portal institucional</h3><p>Sete áreas com informações acadêmicas, 19 registros editoriais, páginas individuais, agenda, FAQ e Fale Conosco.</p><span class="pill">HTML estático</span></div><div class="tile teal"><h3>Sistema editorial</h3><p>Modelos de bancas, notícias, documentos e editais; submissão, revisão e projeção local do registro nas áreas públicas.</p><span class="pill">Sem envio real</span></div><div class="tile purple"><h3>Esta apresentação</h3><p>Motivação, desenho, decisões, riscos e encaminhamentos para discussão coletiva.</p><span class="pill">Material de defesa</span></div></div>
+  <div class="callout"><b>GitHub Pages apenas para demonstração.</b> As páginas públicas são estáticas; o editor usa armazenamento local e não envia e-mails, nem registra aprovações institucionais. O backend real permanece separado.</div>
+  <div><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador editorial ↗</a></div>
+  <aside class="speaker"><strong>Estratégia para a reunião:</strong> depois deste slide, abra o simulador em outra aba. Use os templates do editor e o código demonstrativo 123456. Explique que os dados são fictícios e que a aprovação mostrada é apenas uma simulação de interface.</aside>
+</section>
+
+<section class="slide" data-title="Próximos passos" aria-roledescription="slide">
+  <span class="eyebrow">11 · MVP candidato</span><h2>O que falta para passar da interface à operação institucional?</h2>
+  <div class="grid3"><div class="tile blue"><span class="number blue">1</span><h3>Validar o processo</h3><p>Confirmar domínios aceitos, quem revisa e aprova cada template, fontes e regras de divulgação.</p></div><div class="tile amber"><span class="number amber">2</span><h3>Entregar um MVP editorial</h3><p>Cinco templates reais: T07 qualificação, T08 defesa, T15 evento, T16 oportunidade e T20 notícia.</p></div><div class="tile green"><span class="number" style="color:var(--green)">3</span><h3>Operação editorial integrada</h3><p>Conectar os templates ao repositório de conteúdo, versionamento, aprovação auditável e geração automática das páginas públicas.</p></div></div>
+  <div class="principle">Primeiro validamos responsabilidades, modalidade acadêmica e informação; depois automatizamos o processo.</div>
+  <aside class="speaker"><strong>Por que essa sequência?</strong> A interface pública e os destinos de publicação já podem ser inspecionados. O projeto precisa agora validar responsabilidades, fontes normativas e operação do sistema editorial. Não pressupõe que todas as regras acadêmicas já estejam homologadas.</aside>
+</section>
+
+<section class="slide" data-title="Deliberação" aria-roledescription="slide">
+  <span class="eyebrow">12 · Sabatina e encaminhamentos</span><h2>O que o grupo aceita, altera ou rejeita?</h2><p class="sub">Não há deliberação prévia. Para cada hipótese: confirmar o problema, discutir alternativas, identificar riscos e registrar a posição dos colegas.</p>
+  <div class="grid2"><div class="tile teal"><h3>Questões para apreciação</h3><div class="list"><div class="list-item"><b>Conteúdo estruturado por templates</b><span>Inclusive páginas permanentes, FAQ e documentos.</span></div><div class="list-item"><b>Revisão e aprovação separadas</b><span>Autor, acompanhante, revisor e autoridade competente.</span></div><div class="list-item"><b>Portal público gerado estaticamente</b><span>Sem vincular a produção definitiva ao GitHub Pages.</span></div></div></div><div class="tile amber"><h3>Questões ainda sem consenso</h3><div class="list"><div class="list-item"><b>Domínios e responsáveis</b><span>Quem submete, acompanha, revisa e aprova.</span></div><div class="list-item"><b>Critérios acadêmicos e LGPD</b><span>Quais dados podem ser divulgados e por quem.</span></div><div class="list-item"><b>Operação técnica</b><span>Backend, e-mail, MFA, infraestrutura e manutenção.</span></div></div></div></div>
+  <div class="principle">A proposta busca conciliar colaboração e autoridade institucional, mas a distribuição real de competências precisa ser confirmada coletivamente.</div>
+  <aside class="speaker"><strong>Encerramento:</strong> peça críticas, alternativas e encaminhamento para análise; não solicite que o grupo trate as hipóteses como aprovadas por ausência de objeções. As decisões institucionais pendentes ficam registradas como itens de validação.</aside>
+</section>
+
+<section class="slide" data-title="Demonstração" aria-roledescription="slide">
+  <span class="eyebrow">13 · Percurso de consulta e publicação</span><h2>Do guia acadêmico à publicação nas áreas do portal</h2>
+  <div class="grid2"><div class="tile teal"><h3>Consulta pública</h3><p>1. Abrir o portal institucional e acessar Documentos; os exemplos disponíveis hoje são de mestrado.</p><p>2. Selecionar ingresso <b>2025/1</b> no guia por geração.</p><p>3. Conferir os <b>28 créditos</b>, a qualificação em <b>14 meses</b> e a defesa em <b>24 meses</b>.</p><p>4. Alternar para <b>2027/1</b> e observar a regra fictícia de <b>30 créditos</b>.</p><p>5. Abrir a origem normativa e o histórico do guia.</p></div><div class="tile blue"><h3>Publicação editorial</h3><p>1. Abrir o editor e selecionar o template de banca, notícia ou evento.</p><p>2. Preencher a publicação e concluir a aprovação simulada.</p><p>3. Conferir o registro na área institucional, página individual e agenda, quando aplicável.</p><p>4. O salvamento é local; não constitui divulgação oficial.</p></div></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn" href="./publicacoes.html" target="_blank" rel="noopener">Abrir simulador de publicação ↗</a><a class="link-btn secondary" href="./geracoes.html" target="_blank" rel="noopener">Consultar geração acadêmica ↗</a><a class="link-btn secondary" href="./index.html" target="_blank" rel="noopener">Abrir portal ↗</a></div>
+  <p class="footer-hint">Setas ← → para navegar · tecla N para notas de defesa · F para tela cheia · P para imprimir/exportar</p>
+  <aside class="speaker"><strong>Fecho sugerido:</strong> “Se concordarmos com a arquitetura e os papéis, o próximo trabalho não é criar mais páginas manualmente: é transformar esses templates e aprovações em um processo operacional verificável.”</aside>
+</section>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="controls" aria-label="Controles da apresentação">
+  <div class="controls-left"><button type="button" id="prev" aria-label="Slide anterior">← Anterior</button><span class="counter" id="counter" aria-live="polite">1 / 15</span><button type="button" id="next" aria-label="Próximo slide">Próximo →</button></div>
+  <div class="controls-right"><span class="keyboard-hint aside">← → navegar · N notas</span><button type="button" id="notes" aria-pressed="false" title="Mostrar ou ocultar notas de defesa">Notas</button><button type="button" id="full" title="Alternar tela cheia">Tela cheia</button><button type="button" id="print" title="Imprimir ou salvar como PDF">Imprimir</button></div>
+</nav>
+</main>
+<script>
+'use strict';
+const slides=Array.from(document.querySelectorAll('.slide'));
+const $=id=>document.getElementById(id);
+let index=0, notes=false;
+
+/* Cada slide é medido no viewport real; o conteúdo se adapta ao espaço disponível. */
+slides.forEach(slide=>{
+  const inner=document.createElement('div');
+  inner.className='slide-inner';
+  while(slide.firstChild)inner.appendChild(slide.firstChild);
+  slide.appendChild(inner);
+});
+const controls=document.querySelector('.controls');
+let fitRequest=0;
+function fitSlide(){
+  const slide=slides[index],inner=slide?.querySelector('.slide-inner');
+  if(!slide||!inner||matchMedia('print').matches)return;
+  document.documentElement.style.setProperty('--presentation-controls-height',controls.offsetHeight+'px');
+  inner.style.transform='none';
+  const availableHeight=Math.max(1,slide.clientHeight-8);
+  const availableWidth=Math.max(1,slide.clientWidth-8);
+  const contentHeight=inner.scrollHeight;
+  const contentWidth=inner.scrollWidth;
+  const scale=Math.min(1,availableHeight/contentHeight,availableWidth/contentWidth);
+  inner.style.transform='scale('+Math.max(0.4,scale).toFixed(4)+')';
+}
+function scheduleFit(){cancelAnimationFrame(fitRequest);fitRequest=requestAnimationFrame(fitSlide)}
+window.addEventListener('resize',scheduleFit,{passive:true});
+window.addEventListener('orientationchange',scheduleFit,{passive:true});
+if(document.fonts?.ready)document.fonts.ready.then(scheduleFit);
+
+function show(n){
+ index=Math.min(slides.length-1,Math.max(0,n));
+ slides.forEach((s,i)=>{s.classList.toggle('active',i===index);s.setAttribute('aria-hidden',String(i!==index));});
+ $('counter').textContent=(index+1)+' / '+slides.length;
+ $('prev').disabled=index===0;$('next').disabled=index===slides.length-1;
+ $('progress').style.width=(((index+1)/slides.length)*100)+'%';
+ document.title=slides[index].dataset.title+' · PPGMCS — Apresentação editorial';
+ history.replaceState(null,'','#slide-'+(index+1));
+ window.scrollTo({top:0,behavior:'instant'});
+ scheduleFit();
+}
+function setNotes(v){notes=v;document.querySelectorAll('.speaker').forEach(x=>x.classList.toggle('visible',notes));$('notes').setAttribute('aria-pressed',String(notes));scheduleFit();}
+$('prev').addEventListener('click',()=>show(index-1));$('next').addEventListener('click',()=>show(index+1));
+$('notes').addEventListener('click',()=>setNotes(!notes));
+$('full').addEventListener('click',()=>{if(!document.fullscreenElement){document.documentElement.requestFullscreen?.().then(scheduleFit).catch(()=>{});}else document.exitFullscreen?.().then(scheduleFit);});
+$('print').addEventListener('click',()=>window.print());
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();show(index+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(index-1)}else if(e.key==='Home'){e.preventDefault();show(0)}else if(e.key==='End'){e.preventDefault();show(slides.length-1)}else if(e.key.toLowerCase()==='n'){setNotes(!notes)}else if(e.key.toLowerCase()==='f'){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.().catch(()=>{});else document.exitFullscreen?.()}else if(e.key.toLowerCase()==='p'){window.print()}});
+document.addEventListener('fullscreenchange',scheduleFit);
+const match=location.hash.match(/^#slide-(\d+)$/);
+show(match?Number(match[1])-1:0);
+</script>
+</body></html>
