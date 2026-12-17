@@ -43,30 +43,24 @@ assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação 
 assert.ok(editorial.includes('A prévia não publica o conteúdo.') && editorial.includes('PPGMCS_DemoPublicacoes.preview(draft'), 'A prévia deve mostrar como a publicação ficará no portal, sem registrar publicação real');
 
 const presentation = readFileSync('prototypes/portal/sistema-editorial.html','utf8');
+const detailedPresentation = readFileSync('prototypes/portal/sistema-editorial-detalhada.html','utf8');
 assert.ok(!html.includes('href="./sistema-editorial.html"'), 'A apresentação técnica fica na central de demonstrações, não no portal acadêmico');
 assert.ok(editorial.includes('href="./sistema-editorial.html"'), 'O simulador editorial deve acessar a apresentação');
 assert.ok(presentation.includes('href="./publicacoes.html"'), 'A apresentação deve apontar para o simulador');
 assert.ok(presentation.includes('href="./index.html"'), 'A apresentação deve retornar ao portal');
-assert.ok(presentation.includes('T01–T06') && presentation.includes('T22–T25'), 'A apresentação deve cobrir os grupos do catálogo de templates');
-assert.ok(presentation.includes('GitHub Pages apenas para demonstração.'), 'A apresentação deve distinguir Pages da hospedagem real');
-assert.ok(!presentation.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A apresentação não deve ter marca d’água');
-assert.ok(presentation.includes('class="flow-diagram"'), 'A apresentação deve conter o fluxograma visual');
-for (const color of ['blue', 'teal', 'amber', 'green', 'red', 'violet']) {
-  assert.ok(presentation.includes('class="node ' + color + '"'), 'Fluxograma sem uma categoria visual: ' + color);
-}
-assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxograma deve apresentar os caminhos de retorno e rejeição');
-
-assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 15, 'A apresentação para reunião deve ter 15 telas');
-assert.equal((presentation.match(/class="speaker"/g) || []).length, 15, 'Cada tela precisa de notas de defesa');
+assert.ok(presentation.includes('Descentralizar a produção de conteúdo'), 'Abertura deve descrever autoria descentralizada');
+assert.ok(presentation.includes('sem editar HTML') && presentation.includes('verificação por e-mail'), 'Abertura deve explicar manutenção simplificada e acesso sem senha convencional');
+assert.ok(presentation.includes('class="flow-diagram"'), 'A apresentação deve conter fluxograma editorial');
+assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxo deve mostrar os caminhos de ajuste e rejeição');
+assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 9, 'A apresentação principal deve ter 9 slides');
+assert.equal((presentation.match(/class="speaker"/g) || []).length, 9, 'Cada slide principal deve ter notas de defesa');
 for (const id of ['prev','next','notes','full','print']) {
- assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
+  assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
 }
-assert.ok(presentation.includes('requestFullscreen') && presentation.includes("window.print()"), 'A apresentação precisa de modo tela cheia e impressão');
-
-assert.ok(presentation.includes('NÃO APROVADAS'), 'A apresentação precisa sinalizar a ausência de aprovação dos colegas');
-assert.ok(presentation.includes('O que o grupo aceita, altera ou rejeita?'), 'A apresentação deve solicitar sabatina, não anunciar aprovação');
-
-assert.ok(presentation.includes('Qual regra vale para este estudante?'), 'A apresentação deve abordar gerações e aplicabilidade normativa');
+assert.ok(presentation.includes('requestFullscreen') && presentation.includes("window.print()"), 'A apresentação precisa de tela cheia e impressão');
+assert.equal((detailedPresentation.match(/class="slide(?: active)?"/g) || []).length, 15, 'O backup detalhado deve preservar 15 slides');
+assert.ok(detailedPresentation.includes('T01–T06') && detailedPresentation.includes('T22–T25'), 'O material detalhado deve preservar o catálogo integral');
+assert.ok(!presentation.includes('RASCUNHO EM ELABORA%C3%87%C3%83O'), 'A apresentação não deve ter marca d’água');
 
 const generations = readFileSync('prototypes/portal/geracoes.html','utf8');
 assert.ok(html.includes('href="./geracoes.html"'), 'A área de documentos deve abrir a página dedicada de gerações');
