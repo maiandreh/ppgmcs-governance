@@ -44,6 +44,7 @@ jobs:
           # A tela administrativa é apenas uma simulação pública, sem autenticação ou dados reais.
           test -f prototypes/portal/coord-processo-seletivo.html
           test -f prototypes/portal/atalhos.html
+          test -f prototypes/portal/notas-versao.html
           test -f prototypes/portal/sistema-editorial.html
           mkdir -p _site
           cp prototypes/portal/index.html _site/index.html
@@ -53,6 +54,7 @@ jobs:
           cp prototypes/portal/editor-geracao.html _site/editor-geracao.html
           cp prototypes/portal/coord-processo-seletivo.html _site/coord-processo-seletivo.html
           cp prototypes/portal/atalhos.html _site/atalhos.html
+          cp prototypes/portal/notas-versao.html _site/notas-versao.html
           cp prototypes/portal/publicacao.html _site/publicacao.html
           cp prototypes/portal/publicacoes-vitrine.js _site/publicacoes-vitrine.js
           cp prototypes/portal/tema.js _site/tema.js
