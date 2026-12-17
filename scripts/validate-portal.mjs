@@ -53,8 +53,8 @@ assert.ok(presentation.includes('sem editar HTML') && presentation.includes('ver
 assert.ok(presentation.includes('class="flow-diagram"'), 'A apresentação deve conter fluxograma editorial');
 assert.ok(presentation.includes('Enxoval Geracional') && presentation.includes('Resultado final da seleção') && presentation.includes('edital_id'), 'Anexos devem abordar gestão geracional e dependências editoriais');
 assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxo deve mostrar os caminhos de ajuste e rejeição');
-assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 12, 'A apresentação deve ter 9 slides principais e 3 complementares');
-assert.equal((presentation.match(/class="speaker"/g) || []).length, 12, 'Cada slide deve ter notas de defesa');
+assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 10, 'A apresentação deve ter 7 slides principais e 3 complementares');
+assert.equal((presentation.match(/class="speaker"/g) || []).length, 10, 'Cada slide deve ter notas de defesa');
 for (const id of ['prev','next','notes','full','print']) {
   assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
 }
