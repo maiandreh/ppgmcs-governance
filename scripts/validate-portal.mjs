@@ -42,6 +42,12 @@ assert.ok(editorial.includes('fillExample(t)'), 'O template deve carregar seu ex
 assert.ok(editorial.includes('Nenhuma mensagem foi enviada.'), 'A verificação deve ser explicitamente fictícia');
 assert.ok(editorial.includes('A prévia não publica o conteúdo.') && editorial.includes('PPGMCS_DemoPublicacoes.preview(draft'), 'A prévia deve mostrar como a publicação ficará no portal, sem registrar publicação real');
 
+const releaseNotes = readFileSync('prototypes/portal/notas-versao.html','utf8');
+const demoHub = readFileSync('prototypes/portal/atalhos.html','utf8');
+assert.ok(demoHub.includes('href="./notas-versao.html"'), 'Central de demonstracoes precisa acessar as notas de versao');
+assert.ok(releaseNotes.includes('v0.1.0-demo') && releaseNotes.includes('Enxoval Geracional'), 'Notas de versao precisam identificar a linha de base e funcionalidades');
+assert.ok(releaseNotes.includes('não é um lançamento institucional'), 'A versao demonstrativa precisa ser identificada');
+
 const presentation = readFileSync('prototypes/portal/sistema-editorial.html','utf8');
 const detailedPresentation = readFileSync('prototypes/portal/sistema-editorial-detalhada.html','utf8');
 assert.ok(!html.includes('href="./sistema-editorial.html"'), 'A apresentação técnica fica na central de demonstrações, não no portal acadêmico');
@@ -183,7 +189,7 @@ const themeCSS=readFileSync('prototypes/portal/tema.css','utf8');
 assert.ok(themeJS.includes("prefers-color-scheme: dark") && themeJS.includes("localStorage.setItem(KEY,value)") && themeJS.includes("window.addEventListener('storage'"), 'Tema deve seguir o dispositivo, salvar a escolha e sincronizar paginas');
 assert.ok(themeJS.includes("aria-pressed") && themeJS.includes("ppgmcs-theme-toggle"), 'Controle de tema deve ser acessivel');
 assert.ok(themeCSS.includes('html[data-theme="dark"]') && themeCSS.includes('data-tema-pagina="apresentacao"][data-theme="light"]'), 'Modo noturno deve cobrir o portal e o modo claro deve cobrir os slides');
-for(const page of ['index','atalhos','institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao','fale-conosco','geracoes','publicacao','publicacoes','sistema-editorial','coord-processo-seletivo','editor-geracao']){
+for(const page of ['index','atalhos','notas-versao','institucional','ensino','pesquisa','ingresso','vida-academica','documentos','comunicacao','fale-conosco','geracoes','publicacao','publicacoes','sistema-editorial','coord-processo-seletivo','editor-geracao']){
   const file=readFileSync('prototypes/portal/'+page+'.html','utf8');
   const cssRef=file.match(/<link\b[^>]*\bhref=["']\.\/tema\.css(?:\?[^"']*)?["'][^>]*>/i);
   const jsRef=file.match(/<script\b[^>]*\bsrc=["']\.\/tema\.js(?:\?[^"']*)?["'][^>]*>/i);
