@@ -181,9 +181,52 @@
 
 
 
+
+<section class="slide" data-title="Dependências editoriais" aria-roledescription="slide">
+  <div class="topline"><span class="eyebrow">Anexo A · Outras funcionalidades</span><span class="pill note">Demonstração parcial · regras em discussão</span></div>
+  <h2>Publicações relacionadas: um edital organiza seus desdobramentos.</h2>
+  <p class="sub">Retificações, comunicados e resultados não devem existir como registros desconectados: cada novo ato referencia o processo seletivo e o edital de origem.</p>
+  <div class="sequence">
+    <div class="tile blue"><span class="pill">T01 · Origem</span><h3>Edital de abertura</h3><p>Define o processo, a modalidade e a geração de ingresso.</p></div>
+    <span class="arrow">→</span>
+    <div class="tile amber"><span class="pill">Vínculo obrigatório</span><h3>Retificações e resultados</h3><p>Referenciam o <code>edital_id</code> e preservam o histórico de versões.</p></div>
+    <span class="arrow">→</span>
+    <div class="tile green"><span class="pill">Consulta pública</span><h3>Processo completo</h3><p>Edital, atos posteriores e documentos relacionados aparecem agrupados.</p></div>
+  </div>
+  <div class="callout"><strong>Estado atual:</strong> a tela de coordenação simula vínculo entre atos e decisão de aprovação. A integridade das dependências em produção ainda exige persistência e autorização reais.</div>
+  <div><a class="link-btn secondary" href="./coord-processo-seletivo.html" target="_blank" rel="noopener">Ver coordenação do processo seletivo ↗</a></div>
+  <aside class="speaker"><strong>Discussão complementar:</strong> exemplifique uma retificação sem edital de referência: ela ficaria difícil de interpretar. Proponha vínculos estruturados e regras de integridade. Na POC, a coordenação usa código do processo, edital e geração; não confundir simulação com validação em backend.</aside>
+</section>
+
+<section class="slide" data-title="Dossiê da geração" aria-roledescription="slide">
+  <div class="topline"><span class="eyebrow">Anexo B · Gestão geracional</span><span class="pill">Nome proposto</span></div>
+  <h2>Dossiê Normativo da Geração</h2>
+  <p class="lead">Um conjunto estruturado de regras e referências aplicáveis a cada turma, organizado por modalidade e ingresso — sem misturar mestrado e doutorado.</p>
+  <div class="grid3">
+    <div class="tile teal"><h3>Identificação</h3><p><code>generation_id</code>, vínculo ao edital, modalidade e período de ingresso.</p></div>
+    <div class="tile blue"><h3>Regras aplicáveis</h3><p>Créditos, qualificações, defesas, procedimentos, prazos e marcos, sempre com fonte normativa.</p></div>
+    <div class="tile purple"><h3>Rastreabilidade</h3><p>Alterações, exceções, atos incidentes, responsáveis pela conferência e histórico.</p></div>
+  </div>
+  <div class="principle">A seleção cria o vínculo inicial; a geração continua existindo depois do resultado final.</div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="link-btn secondary" href="./editor-geracao.html" target="_blank" rel="noopener">Abrir editor T26 ↗</a><a class="link-btn secondary" href="./geracoes.html" target="_blank" rel="noopener">Consultar por geração ↗</a></div>
+  <aside class="speaker"><strong>Nome para avaliação:</strong> “Dossiê Normativo da Geração” substitui provisoriamente “enxoval geracional”. O sistema já demonstra um quadro T26 com categorias, prazos e alertas, mas as normas ilustrativas não são oficiais. Um resultado final não comprova matrícula efetiva de um aprovado.</aside>
+</section>
+
+<section class="slide" data-title="Resultado final e encerramento" aria-roledescription="slide">
+  <div class="topline"><span class="eyebrow">Anexo C · Próximos templates</span><span class="pill note">Especialização candidata · não implementada como template independente</span></div>
+  <h2>Resultado final e encerramento são duas decisões diferentes.</h2>
+  <div class="grid2">
+    <div class="tile green"><span class="pill">Template candidato · T02-F</span><h3>Resultado final da seleção</h3><p>Vinculado ao edital, modalidade e processo. Estrutura classificações, critérios publicáveis, data, fonte oficial e eventual retificação.</p><p><b>Depende de:</b> edital identificado e aprovação do ato pela instância competente.</p></div>
+    <div class="tile amber"><span class="pill">T26 · Dossiê da geração</span><h3>Consolidação acadêmica</h3><p>Referências normativas, obrigações e prazos da geração, revisados e aprovados separadamente.</p><p><b>Depende de:</b> identificação da geração e conferência normativa.</p></div>
+  </div>
+  <div class="callout"><strong>Regra proposta:</strong> a divulgação de um resultado oficial não deve ser bloqueada por pendências do dossiê. Já o encerramento interno do processo deve conferir edital, resultado final e consolidação das regras, com tratamento formal de exceções a discutir.</div>
+  <div><a class="link-btn secondary" href="./coord-processo-seletivo.html" target="_blank" rel="noopener">Ver dependências e encerramento na POC ↗</a></div>
+  <aside class="speaker"><strong>Deliberações:</strong> o seletor da POC já contempla resultado final e o controle simulado exige resultado final e T26 para encerrar o processo; um template independente de resultado final, aqui chamado provisoriamente T02-F, é uma evolução a especificar, não recurso já entregue. Distinguir a publicação legal do encerramento administrativo.</aside>
+</section>
+
 <div class="progress" id="progress" aria-hidden="true"></div>
 <nav class="controls" aria-label="Controles da apresentação">
-  <div class="controls-left"><button type="button" id="prev" aria-label="Slide anterior">← Anterior</button><span class="counter" id="counter" aria-live="polite">1 / 9</span><button type="button" id="next" aria-label="Próximo slide">Próximo →</button></div>
+  <div class="controls-left"><button type="button" id="prev" aria-label="Slide anterior">← Anterior</button><span class="counter" id="counter" aria-live="polite">1 / 12</span><button type="button" id="next" aria-label="Próximo slide">Próximo →</button></div>
   <div class="controls-right"><span class="keyboard-hint aside">← → navegar · N notas</span><button type="button" id="notes" aria-pressed="false" title="Mostrar ou ocultar notas de defesa">Notas</button><button type="button" id="full" title="Alternar tela cheia">Tela cheia</button><button type="button" id="print" title="Imprimir ou salvar como PDF">Imprimir</button></div>
 </nav>
 </main>
