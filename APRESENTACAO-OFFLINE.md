@@ -12,6 +12,7 @@
 - O servidor local usa apenas Python 3 e arquivos do repositório; não precisa de GitHub Pages.
 - A publicação é uma **simulação**: os registros aprovados ficam no armazenamento do **mesmo navegador e origem**. Não alterne entre `file://`, `localhost` e `127.0.0.1` durante a demonstração; use sempre `127.0.0.1:8765`.
 - Conteúdo de terceiros (ex.: capas remotas, links institucionais, componentes de calendário CDN) pode depender de internet. Para a apresentação offline, priorize **apresentação, editor, aprovação, página pública e navegação interna**; não dependa de imagens externas nem de adicionar a agenda de terceiros.
+- A apresentação principal possui **9 slides para o percurso de 15 minutos**. Os slides **10–12 são anexos opcionais** sobre dependências editoriais, Dossiê Normativo da Geração e resultado final; use-os somente se houver perguntas ou tempo.
 - O backup anterior, com 15 slides, permanece em `prototypes/portal/sistema-editorial-detalhada.html`.
 - Navegação dos slides: setas ← →; tecla **N** para notas; **F** para tela cheia. Reserve 3–4 minutos para discussão.
 - Se a porta 8765 já estiver em uso, execute `bash apresentar-local.sh 8766` e altere a porta nas URLs.
