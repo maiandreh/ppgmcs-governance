@@ -51,9 +51,10 @@ assert.ok(presentation.includes('href="./index.html"'), 'A apresentação deve r
 assert.ok(presentation.includes('Descentralizar a produção de conteúdo'), 'Abertura deve descrever autoria descentralizada');
 assert.ok(presentation.includes('sem editar HTML') && presentation.includes('verificação por e-mail'), 'Abertura deve explicar manutenção simplificada e acesso sem senha convencional');
 assert.ok(presentation.includes('class="flow-diagram"'), 'A apresentação deve conter fluxograma editorial');
+assert.ok(presentation.includes('Dossiê Normativo da Geração') && presentation.includes('Resultado final da seleção') && presentation.includes('edital_id'), 'Anexos devem abordar gestão geracional e dependências editoriais');
 assert.ok(presentation.includes('Solicitar ajustes') && presentation.includes('Rejeitar'), 'O fluxo deve mostrar os caminhos de ajuste e rejeição');
-assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 9, 'A apresentação principal deve ter 9 slides');
-assert.equal((presentation.match(/class="speaker"/g) || []).length, 9, 'Cada slide principal deve ter notas de defesa');
+assert.equal((presentation.match(/class="slide(?: active)?"/g) || []).length, 12, 'A apresentação deve ter 9 slides principais e 3 complementares');
+assert.equal((presentation.match(/class="speaker"/g) || []).length, 12, 'Cada slide deve ter notas de defesa');
 for (const id of ['prev','next','notes','full','print']) {
   assert.ok(presentation.includes('id="' + id + '"'), 'Controle ausente na apresentação: ' + id);
 }
